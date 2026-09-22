@@ -78,7 +78,7 @@ def _skill_installed(harness: str) -> tuple[bool, str]:
         cache = home / ".codex" / "plugins" / "cache"
         if cache.exists():
             for p in cache.glob("*/jev/*/skills/jev/SKILL.md"):
-                return True, "codex plugin " + str(p.parents[3].name) + "/jev"
+                return True, f"codex plugin jev@{p.parents[4].name}"
         return False, "not found (codex plugin jev or ~/.agents/skills/jev)"
     return False, "unknown harness"
 
@@ -87,9 +87,11 @@ def _latest_tag() -> str | None:
     try:
         out = subprocess.run(["git", "ls-remote", "--tags", "--refs", f"https://github.com/{REPO}.git"],
                              capture_output=True, text=True, timeout=8)
+        if out.returncode != 0:
+            return None
         tags = [l.split("refs/tags/")[1] for l in out.stdout.splitlines() if "refs/tags/v" in l]
         if not tags:
-            return None
+            return ""
         return sorted(tags, key=lambda t: [int(x) if x.isdigit() else 0 for x in t.lstrip("v").split(".")])[-1]
     except Exception:
         return None
@@ -104,6 +106,8 @@ def doctor(live: bool = True) -> tuple[list[tuple[str, str, str]], int]:
     tag = _latest_tag()
     if tag is None:
         rows.append(("!", "version", f"{C.__version__} (couldn't reach GitHub to compare)"))
+    elif tag == "":
+        rows.append(("✓", "version", f"{C.__version__} (no release tags yet; installed from a branch)"))
     elif tag.lstrip("v") == C.__version__:
         rows.append(("✓", "version", f"{C.__version__} is the latest tag"))
     else:

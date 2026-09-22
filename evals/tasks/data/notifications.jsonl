@@ -1,0 +1,300 @@
+{"id":"N0","text":"[GitHub] dependabot opened #4412: bump axios from 1.6.2 to 1.7.4 in /web","label":"info"}
+{"id":"N1","text":"Priya Nair requested your review on payments-api#882 'idempotency keys for refund endpoint'","label":"action"}
+{"id":"N2","text":"Slack #random: kevin posted a photo of the office dog wearing a tiny hard hat","label":"info"}
+{"id":"N3","text":"PagerDuty: INC-20931 resolved automatically. checkout-latency p99 back under threshold.","label":"info"}
+{"id":"N4","text":"Linear: ENG-1187 moved to Done by Marco","label":"info"}
+{"id":"N5","text":"hey, quick one — can u confirm whether the v2 webhook still sends the legacy header? need to tell the partner by EOD","label":"action"}
+{"id":"N6","text":"CI ✅ main #9812 passed in 11m 04s","label":"info"}
+{"id":"N7","text":"Google Calendar: 'Q4 planning (optional)' moved from Thu 2pm to Fri 10am","label":"info"}
+{"id":"N8","text":"Sentry: new issue TypeError: Cannot read properties of undefined (reading 'sku') in cart-service — 3 events","label":"info"}
+{"id":"N9","text":"Vercel preview ready for branch feat/onboarding-copy → onboarding-copy-git-feat.vercel.app","label":"info"}
+{"id":"N10","text":"Stripe: payout of $14,882.10 is on its way to your bank account ending 4411","label":"info"}
+{"id":"N11","text":"Workday: open enrollment closes Friday. You haven't elected a dental plan yet — without a choice you'll lose coverage.","label":"action"}
+{"id":"N12","text":"Marco approved your pull request #3021","label":"info"}
+{"id":"N13","text":"Slack DM from Aisha: lol that standup was chaotic","label":"info"}
+{"id":"N14","text":"You were assigned INC-21004 (SEV2): auth-service returning 503 for ~8% of logins in eu-west-1","label":"action"}
+{"id":"N15","text":"[email] AWS Billing: your September invoice is available","label":"info"}
+{"id":"N16","text":"linear digest — 12 issues updated in project 'Search relevance' this week","label":"info"}
+{"id":"N17","text":"GitHub Actions: workflow 'nightly-e2e' failed on branch release/2.14 (triggered by schedule). Owner: qa-platform team","label":"info"}
+{"id":"N18","text":"Tomás: I'm blocked on the migration until someone on your side tells me which column is the source of truth for tenant_id. you wrote that model right?","label":"action"}
+{"id":"N19","text":"Reminder: 1:1 with Dana in 15 minutes","label":"info"}
+{"id":"N20","text":"Dana (1:1 tomorrow): pls bring your draft of the promo self-assessment so we can go over it together","label":"action"}
+{"id":"N21","text":"Slack #deploys: bot — api v3.41.0 deployed to production by jlee","label":"info"}
+{"id":"N22","text":"Review requested from team @frontend-guild on design-system#219 (you're not individually requested)","label":"info"}
+{"id":"N23","text":"Sentry alert resolved: 'ConnectionResetError in worker-queue' has not been seen in 24h","label":"info"}
+{"id":"N24","text":"Stripe Radar blocked 3 payments flagged as high risk today. No action required.","label":"info"}
+{"id":"N25","text":"gh: @rsingh commented on your PR #3044: \"nit: could this be a const? otherwise lgtm but won't approve til the flaky test question is answered\"","label":"action"}
+{"id":"N26","text":"All-hands recording is up on the intranet","label":"info"}
+{"id":"N27","text":"CI failed: your commit a91f3c2 on feat/rate-limiter broke unit tests (3 failing in limiter_test.go)","label":"action"}
+{"id":"N28","text":"Vercel: Deployment for marketing-site succeeded (production)","label":"info"}
+{"id":"N29","text":"HR: Congrats to Jamie on 5 years at the company! 🎉","label":"info"}
+{"id":"N30","text":"Linear: Zoe mentioned you in ENG-1302 — \"fyi only, @you already fixed this upstream I think\"","label":"info"}
+{"id":"N31","text":"PagerDuty: you're on call starting Mon 09:00 for rotation 'core-platform-primary'","label":"info"}
+{"id":"N32","text":"email from legal@: need your sign-off on the OSS license audit spreadsheet (rows 14-40 are your services) before thursday","label":"action"}
+{"id":"N33","text":"Slack #eng-announcements: Postgres 16 upgrade is complete across all staging clusters.","label":"info"}
+{"id":"N34","text":"Your Expensify report 'NYC offsite' was rejected: missing receipt for the $212 dinner","label":"action"}
+{"id":"N35","text":"GitHub: 4 new stars on acme/tiny-cron","label":"info"}
+{"id":"N36","text":"Calendar invite: Architecture Review — Event Bus v2. Organizer note: presenters (you + Li) please circulate the RFC doc 24h before","label":"action"}
+{"id":"N37","text":"Sentry weekly report: 1,204 errors, down 18% from last week","label":"info"}
+{"id":"N38","text":"merged: #3019 'chore: bump eslint' into main","label":"info"}
+{"id":"N39","text":"Slack thread in #incident-2104: Ravi — root cause identified, rollback done, postmortem owner is Ravi","label":"info"}
+{"id":"N40","text":"linear: ENG-1340 'Flaky login e2e' assigned to you by Zoe, priority Urgent, due tomorrow","label":"action"}
+{"id":"N41","text":"Heads up — the coffee machine on 4 is broken again","label":"info"}
+{"id":"N42","text":"Stripe: A dispute was opened on charge ch_3P... ($49.00). The finance team has been notified.","label":"info"}
+{"id":"N43","text":"PR #3050 by you was auto-closed after 30 days of inactivity","label":"info"}
+{"id":"N44","text":"Vercel build FAILED for your PR #3061 (web-dashboard): Type error in components/Chart.tsx:88","label":"action"}
+{"id":"N45","text":"Email: Your GitHub Copilot seat has been renewed","label":"info"}
+{"id":"N46","text":"slack: @channel lunch is here!!","label":"info"}
+{"id":"N47","text":"Aisha in DM: whenever you get a sec, which of these two schemas do you prefer? I'll go with whatever you pick 🙏","label":"action"}
+{"id":"N48","text":"PagerDuty: Incident INC-21010 acknowledged by m.okafor","label":"info"}
+{"id":"N49","text":"GitHub Security: Dependabot alert — high severity in lodash (repo: legacy-admin, archived)","label":"info"}
+{"id":"N50","text":"Calendar: Team retro Thursday. Agenda auto-generated.","label":"info"}
+{"id":"N51","text":"Linear: cycle 42 ends in 2 days — 3 of your issues still In Progress","label":"info"}
+{"id":"N52","text":"CircleCI: Pipeline #55210 on main — success","label":"info"}
+{"id":"N53","text":"From: recruiting — Could you do the system-design interview slot Wed 3pm for the Staff candidate? Please accept or decline in Greenhouse.","label":"action"}
+{"id":"N54","text":"sentry: Regression — 'KeyError: currency' reappeared in billing-worker after release 2026.09.21","label":"info"}
+{"id":"N55","text":"Jordan reacted 👍 to your message in #backend","label":"info"}
+{"id":"N56","text":"Stripe: your test-mode API key was rolled successfully","label":"info"}
+{"id":"N57","text":"Newsletter: This week in Rust — async closures stabilized?","label":"info"}
+{"id":"N58","text":"GitHub: you were mentioned in acme/infra#771 — \"@you owns the terraform module, blocking on your answer re: provider pin\"","label":"action"}
+{"id":"N59","text":"HR portal: Your pay stub for Sep 15 is now available.","label":"info"}
+{"id":"N60","text":"vercel — domain acme.dev SSL cert auto-renewed","label":"info"}
+{"id":"N61","text":"Slack #frontend: Min shared a Loom walkthrough of the new table component","label":"info"}
+{"id":"N62","text":"The PR you reviewed (#2998) has new commits since your last review","label":"info"}
+{"id":"N63","text":"Security team: mandatory phishing training is overdue for your account; access to prod will be suspended Monday if not completed","label":"action"}
+{"id":"N64","text":"Linear: new comment on ENG-1290 from customer success: 'customer confirmed fix works, closing'","label":"info"}
+{"id":"N65","text":"CI: build cache hit rate 94% on monorepo this week 📈","label":"info"}
+{"id":"N66","text":"Google Calendar: Declined — Li Wei declined 'Event Bus v2 dry run'","label":"info"}
+{"id":"N67","text":"PagerDuty: Low urgency — disk usage 81% on log-archiver-3 (auto-remediation scheduled)","label":"info"}
+{"id":"N68","text":"Rohan: the deploy freeze exception form needs an eng approver and ur the only one online. link in thread","label":"action"}
+{"id":"N69","text":"GitHub: Release v2.14.0 published in acme/sdk-js","label":"info"}
+{"id":"N70","text":"slack DM from bot Donut: you and Grace have been paired for a virtual coffee ☕","label":"info"}
+{"id":"N71","text":"Sentry: Issue assigned to team #mobile: 'NSInternalInconsistencyException'","label":"info"}
+{"id":"N72","text":"Stripe: new version of the API (2026-09-01.acacia) is available. Read the changelog.","label":"info"}
+{"id":"N73","text":"email: Conference talk accepted! Speaker portal opens next month, nothing needed yet","label":"info"}
+{"id":"N74","text":"re: your RFC — Carla left 6 comments, two are marked 'blocking'","label":"action"}
+{"id":"N75","text":"GitHub Actions: 'lint' passed on PR #3070","label":"info"}
+{"id":"N76","text":"Linear: ENG-1299 duplicated into ENG-1344 by triage bot","label":"info"}
+{"id":"N77","text":"#oncall-handoff: Ops summary — 2 pages overnight, both self-resolved. Nothing carried over.","label":"info"}
+{"id":"N78","text":"Calendar: Out of office — Marco (Sep 25–Oct 3)","label":"info"}
+{"id":"N79","text":"Your manager shared 'H2 roadmap draft' with you (view only)","label":"info"}
+{"id":"N80","text":"PagerDuty escalation: INC-21022 not acknowledged by primary after 10 min, now paging you (secondary)","label":"action"}
+{"id":"N81","text":"Vercel: bandwidth usage at 62% of plan","label":"info"}
+{"id":"N82","text":"slack #general: Reminder that Monday is a company holiday","label":"info"}
+{"id":"N83","text":"GitHub: Grace Park approved #3044 with comment 'ship it'","label":"info"}
+{"id":"N84","text":"Sentry: Spike protection activated for project web-frontend","label":"info"}
+{"id":"N85","text":"cc'd on thread: 'Vendor contract renewal – Datadog' (finance handling)","label":"info"}
+{"id":"N86","text":"Linear: Project 'Billing v3' status changed to At Risk by PM","label":"info"}
+{"id":"N87","text":"Someone should really look at why staging is so slow lately lol","label":"info"}
+{"id":"N88","text":"ops-bot: Your prod DB access grant expires in 2 days. Re-request if still needed.","label":"info"}
+{"id":"N89","text":"Grace: pairing tmrw still on? I pushed the branch, would be great if you skim the diff beforehand so we don't waste the hour","label":"action"}
+{"id":"N90","text":"GitHub: acme/web — branch protection rules updated by admin","label":"info"}
+{"id":"N91","text":"Stripe Sigma: scheduled query 'weekly MRR' finished","label":"info"}
+{"id":"N92","text":"email: Your flight to Lisbon (TP 1357) has been checked in automatically","label":"info"}
+{"id":"N93","text":"Jenkins: job deploy-staging #2201 UNSTABLE (2 skipped tests)","label":"info"}
+{"id":"N94","text":"HR: Performance review cycle opens Oct 1. Peer nominations will be requested later.","label":"info"}
+{"id":"N95","text":"Customer escalation routed to you by support: Acme Corp's SSO broken since your SAML change shipped yesterday. They need an ETA.","label":"action"}
+{"id":"N96","text":"Linear: you unsubscribed from ENG-1100","label":"info"}
+{"id":"N97","text":"#design: new Figma file 'Settings revamp v4' posted","label":"info"}
+{"id":"N98","text":"Sentry: 'Timeout in /api/search' — assigned to Jordan Ellis","label":"info"}
+{"id":"N99","text":"calendar: 'Lunch & Learn: eBPF for mortals' tomorrow 12:00 (optional)","label":"info"}
+{"id":"N100","text":"github: rsingh requested changes on #3061 — 'the migration isn't reversible; pls add a down step'","label":"action"}
+{"id":"N101","text":"PagerDuty: maintenance window created for db-primary Sat 02:00-04:00 UTC","label":"info"}
+{"id":"N102","text":"Vercel: Speed Insights — LCP improved 340ms on /pricing","label":"info"}
+{"id":"N103","text":"Slack: Min changed the channel topic of #frontend","label":"info"}
+{"id":"N104","text":"Stripe: invoice in_1Q... for customer Globex was paid","label":"info"}
+{"id":"N105","text":"Email from Ben (VP Eng): kudos on the latency work, mentioned it at the board meeting 🙌","label":"info"}
+{"id":"N106","text":"GitHub Discussions: new reply in 'Should we drop Node 18?'","label":"info"}
+{"id":"N107","text":"your turn → pick the date for the dr drill; everyone else voted, poll closes at noon","label":"action"}
+{"id":"N108","text":"CI: Coverage decreased by 0.3% on main","label":"info"}
+{"id":"N109","text":"Linear triage: 7 new bugs in the Inbox for team Mobile","label":"info"}
+{"id":"N110","text":"Sentry: Release health — v5.2.0 crash-free sessions 99.7%","label":"info"}
+{"id":"N111","text":"Zoom: cloud recording 'Sprint demo' is now available","label":"info"}
+{"id":"N112","text":"slack #sre: fyi rotating the kafka certs tonight, no downtime expected, no action for app teams","label":"info"}
+{"id":"N113","text":"GitHub: Your personal access token 'laptop-cli' expires in 5 days. Regenerate it to avoid broken scripts.","label":"action"}
+{"id":"N114","text":"Stripe: webhook endpoint https://api.acme.dev/hooks has 0 failures this week","label":"info"}
+{"id":"N115","text":"Welcome our new hire, Ines, joining Data Platform!","label":"info"}
+{"id":"N116","text":"Linear: ENG-1350 created by you","label":"info"}
+{"id":"N117","text":"PagerDuty: INC-21022 resolved by m.okafor. Thanks for the assist.","label":"info"}
+{"id":"N118","text":"email - Carta: your equity grant documents need your e-signature by Sept 30 or the grant lapses","label":"action"}
+{"id":"N119","text":"Vercel: Environment variable STRIPE_SECRET updated in project checkout by jlee","label":"info"}
+{"id":"N120","text":"GitHub: acme/api — 2 new commits pushed to main by Tomás","label":"info"}
+{"id":"N121","text":"Slack: Aisha is now Away","label":"info"}
+{"id":"N122","text":"Sentry: new issue in admin-panel (assigned to you) — 'ZeroDivisionError in usage_report' 412 events/hr and climbing","label":"action"}
+{"id":"N123","text":"Calendar: Company all-hands, Thu 5pm, Auditorium + Zoom","label":"info"}
+{"id":"N124","text":"Review requested on #3080 — but auto-assigned via CODEOWNERS round robin to Jordan; you were removed","label":"info"}
+{"id":"N125","text":"SLACK #infra: terraform plan for prod-vpc shows 0 changes","label":"info"}
+{"id":"N126","text":"linear: comment from Marco on ENG-1340 '@you what repro steps did you use? can't get it to fail locally'","label":"action"}
+{"id":"N127","text":"stripe: Checkout conversion yesterday 3.4% (+0.2)","label":"info"}
+{"id":"N128","text":"Benefits: Your FSA balance is $322.18","label":"info"}
+{"id":"N129","text":"GitHub Actions usage: 71% of included minutes consumed","label":"info"}
+{"id":"N130","text":"Slack huddle ended in #backend (you weren't in it)","label":"info"}
+{"id":"N131","text":"Carla: before I merge the schema change, I need your 👍 on the index choice since it touches your hot path","label":"action"}
+{"id":"N132","text":"PagerDuty weekly: MTTA 3m12s, MTTR 41m for your team","label":"info"}
+{"id":"N133","text":"Vercel: Preview deployment for PR #3070 removed after merge","label":"info"}
+{"id":"N134","text":"email: [Hacker News Digest] Show HN: I built a SQLite in a spreadsheet","label":"info"}
+{"id":"N135","text":"Linear: ENG-1200 priority lowered from High to Low","label":"info"}
+{"id":"N136","text":"Sentry: Ignored issue 'ResizeObserver loop limit exceeded' occurred 2,000 more times","label":"info"}
+{"id":"N137","text":"GitHub: CODEOWNERS change requires approval from @you (sole owner of /packages/auth) on #3092","label":"action"}
+{"id":"N138","text":"Calendar: Dentist — 8:30am (personal)","label":"info"}
+{"id":"N139","text":"slack #product: roadmap review moved to next week, nothing needed from eng","label":"info"}
+{"id":"N140","text":"HR: The parking garage will be closed for resurfacing Sat & Sun.","label":"info"}
+{"id":"N141","text":"CI flaky test detector: 'test_retry_backoff' quarantined automatically","label":"info"}
+{"id":"N142","text":"Stripe: Tax registration reminder handled by Finance; no developer changes needed","label":"info"}
+{"id":"N143","text":"ok so the interview feedback for yesterday's candidate is the last one missing from the packet... hiring committee meets at 4","label":"action"}
+{"id":"N144","text":"GitHub: Tomás closed issue #812 'docs typo'","label":"info"}
+{"id":"N145","text":"Vercel: Your team was upgraded to the Pro plan","label":"info"}
+{"id":"N146","text":"Linear: Roadmap 'H2' updated by Dana","label":"info"}
+{"id":"N147","text":"PagerDuty: Service 'notifications' was disabled for maintenance by admin","label":"info"}
+{"id":"N148","text":"#eng-social: board game night friday, bring snacks","label":"info"}
+{"id":"N149","text":"Sentry: Performance issue detected — N+1 query on /orders (assigned to Grace)","label":"info"}
+{"id":"N150","text":"email from customer via support: 'your API docs have a typo on /v2/refunds' — ticket closed by support after fixing docs","label":"info"}
+{"id":"N151","text":"GitHub: The deploy key on acme/legacy-infra was removed","label":"info"}
+{"id":"N152","text":"Ravi: postmortem draft is in the doc. Your section (timeline 14:02–14:40) is still blank — review mtg is Thursday","label":"action"}
+{"id":"N153","text":"Calendar: 'Focus time' block auto-added by Clockwise","label":"info"}
+{"id":"N154","text":"Stripe: 12 customers upgraded to the Team plan this week","label":"info"}
+{"id":"N155","text":"Slack: New message in #help-kubernetes (you are not mentioned)","label":"info"}
+{"id":"N156","text":"CI ❌ release/2.14 #812 — failure in 'integration-payments', owner: Jordan (already investigating)","label":"info"}
+{"id":"N157","text":"Linear: ENG-1311 'Upgrade redis client' — you were removed as assignee","label":"info"}
+{"id":"N158","text":"Okta: your password will expire in 3 days. Change it now to keep access.","label":"action"}
+{"id":"N159","text":"GitHub: gist 'kubectl aliases' starred by 2 people","label":"info"}
+{"id":"N160","text":"Sentry: Quota warning — 80% of monthly errors used (org admins notified)","label":"info"}
+{"id":"N161","text":"Vercel: Log drain to Datadog reconnected","label":"info"}
+{"id":"N162","text":"Zoe (PM): need a go/no-go from you on launching bulk export Tuesday — your call, you know the risk better than me","label":"action"}
+{"id":"N163","text":"HR: Reminder — submit your timesheet","label":"info"}
+{"id":"N164","text":"(timesheets are only required for contractors — FTEs please ignore the previous reminder)","label":"info"}
+{"id":"N165","text":"PagerDuty: Override — Jordan covering your on-call shift Sat 09:00-21:00","label":"info"}
+{"id":"N166","text":"GitHub: acme/api Wiki page 'Runbooks' edited","label":"info"}
+{"id":"N167","text":"Stripe: A connected account completed onboarding","label":"info"}
+{"id":"N168","text":"Slack #backend: Jordan: TIL postgres has a `MERGE` statement lol","label":"info"}
+{"id":"N169","text":"Sentry: Your saved search 'unhandled prod' has 0 new results","label":"info"}
+{"id":"N170","text":"grace pinged: the load test results look off vs your baseline, can you sanity-check the numbers in the sheet? want to present them at 3","label":"action"}
+{"id":"N171","text":"Linear: Issue template 'Bug report' updated by admin","label":"info"}
+{"id":"N172","text":"Vercel: Cron job 'cleanup-sessions' executed successfully","label":"info"}
+{"id":"N173","text":"email: Your AWS certification exam is confirmed for Oct 12","label":"info"}
+{"id":"N174","text":"GitHub: PR #3099 'fix: nil map panic' merged by rsingh (you were a reviewer; already approved)","label":"info"}
+{"id":"N175","text":"CI: Docker image acme/api:3.41.0 pushed to registry","label":"info"}
+{"id":"N176","text":"Calendar: Declined event reminder — 'Vendor demo: FooDB'","label":"info"}
+{"id":"N177","text":"Min in DM: saw your talk slides, really cool! no need to reply","label":"info"}
+{"id":"N178","text":"slack reminder you set: \"answer Tomás about tenant_id\" — 2 hrs overdue","label":"action"}
+{"id":"N179","text":"Stripe: Payment method 'Klarna' enabled by finance on live account","label":"info"}
+{"id":"N180","text":"PagerDuty: Status page updated — all systems operational","label":"info"}
+{"id":"N181","text":"GitHub: Renovate opened 6 PRs in acme/tools","label":"info"}
+{"id":"N182","text":"Linear: Project update posted for 'Search relevance': On track","label":"info"}
+{"id":"N183","text":"Sentry: new comment from Jordan on issue 'Timeout in /api/search' — 'nvm, found it'","label":"info"}
+{"id":"N184","text":"IT: laptop refresh — your MacBook is eligible. Book a swap slot within 14 days or it goes back in the pool.","label":"action"}
+{"id":"N185","text":"#eng-announcements: we're deprecating the old feature flag service end of quarter; migration handled by platform team","label":"info"}
+{"id":"N186","text":"Vercel: Firewall rule 'block bad bots' triggered 2,113 times","label":"info"}
+{"id":"N187","text":"GitHub: Li Wei pushed 3 commits to feat/event-bus-v2","label":"info"}
+{"id":"N188","text":"Calendar: 'Offsite logistics' — you are optional","label":"info"}
+{"id":"N189","text":"Aisha: nvm on the schema q, Carla picked one. ignore my earlier msg","label":"info"}
+{"id":"N190","text":"Slack #incidents: SEV3 declared for delayed emails; IC = Ravi","label":"info"}
+{"id":"N191","text":"PagerDuty: you've been added as responder to INC-21040 by IC Ravi — needs someone who knows the mailer queue","label":"action"}
+{"id":"N192","text":"Stripe: Balance summary for September available in Dashboard","label":"info"}
+{"id":"N193","text":"Linear: ENG-1360 'Investigate email delays' linked to INC-21040","label":"info"}
+{"id":"N194","text":"CI: nightly benchmarks posted — no regressions > 2%","label":"info"}
+{"id":"N195","text":"GitHub: New collaborator added to acme/sandbox","label":"info"}
+{"id":"N196","text":"email: LinkedIn — 14 people viewed your profile","label":"info"}
+{"id":"N197","text":"Sentry: Crash report 'SIGABRT' in iOS app 5.2.1 — assigned to mobile oncall","label":"info"}
+{"id":"N198","text":"dana: still waiting on ur headcount justification para for the eng planning doc. finance wants it friday","label":"action"}
+{"id":"N199","text":"Vercel: New team member invited: ines@acme.dev","label":"info"}
+{"id":"N200","text":"Slack: Grace set a reminder for the channel","label":"info"}
+{"id":"N201","text":"GitHub: review requested on #3104 — '[DRAFT] do not review yet, just parking this'","label":"info"}
+{"id":"N202","text":"Calendar: Weekly sync canceled this week","label":"info"}
+{"id":"N203","text":"PagerDuty: Heartbeat check 'cron-billing' missed — auto-resolved 2m later","label":"info"}
+{"id":"N204","text":"Linear: Marco assigned ENG-1371 to himself","label":"info"}
+{"id":"N205","text":"The flaky test you asked about? Turned out it's in your module's teardown. Want me to hand it back to you or keep poking?","label":"action"}
+{"id":"N206","text":"Stripe: Webhook signing secret rotation completed by jlee","label":"info"}
+{"id":"N207","text":"Sentry: Weekly digest for team Payments","label":"info"}
+{"id":"N208","text":"Slack #wins: Support CSAT hit 96% this month!","label":"info"}
+{"id":"N209","text":"GITHUB: acme/api — required status check 'sast' added to main","label":"info"}
+{"id":"N210","text":"email: Your Figma trial ends in 7 days (the company has an org license; this is your personal account)","label":"info"}
+{"id":"N211","text":"CI: artifacts older than 90 days were purged","label":"info"}
+{"id":"N212","text":"Legal: we got a subpoena-adjacent data request; since you built the audit log exporter, pls join a 20-min call Wed and bring the export format spec","label":"action"}
+{"id":"N213","text":"Vercel: Edge Config 'flags' updated","label":"info"}
+{"id":"N214","text":"Linear: SLA breached on ENG-1290 (team: Support Eng) — owner Min","label":"info"}
+{"id":"N215","text":"GitHub: your fork acme-you/sdk-js is 42 commits behind","label":"info"}
+{"id":"N216","text":"PagerDuty: New integration 'Grafana' added to service 'api'","label":"info"}
+{"id":"N217","text":"Jordan: fixed the thing you flagged yesterday 👍 no need to re-check, it's covered by tests now","label":"info"}
+{"id":"N218","text":"Stripe: Test clock 'renewal-sim' advanced to Oct 1","label":"info"}
+{"id":"N219","text":"Calendar: Tech talk 'Zero-downtime migrations' — you are the speaker. Slides still 'TBD' in the event doc, talk is Tuesday","label":"action"}
+{"id":"N220","text":"Slack: 3 unread messages in #kubernetes-users","label":"info"}
+{"id":"N221","text":"Sentry: Alert rule 'p95 > 2s' muted for 1h by Grace","label":"info"}
+{"id":"N222","text":"GitHub: #3061 now has all required approvals","label":"info"}
+{"id":"N223","text":"HR: Updated travel policy PDF attached. Effective Nov 1.","label":"info"}
+{"id":"N224","text":"Linear: Rsingh commented on ENG-1340: 'I can take the repro if nobody else does'","label":"info"}
+{"id":"N225","text":"vercel: build minutes reset for the new billing period","label":"info"}
+{"id":"N226","text":"CI: merge queue — your PR #3044 is 2nd in line","label":"info"}
+{"id":"N227","text":"CI: merge queue kicked out PR #3044 — conflict with #3099 in go.sum. Rebase needed.","label":"action"}
+{"id":"N228","text":"Stripe: A customer updated their billing email","label":"info"}
+{"id":"N229","text":"email: GopherCon early bird ends Friday","label":"info"}
+{"id":"N230","text":"PagerDuty: Schedule 'core-platform-secondary' published for October","label":"info"}
+{"id":"N231","text":"Slack: Ines joined #backend","label":"info"}
+{"id":"N232","text":"Ines (new hire, you're her onboarding buddy): hi!! my laptop is set up but I don't have repo access yet, not sure who to ask","label":"action"}
+{"id":"N233","text":"GitHub: acme org — SAML SSO enforcement enabled","label":"info"}
+{"id":"N234","text":"Sentry: 'ECONNREFUSED redis:6379' 5 events in staging (ignored env)","label":"info"}
+{"id":"N235","text":"Linear: cycle 43 created","label":"info"}
+{"id":"N236","text":"Calendar: Interview debrief — you're listed as an FYI attendee only","label":"info"}
+{"id":"N237","text":"Vercel: 'checkout' project rolled back to deployment dpl_8xk by jlee","label":"info"}
+{"id":"N238","text":"Slack #releases: v2.14 release notes draft ready for PM review","label":"info"}
+{"id":"N239","text":"Stripe: Payout schedule changed to daily","label":"info"}
+{"id":"N240","text":"Dependabot security update: critical RCE in your service 'image-resizer' (you're the only listed maintainer). Patch PR #88 can't auto-merge — tests fail.","label":"action"}
+{"id":"N241","text":"GitHub: team @backend was mentioned in an issue","label":"info"}
+{"id":"N242","text":"Workday: Your time off request (Oct 6-8) was approved","label":"info"}
+{"id":"N243","text":"CI: pre-commit hook versions auto-updated","label":"info"}
+{"id":"N244","text":"PagerDuty: INC-21040 resolved — thx all, postmortem not required for SEV3","label":"info"}
+{"id":"N245","text":"Linear: ENG-1302 closed as Won't Fix","label":"info"}
+{"id":"N246","text":"Sentry: Your GitHub integration needs re-authorization (org admin will handle)","label":"info"}
+{"id":"N247","text":"Zoe: customers are asking if bulk export handles >1M rows. I told them I'd get back tmrw — what should I say?","label":"action"}
+{"id":"N248","text":"Slack #random: hot take, tabs > spaces","label":"info"}
+{"id":"N249","text":"Stripe: 99.99% API uptime last 30 days","label":"info"}
+{"id":"N250","text":"GitHub: Release draft v2.15.0-rc1 created by release-bot","label":"info"}
+{"id":"N251","text":"email: meeting notes from 'Event Bus v2 dry run' (you missed it) — action items assigned to Li","label":"info"}
+{"id":"N252","text":"Vercel: Analytics — 18% more visitors this week","label":"info"}
+{"id":"N253","text":"Calendar: 'Sprint planning' — Marco added a note: estimates due from each IC before the meeting, yours are missing for 4 tickets","label":"action"}
+{"id":"N254","text":"CI: Terraform drift detected in sandbox account (auto-reconciled)","label":"info"}
+{"id":"N255","text":"Slack: Min pinned a message in #frontend","label":"info"}
+{"id":"N256","text":"Linear: ENG-1340 status → In Review (by rsingh)","label":"info"}
+{"id":"N257","text":"github — rsingh: hey, i put up the fix for ENG-1340 in #3110 since you were swamped. mind giving it a look? touches your auth middleware","label":"action"}
+{"id":"N258","text":"Sentry: 'CSP violation' events filtered by inbound rules","label":"info"}
+{"id":"N259","text":"PagerDuty: Your notification rules were updated","label":"info"}
+{"id":"N260","text":"HR: Halloween costume contest signups open","label":"info"}
+{"id":"N261","text":"Stripe: 2 failed payments retried successfully by Smart Retries","label":"info"}
+{"id":"N262","text":"GitHub: comment on #3044 from bot: 'bundle size unchanged'","label":"info"}
+{"id":"N263","text":"slack DM from Ben (VP): got 5 min today? want your honest read on whether we should rewrite the ingest pipeline or keep patching","label":"action"}
+{"id":"N264","text":"Linear: 'Mobile' team created a new label: needs-design","label":"info"}
+{"id":"N265","text":"CI: Node 22 runners now default","label":"info"}
+{"id":"N266","text":"Vercel: Deployment protection enabled on previews","label":"info"}
+{"id":"N267","text":"Calendar: New event 'Pizza Friday'","label":"info"}
+{"id":"N268","text":"Sentry: issue 'ZeroDivisionError in usage_report' marked resolved in next release by you","label":"info"}
+{"id":"N269","text":"GitHub: Your review on #3110 was dismissed because new commits were pushed; the author asked you to take another pass","label":"action"}
+{"id":"N270","text":"Slack #incidents: postmortem for INC-2104 published","label":"info"}
+{"id":"N271","text":"Stripe: Customer portal settings saved","label":"info"}
+{"id":"N272","text":"PagerDuty: Analytics report ready — Q3 incident trends","label":"info"}
+{"id":"N273","text":"email: the approval you gave on the deploy-freeze exception has been logged. nothing else needed","label":"info"}
+{"id":"N274","text":"Linear: ENG-1380 'Rewrite ingest pipeline spike' created by Ben, unassigned","label":"info"}
+{"id":"N275","text":"GitHub: acme/api — 'Fix typo in README' opened by first-time contributor","label":"info"}
+{"id":"N276","text":"Tomás: thanks, got it from Carla actually. we're good","label":"info"}
+{"id":"N277","text":"Vercel: SSO login detected from new device (you) — Chrome on macOS","label":"info"}
+{"id":"N278","text":"Sentry: Auth token for CLI created","label":"info"}
+{"id":"N279","text":"Calendar: RSVP needed — 'Staff eng offsite session: tech strategy'; host needs headcount + one topic proposal per attendee by Wed","label":"action"}
+{"id":"N280","text":"CI: 'deploy-prod' requires manual approval from a service owner (you) — waiting 38m","label":"action"}
+{"id":"N281","text":"Slack #backend: TIL you can EXPLAIN (ANALYZE, BUFFERS) in pg_stat_statements? (you can't, ignore me)","label":"info"}
+{"id":"N282","text":"Stripe: Terminal reader 'Front desk' went offline","label":"info"}
+{"id":"N283","text":"GitHub: someone forked acme/tiny-cron","label":"info"}
+{"id":"N284","text":"Linear: SLA warning on ENG-1340 cleared","label":"info"}
+{"id":"N285","text":"PagerDuty: 'api' service health — degraded → operational","label":"info"}
+{"id":"N286","text":"HR: Peer feedback request — Jordan asked for your feedback on their performance review, due Oct 10","label":"action"}
+{"id":"N287","text":"Sentry: Release 2026.09.22 deployed to production (4 commits, 0 suspect)","label":"info"}
+{"id":"N288","text":"Vercel: Preview comments enabled for team","label":"info"}
+{"id":"N289","text":"email: Your GitHub Sponsors payment went through","label":"info"}
+{"id":"N290","text":"Slack: Jamie shared a doc in #eng-leads (read-only, informational)","label":"info"}
+{"id":"N291","text":"Linear: 'Search relevance' milestone M2 reached","label":"info"}
+{"id":"N292","text":"Aisha: just a heads-up — no need to do anything — the staging DB will be restored from snapshot at 6pm","label":"info"}
+{"id":"N293","text":"CI: GitHub Actions cache evicted for acme/web","label":"info"}
+{"id":"N294","text":"Stripe: new login to Dashboard from IP 203.0.113.9 (Finance - Alex)","label":"info"}
+{"id":"N295","text":"GitHub: Copilot code review left 3 suggestions on #3110 (non-blocking)","label":"info"}
+{"id":"N296","text":"Calendar: 'Coffee chat w/ Grace' tomorrow 10:30","label":"info"}
+{"id":"N297","text":"PagerDuty: Rotation handoff note from Jordan — 'quiet shift, nothing pending'","label":"info"}
+{"id":"N298","text":"Sentry: Org-wide 2FA now required","label":"info"}
+{"id":"N299","text":"slack DM from Ines: thanks for sorting access!! all good now 🙌","label":"info"}

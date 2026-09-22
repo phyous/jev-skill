@@ -1,0 +1,200 @@
+{"id":"I0","title":"Webhook retries fire twice after a 502 from our endpoint","label":"bug"}
+{"id":"I1","title":"Would be great if the dashboard let us pin favorite projects to the sidebar","label":"feature"}
+{"id":"I2","title":"How do I rotate API keys without downtime for the Python SDK?","label":"question"}
+{"id":"I3","title":"why does the node sdk return undefined for customer.email when the field is clearly set in the UI??","label":"bug"}
+{"id":"I4","title":"Honestly exhausting that there's no dark mode in the admin console in 2026","label":"feature"}
+{"id":"I5","title":"Getting 429 Too Many Requests on bulk import — what are the actual rate limits per org?","label":"question"}
+{"id":"I6","title":"go-sdk: context cancellation leaks goroutines in StreamEvents","label":"bug"}
+{"id":"I7","title":"Support for SAML SSO with Okta group mapping","label":"feature"}
+{"id":"I8","title":"is there a recommended way to paginate invoices in ruby, cursor vs offset?","label":"question"}
+{"id":"I9","title":"CSV export truncates rows past 10k silently","label":"bug"}
+{"id":"I10","title":"Our finance team keeps manually copying numbers into Excel every Monday because nothing schedules reports","label":"feature"}
+{"id":"I11","title":"Does the Java client support Java 8 still or do we need 17+?","label":"question"}
+{"id":"I12","title":"Is it expected that deleting a workspace also removes audit logs from the other tenant? Seems off.","label":"bug"}
+{"id":"I13","title":"add retry/backoff config option to the TS client","label":"feature"}
+{"id":"I14","title":"Saw 'SSL: CERTIFICATE_VERIFY_FAILED' behind corporate proxy — where do I point the SDK at our CA bundle?","label":"question"}
+{"id":"I15","title":"Timezone offset applied twice on scheduled jobs for Australia/Adelaide","label":"bug"}
+{"id":"I16","title":"Terraform provider for managing environments + secrets","label":"feature"}
+{"id":"I17","title":"Clarification on data residency: does EU region keep backups in EU as well?","label":"question"}
+{"id":"I18","title":"[iOS SDK] crash on launch w/ Xcode 17 beta — EXC_BAD_ACCESS in AnalyticsQueue.flush","label":"bug"}
+{"id":"I19","title":"It's kind of absurd we can't bulk-assign seats; clicking 300 users one by one took Priya all afternoon","label":"feature"}
+{"id":"I20","title":"what's the difference between a Project token and a Personal token re: permissions","label":"question"}
+{"id":"I21","title":"Search returns stale results for ~5 min after an update","label":"bug"}
+{"id":"I22","title":"Allow custom domains for hosted checkout page","label":"feature"}
+{"id":"I23","title":"Where are webhook signing secrets documented? Can't find it after the docs redesign","label":"question"}
+{"id":"I24","title":"py sdk 4.2.0 breaks on import: ModuleNotFoundError: No module named 'typing_extensions'","label":"bug"}
+{"id":"I25","title":"Expose idempotency keys in the CLI","label":"feature"}
+{"id":"I26","title":"Can someone explain how usage-based billing prorates when we upgrade mid-cycle?","label":"question"}
+{"id":"I27","title":"Anyone else seeing the invite email link go to a 404 since yesterday? Tried three browsers.","label":"bug"}
+{"id":"I28","title":"feature req: granular RBAC so contractors can view but not export","label":"feature"}
+{"id":"I29","title":"Error 'invalid_grant' during OAuth — is that my clock skew or your side? Just want to understand the flow","label":"question"}
+{"id":"I30","title":"Android SDK: ProGuard strips model classes, JSON deserialization returns nulls","label":"bug"}
+{"id":"I31","title":"Please, a changelog RSS feed. Refreshing the releases page is not a strategy.","label":"feature"}
+{"id":"I32","title":"Best practice for storing tenant IDs — metadata field or separate customer object?","label":"question"}
+{"id":"I33","title":"Memory usage climbs unbounded in the .NET client when streaming large exports","label":"bug"}
+{"id":"I34","title":"GraphQL endpoint alongside REST?","label":"feature"}
+{"id":"I35","title":"hi, new here. how do i get a sandbox account for testing before we pay","label":"question"}
+{"id":"I36","title":"Role dropdown shows 'Admin' but saves as 'Viewer'","label":"bug"}
+{"id":"I37","title":"Slack notifications when a deploy fails would save my team from staring at the status page","label":"feature"}
+{"id":"I38","title":"Is the 'events.list' endpoint eventually consistent? Docs are ambiguous","label":"question"}
+{"id":"I39","title":"Rust crate panics: called Option::unwrap() on a None value in parse_headers","label":"bug"}
+{"id":"I40","title":"Let admins enforce 2FA org-wide","label":"feature"}
+{"id":"I41","title":"We hit a 'quota exceeded' toast but billing page shows 40% used. Which number is authoritative?","label":"question"}
+{"id":"I42","title":"Pagination 'next' cursor loops back to page 1 on the audit endpoint","label":"bug"}
+{"id":"I43","title":"Kotlin coroutines-first API instead of callbacks","label":"feature"}
+{"id":"I44","title":"Any plans for a PHP SDK or should we just hit the REST API directly?","label":"question"}
+{"id":"I45","title":"Why would the date picker let me choose Feb 30? Submitting it then crashes the report builder.","label":"bug"}
+{"id":"I46","title":"The fact that API logs only go back 24 hours makes debugging customer tickets from last week impossible","label":"feature"}
+{"id":"I47","title":"How are soft-deleted records handled in the sync API — returned with a flag or omitted?","label":"question"}
+{"id":"I48","title":"Dashboard charts render blank in Safari 19","label":"bug"}
+{"id":"I49","title":"Batch endpoint for creating up to 1000 contacts per request","label":"feature"}
+{"id":"I50","title":"quick q: does the free tier include webhooks","label":"question"}
+{"id":"I51","title":"TypeError: Cannot read properties of null (reading 'id') when calling subscriptions.cancel() on already-cancelled sub","label":"bug"}
+{"id":"I52","title":"Wish list: keyboard shortcuts in the ticket view (j/k navigation like Gmail)","label":"feature"}
+{"id":"I53","title":"I'm confused about scopes — does read:billing imply read:customers?","label":"question"}
+{"id":"I54","title":"Double charge on annual renewal for org acme-labs","label":"bug"}
+{"id":"I55","title":"Mobile app needs offline mode, field techs lose everything in basements","label":"feature"}
+{"id":"I56","title":"When I see ECONNRESET in logs during long polls, should I just reconnect or is something misconfigured?","label":"question"}
+{"id":"I57","title":"SDK version header reports 0.0.0-dev in the published npm package","label":"bug"}
+{"id":"I58","title":"Webhooks: add filtering by event type at subscription level","label":"feature"}
+{"id":"I59","title":"Is there a status page or RSS for incidents?","label":"question"}
+{"id":"I60","title":"Hmm, is the Retry-After header supposed to be in milliseconds? Our client slept for 16 hours.","label":"bug"}
+{"id":"I61","title":"Every time I onboard a new client I have to recreate the same 14 custom fields by hand. Templates pls.","label":"feature"}
+{"id":"I62","title":"Recommended approach for testing webhooks locally with ngrok vs your CLI tunnel?","label":"question"}
+{"id":"I63","title":"Unicode names (e.g. Zoë, 李雷) get mangled into ?? in PDF invoices","label":"bug"}
+{"id":"I64","title":"OpenTelemetry tracing integration for the Go and Python SDKs","label":"feature"}
+{"id":"I65","title":"Can we self-host the enterprise edition in an air-gapped network?","label":"question"}
+{"id":"I66","title":"Logout doesn't invalidate refresh tokens","label":"bug"}
+{"id":"I67","title":"Filter audit log by actor","label":"feature"}
+{"id":"I68","title":"Our security team asks: are API keys hashed at rest? Need an answer for SOC2 questionnaire","label":"question"}
+{"id":"I69","title":"Swift package fails to resolve: checksum mismatch for binary target","label":"bug"}
+{"id":"I70","title":"no way to undo an accidental archive?? lost a whole board this morning and support said it's by design","label":"feature"}
+{"id":"I71","title":"What happens to in-flight requests during your scheduled maintenance windows?","label":"question"}
+{"id":"I72","title":"Sorting by 'Last active' puts nulls at top in desc AND asc","label":"bug"}
+{"id":"I73","title":"Provide a typed error hierarchy in the TypeScript SDK instead of generic Error","label":"feature"}
+{"id":"I74","title":"Getting 'Invalid signature' on every webhook — am I supposed to verify against the raw body or parsed JSON?","label":"question"}
+{"id":"I75","title":"Regression in 3.8.1: upload() ignores the timeout param","label":"bug"}
+{"id":"I76","title":"Zapier integration","label":"feature"}
+{"id":"I77","title":"do you guys have a public roadmap somewhere?","label":"question"}
+{"id":"I78","title":"Could the CLI be caching old credentials? `whoami` shows my previous account even after `login` succeeds","label":"bug"}
+{"id":"I79","title":"Export dashboards as PNG/PDF for board decks","label":"feature"}
+{"id":"I80","title":"How should we handle the deprecation of v1 endpoints — is there a migration guide with field mappings?","label":"question"}
+{"id":"I81","title":"Notifications bell count never resets to 0","label":"bug"}
+{"id":"I82","title":"Marcus from ops keeps asking me why we can't tag resources by cost center. I don't have a good answer.","label":"feature"}
+{"id":"I83","title":"What's the max payload size for the ingest endpoint?","label":"question"}
+{"id":"I84","title":"Java SDK: HttpClient connection pool never closes, app hangs on shutdown","label":"bug"}
+{"id":"I85","title":"async support for the python client (httpx based?)","label":"feature"}
+{"id":"I86","title":"Is it normal for the Stripe sync to take 6 hours on first run, or should I open a ticket?","label":"question"}
+{"id":"I87","title":"Password reset form accepts an empty password","label":"bug"}
+{"id":"I88","title":"Multi-currency support for invoices (EUR, GBP, JPY)","label":"feature"}
+{"id":"I89","title":"Do webhooks guarantee ordering?","label":"question"}
+{"id":"I90","title":"Accessibility: screen readers announce every table cell as 'button'","label":"bug"}
+{"id":"I91","title":"Tired of copy-pasting the same curl snippet; a Postman collection would help new devs a ton","label":"feature"}
+{"id":"I92","title":"Error code E4021 isn't in the error reference. What does it mean?","label":"question"}
+{"id":"I93","title":"Race condition: two concurrent PATCHes both return 200 but only one change persists","label":"bug"}
+{"id":"I94","title":"Allow webhook endpoints to have multiple secrets during rotation","label":"feature"}
+{"id":"I95","title":"Which IP ranges do outbound webhooks come from, for our firewall allowlist?","label":"question"}
+{"id":"I96","title":"Anyone know why my team's usage graph shows negative API calls on Sept 3rd?","label":"bug"}
+{"id":"I97","title":"Bring back the compact list view that was removed in the October redesign","label":"feature"}
+{"id":"I98","title":"How do I set a custom User-Agent in the Ruby gem?","label":"question"}
+{"id":"I99","title":"Flutter plugin: MissingPluginException on hot restart","label":"bug"}
+{"id":"I100","title":"approval workflow before prod config changes go live","label":"feature"}
+{"id":"I101","title":"Seeing intermittent 504s from us-east-2 around 02:00 UTC. Is this a known maintenance thing or should we investigate our side?","label":"question"}
+{"id":"I102","title":"Emoji in project names breaks the URL slug generator","label":"bug"}
+{"id":"I103","title":"Per-environment feature flags instead of global only","label":"feature"}
+{"id":"I104","title":"Hey team, what's the SLA on the Business plan?","label":"question"}
+{"id":"I105","title":"Customer portal shows other customers' invoices after switching accounts in same tab","label":"bug"}
+{"id":"I106","title":"We moved to Azure AD and now half our people can't log in via SCIM because you only speak Google Workspace","label":"feature"}
+{"id":"I107","title":"Can I use the SDK in a Cloudflare Worker, or does it need Node APIs?","label":"question"}
+{"id":"I108","title":"retrying a failed payment creates a new invoice number instead of reusing","label":"bug"}
+{"id":"I109","title":"Dependabot-friendly: publish SDK releases with proper semver tags on GitHub","label":"feature"}
+{"id":"I110","title":"what does 'status: pending_review' mean on our app listing","label":"question"}
+{"id":"I111","title":"Is the new rate limiter counting OPTIONS preflight requests? Our SPA is getting throttled on page load","label":"bug"}
+{"id":"I112","title":"Add a 'duplicate' action for workflows","label":"feature"}
+{"id":"I113","title":"ImportError after upgrading pydantic to v3 — which SDK version is compatible?","label":"question"}
+{"id":"I114","title":"Session times out after 5 minutes despite 'remember me' being checked","label":"bug"}
+{"id":"I115","title":"C# SDK should target netstandard2.0 so our legacy Framework 4.8 services can use it","label":"feature"}
+{"id":"I116","title":"How do I delete my account and all associated data (GDPR request)?","label":"question"}
+{"id":"I117","title":"The '?' help icon opens docs for the wrong product version","label":"bug"}
+{"id":"I118","title":"Configurable data retention per project","label":"feature"}
+{"id":"I119","title":"Are sandbox and production API keys interchangeable across regions?","label":"question"}
+{"id":"I120","title":"Webhook payload 'amount' is a string in v2 but number in v3 docs; SDK types say number, runtime gives string","label":"bug"}
+{"id":"I121","title":"i'd love a CLI command to tail logs in real time","label":"feature"}
+{"id":"I122","title":"Is there a way to test failed card scenarios in sandbox? Looking for magic card numbers","label":"question"}
+{"id":"I123","title":"Drag-and-drop reorder jumps items back to original position on release","label":"bug"}
+{"id":"I124","title":"Why on earth does every report default to 'Last 7 days'? Let me save a default range.","label":"feature"}
+{"id":"I125","title":"Seeing 'deprecated: use client.v2' warnings — when exactly will v1 methods be removed?","label":"question"}
+{"id":"I126","title":"Search is case sensitive for email addresses","label":"bug"}
+{"id":"I127","title":"HIPAA BAA availability on Pro tier","label":"feature"}
+{"id":"I128","title":"Newbie question: difference between workspace, org, and project?","label":"question"}
+{"id":"I129","title":"TS types: `Customer.metadata` typed as Record<string,string> but API returns nested objects","label":"bug"}
+{"id":"I130","title":"Let us bring our own S3 bucket for attachments","label":"feature"}
+{"id":"I131","title":"How long do you retain webhook delivery attempts in the dashboard?","label":"question"}
+{"id":"I132","title":"Merging two contacts drops all notes from the second one","label":"bug"}
+{"id":"I133","title":"Honestly the lack of an audit trail for API key creation is a blocker for our compliance review","label":"feature"}
+{"id":"I134","title":"Anyone got the Python SDK working with gevent? Monkeypatching seems to deadlock but maybe I'm doing it wrong","label":"question"}
+{"id":"I135","title":"Mass email job sends to unsubscribed recipients","label":"bug"}
+{"id":"I136","title":"Webhook replay button for individual events","label":"feature"}
+{"id":"I137","title":"what's the rationale behind limiting custom fields to 50? is it negotiable on enterprise","label":"question"}
+{"id":"I138","title":"CLI `deploy --dry-run` actually deploys","label":"bug"}
+{"id":"I139","title":"Would you consider an official Helm chart for the on-prem agent?","label":"feature"}
+{"id":"I140","title":"How do I migrate data from the legacy EU-1 cluster to EU-2?","label":"question"}
+{"id":"I141","title":"Anybody know if it's intentional that archived users still count toward our seat total? We're being billed for 12 people who left.","label":"bug"}
+{"id":"I142","title":"React hooks package (useCustomer, useSubscription) would cut our boilerplate in half","label":"feature"}
+{"id":"I143","title":"Getting a 403 on /v2/reports even though my token has admin — is there a separate reports scope I missed?","label":"question"}
+{"id":"I144","title":"iframe embed broken by new CSP header frame-ancestors 'none'","label":"bug"}
+{"id":"I145","title":"Dark mode","label":"feature"}
+{"id":"I146","title":"Is there a sample app showing Next.js App Router + your auth SDK?","label":"question"}
+{"id":"I147","title":"Invoice PDF total differs from line items sum by 1 cent (rounding)","label":"bug"}
+{"id":"I148","title":"make the error messages actually tell me which field failed validation instead of 'Bad Request'","label":"feature"}
+{"id":"I149","title":"Can I downgrade from Enterprise to Team mid-contract?","label":"question"}
+{"id":"I150","title":"Elixir client: Jason.EncodeError on DateTime fields with microseconds","label":"bug"}
+{"id":"I151","title":"Audit export to Splunk/Datadog via streaming","label":"feature"}
+{"id":"I152","title":"Does deleting a customer cascade to their payment methods, or do those linger?","label":"question"}
+{"id":"I153","title":"Charts' y-axis labels overlap when values exceed 1M","label":"bug"}
+{"id":"I154","title":"Our sales reps are drowning — can the CRM sync push deal stages back to HubSpot, not just pull?","label":"feature"}
+{"id":"I155","title":"How to disable telemetry in the CLI for CI environments?","label":"question"}
+{"id":"I156","title":"Feature flags evaluated client-side ignore targeting rules for anonymous users","label":"bug"}
+{"id":"I157","title":"Nested folders for organizing dashboards","label":"feature"}
+{"id":"I158","title":"'Request entity too large' when uploading 30MB file — is 25MB a hard cap or plan-specific?","label":"question"}
+{"id":"I159","title":"did something change with the list endpoint? since this morning `limit=100` only gives back 20","label":"bug"}
+{"id":"I160","title":"Please add an ARM64 build of the CLI for Graviton/M-series","label":"feature"}
+{"id":"I161","title":"Where can I find the OpenAPI spec for v3?","label":"question"}
+{"id":"I162","title":"Webhook endpoint disabled automatically after 3 failures, not 10 as documented","label":"bug"}
+{"id":"I163","title":"Comment threads on records, with @mentions","label":"feature"}
+{"id":"I164","title":"curious how others structure multi-tenant apps on top of this — one org per tenant or one org total?","label":"question"}
+{"id":"I165","title":"Copy-to-clipboard button on API key page copies the masked value ****","label":"bug"}
+{"id":"I166","title":"Having to open a support ticket just to raise our webhook limit feels very 2012","label":"feature"}
+{"id":"I167","title":"Is the SDK thread-safe? Can I share one client instance across worker threads?","label":"question"}
+{"id":"I168","title":"Chrome extension logs user out whenever the popup closes","label":"bug"}
+{"id":"I169","title":"Support Python 3.14 free-threaded builds","label":"feature"}
+{"id":"I170","title":"what timezone are the daily usage buckets in? UTC or account tz","label":"question"}
+{"id":"I171","title":"Hotfix 5.0.3 reintroduced the duplicate event bug from #1182","label":"bug"}
+{"id":"I172","title":"Webhooks signed with Ed25519 as an alternative to HMAC","label":"feature"}
+{"id":"I173","title":"Our QA flagged 'NaN%' in the conversion widget — is that from zero visitors, and how should we interpret it?","label":"question"}
+{"id":"I174","title":"Deleting a tag from settings leaves orphaned tag chips on 400+ records","label":"bug"}
+{"id":"I175","title":"Show API response latency percentiles per endpoint in the usage page","label":"feature"}
+{"id":"I176","title":"How can I verify that a JWT from your auth service hasn't been revoked?","label":"question"}
+{"id":"I177","title":"Ruby gem monkey-patches Hash#to_json globally and breaks Rails serialization","label":"bug"}
+{"id":"I178","title":"Scheduled maintenance banners should be dismissible per user","label":"feature"}
+{"id":"I179","title":"Do you offer nonprofit or education discounts?","label":"question"}
+{"id":"I180","title":"Shouldn't a 'read-only' role be blocked from triggering manual syncs? Our intern just kicked off a full resync.","label":"bug"}
+{"id":"I181","title":"Custom SMTP for transactional emails so they come from our domain","label":"feature"}
+{"id":"I182","title":"After upgrading to v6, `client.charges` is gone. Renamed to payments? Couldn't find it in the upgrade notes.","label":"question"}
+{"id":"I183","title":"Onboarding checklist stuck at 80% even though all steps are green","label":"bug"}
+{"id":"I184","title":"Terraform import support for existing webhooks","label":"feature"}
+{"id":"I185","title":"Recommended retry policy for 409 conflict responses?","label":"question"}
+{"id":"I186","title":"Deno: SDK throws 'process is not defined' at import","label":"bug"}
+{"id":"I187","title":"we genuinely cannot tell which teammate changed the pricing table last week. versioning would've saved us a refund","label":"feature"}
+{"id":"I188","title":"Is there an upper bound on how many environments a project can have?","label":"question"}
+{"id":"I189","title":"Locale fr-CA shows decimal commas in CSV, breaking re-import","label":"bug"}
+{"id":"I190","title":"Allow API keys to be scoped to specific IP ranges","label":"feature"}
+{"id":"I191","title":"hello! the docs mention 'eventual delivery' for exports — roughly how eventual are we talking?","label":"question"}
+{"id":"I192","title":"Websocket reconnect storm: clients reconnect every 200ms with no jitter after server restart","label":"bug"}
+{"id":"I193","title":"Sandbox data reset button","label":"feature"}
+{"id":"I194","title":"Which SDK methods are idempotent by default and which need an Idempotency-Key header?","label":"question"}
+{"id":"I195","title":"Team invites expire instantly for users in UTC+13","label":"bug"}
+{"id":"I196","title":"Jira two-way sync for linked issues","label":"feature"}
+{"id":"I197","title":"Saw 'Deprecated TLS 1.1' in our scanner report against your API domain — do you still accept 1.1 or is that a false positive?","label":"question"}
+{"id":"I198","title":"Export to Parquet produces files Spark can't read (invalid magic bytes)","label":"bug"}
+{"id":"I199","title":"Could the mobile SDK expose a hook for custom consent banners? GDPR folks keep pinging me","label":"feature"}

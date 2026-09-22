@@ -279,6 +279,30 @@ FILTER.append(shuffle_case(
     rank_goal="Which review findings are real security bugs I must fix before release?",
 ))
 
+# Harder, diverse cases generated once by Claude Opus 5.5 (shared with the A/B tasks).
+TASK_DATA = HERE.parent / "tasks" / "data"
+
+
+def _rows(name):
+    return [json.loads(l) for l in (TASK_DATA / f"{name}.jsonl").read_text().splitlines() if l.strip()]
+
+
+for name, key, pos, question, goal in [
+    ("notifications", "text", "action",
+     "The notification requires the engineer to personally do something (review, reply, approve, fix, decide, prepare)",
+     "Which notifications do I need to act on?"),
+    ("commits", "subject", "fix",
+     "The commit fixes a bug, i.e. corrects wrong behavior (not a feature, refactor, docs, test-only, lint, or dependency change)",
+     "Which commits fixed bugs?"),
+    ("findings", "text", "vuln",
+     "The finding describes a confirmed, exploitable security vulnerability (not a hypothetical, hardening tip, or dismissed false positive)",
+     "Which findings are real, exploitable vulnerabilities?"),
+]:
+    rows = _rows(name)
+    FILTER.append({"question": question, "items": [r[key] for r in rows],
+                   "relevant": [i for i, r in enumerate(rows) if r["label"] == pos], "rank_goal": goal,
+                   "source": "claude-opus-5-5 generated"})
+
 RANK = []
 for c in FILTER:
     RANK.append({"goal": c["rank_goal"], "items": c["items"], "relevant": c["relevant"],
@@ -351,6 +375,13 @@ CLASSIFY.append({"labels": {"source": "Application or library source code", "tes
                             "config": "Configuration, build, or tooling settings", "docs": "Documentation"},
                  "items": [a for a, _ in z], "gold": [b for _, b in z]})
 
+
+_issues = _rows("issues")
+CLASSIFY.append({"labels": {"bug": "Something is broken or behaves incorrectly",
+                            "feature": "A request for new or changed functionality",
+                            "question": "Asking how to do something or whether something is supported"},
+                 "items": [r["title"] for r in _issues], "gold": [r["label"] for r in _issues],
+                 "source": "claude-opus-5-5 generated"})
 
 # ===================================================================== PICK
 def claude_page(elements: list[tuple[str, str, str]]) -> str:

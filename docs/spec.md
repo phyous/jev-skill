@@ -178,7 +178,7 @@ Hooks are enabled with `jev hooks enable [guard|tier]`, per harness. See [ADR-00
   3. It allows only when `class == read_only` with confidence ≥ 0.9, and `reversible ≥ 0.9`.
   4. In Codex, `serves_task` is skipped when `turn_id` is present, because the Codex description is phrased as an approval question.
   5. Everything else falls through to the normal prompt.
-- **Never** returns deny. On any error or timeout (500 ms budget) it falls through.
+- **Never** returns deny. On any error or timeout it falls through. The Jev request gets an 8 s budget inside the registered 15 s hook timeout. Typical latency is 100–700 ms.
 - **Key.** Read from the key file, not the environment. Codex strips any environment variable containing `KEY` from hook processes.
 
 ### 7.2 Prompt-tier tag
@@ -221,9 +221,14 @@ model = "jev-latest"
 providers = ["typesafe", "openrouter", "vercel"]   # priority order, failover
 agent_input_price_per_mtok = 3.00                   # for `jev savings`
 
+max_items_per_request = 48                          # per-item questions per request (limits context rot)
+item_max_chars = 1500                               # longer items are clipped; the announcement says how many
+timeout_s = 20.0
+
 [thresholds]
 filter_min = 0.6
 filter_widen_band = 0.15
+rank_widen_band = 0.35
 pick_needs_review_below = 0.7
 classify_low_conf_below = 0.6
 guard_allow_min = 0.9
@@ -234,7 +239,14 @@ min_candidates_pick = 10
 enabled = true
 ```
 
-Keys live at `~/.config/typesafe/keys/<provider>` (mode 0600). `TYPESAFE_API_KEY` in the environment overrides the TypeSafe key file.
+```toml
+[provider_options.cloudflare]
+account_id = "..."
+[provider_options.litellm]
+base_url = "https://litellm.internal"
+```
+
+Keys live at `~/.config/typesafe/keys/<provider>` (mode 0600). `TYPESAFE_API_KEY` in the environment overrides the TypeSafe key file. `JEV_HOME` relocates the whole directory (tests use this). `JEV_PROVIDERS=a,b` overrides the provider order for one invocation. `JEV_QUIET=1` suppresses the announcement.
 
 ## 11. Repository layout
 

@@ -16,11 +16,13 @@ Run each step only if its pre-check fails. After every step, run its post-check.
 | 2 | Install uv | `command -v uv` | `curl -LsSf https://astral.sh/uv/install.sh \| sh` (official installer) | `uv --version` |
 | 3 | Install CLI | `jev --version` equals the target tag | `uv tool install --force git+https://github.com/phyous/jev-skill@<tag>` | `jev --version` |
 | 4a | Claude Code | Plugin listed in `claude plugin list` | `claude plugin marketplace add phyous/jev-skill` then `claude plugin install jev@jev-skill` | Plugin listed |
-| 4b | Codex | Plugin present in the Codex plugin cache | Install the plugin via the Codex marketplace config (`[marketplaces.jev-skill]`) | Plugin present |
+| 4b | Codex | `codex plugin list` shows `jev@jev-skill installed` | `codex plugin marketplace add phyous/jev-skill` then `codex plugin add jev@jev-skill` | Plugin listed |
 | 4c | Other / fallback | `~/.agents/skills/jev/SKILL.md` exists | Copy or symlink `skills/jev` to `~/.agents/skills/jev` | File exists |
 | 5 | Key | `jev status` reports at least one provider configured | `jev auth --web`, then wait for the user (see below) | `jev status` reports a provider |
 | 6 | Verify | — | `jev doctor` | All checks pass |
 | 7 | Report | — | Summarize what was installed, what was skipped, and the next steps | — |
+
+Codex reads the same `.claude-plugin/marketplace.json`, so one marketplace serves both harnesses. It uses `.codex-plugin/plugin.json` for the Codex-specific manifest.
 
 In step 4, the agent runs only the rows for detected harnesses. If the plugin route fails, 4c is the fallback. Hooks are **not** enabled by the install. At the end, the agent offers: "Enable the command guard or prompt-tier hooks? (`jev hooks enable`)"
 

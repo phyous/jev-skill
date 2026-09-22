@@ -35,6 +35,18 @@ Transcript formats (see spec research notes):
 - **Claude Code:** `~/.claude/projects/**/*.jsonl`. `tool_use` / `tool_result` pairs are joined by `tool_use_id`. Denials are `is_error` with "User rejected tool use" or an auto-mode classifier denial.
 - **Codex:** `~/.codex/sessions/**/rollout-*.jsonl` and `archived_sessions/`. Commands appear as `function_call exec_command` or code-mode `custom_tool_call`. Execution is `event_msg item_completed CommandExecution`. Start with **user-initiated** threads only (source from `state_5.sqlite`). The 668 subagent threads skew the distribution.
 
+### Synthetic data must not be templated
+
+The first A/B smoke run was a 300-notification triage task. Claude solved it perfectly without Jev: it noticed the items came from about 14 sentence templates and clustered them with `jq` and `sed`. Real data is not templated, so an A/B built on templated data measures nothing.
+
+The datasets behind the four classification-style tasks are therefore generated once by Claude Opus 5.5 with explicit anti-template instructions. They live in `evals/tasks/data/`: notifications, issues, commits, and findings. The generation instructions:
+
+- no phrase pattern may repeat more than twice;
+- include hard negatives that share keywords with the positive class;
+- include positives that are phrased indirectly.
+
+The gate fixtures reuse these datasets as three extra filter/rank cases and one extra classify case.
+
 ### Privacy
 
 - Transcript-mined evals run **only locally**: `jev eval --local`. No mined data, labels, or results containing content are committed. Only aggregate metrics may be pasted into release notes.
@@ -60,14 +72,14 @@ jev eval tune --local          # sweep thresholds, propose config defaults
 - a prompt,
 - an automated pass/fail check.
 
-| Area | Example tasks |
+| Area | Tasks (`evals/tasks/tasks.py`) |
 |---|---|
-| Log triage | Find the root-cause error in 5k lines of mixed logs |
-| Large-grep refactor | Rename an API used across ~300 hits, some of them false matches |
-| Test-failure triage | 60 failing tests, 3 root causes |
-| Browser | Fill a multi-step form on a local fixture site. Navigate a wiki-race |
-| Bulk classification | Label 200 files or issues into categories |
-| Control | 3 tasks with no triggers, to check that the skill doesn't slow unrelated work |
+| Log triage | `log_root_cause`: root cause in 6k log lines |
+| Search-heavy code work | `grep_refactor` (rename with near-miss names), `env_usage` (which files *read* an env var), `migration_files`, `doc_search` |
+| Test and trace triage | `test_triage` (60 failures, 3 root causes), `stacktrace_owner` (40 traces) |
+| Browser element picking | `snapshot_pick`: 520-element read_page snapshot. A live-browser task needs a headless browser MCP in the harness, which is deferred |
+| Bulk judgment (Opus-generated, non-templated data) | `bulk_classify` (200 issues), `notification_triage` (300), `bugfix_commits` (250), `security_findings` (150) |
+| Control | `control_fix`, `control_explain`, `control_test`: no triggers, to check that the skill doesn't slow unrelated work |
 
 **Arms.** Skill off vs. skill on, 3 runs per task per arm, in both harnesses:
 

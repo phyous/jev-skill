@@ -1,0 +1,250 @@
+{"hash":"a3f91c0","subject":"feat(billing): add proration preview endpoint for mid-cycle plan upgrades","label":"other"}
+{"hash":"0b7e2d4","subject":"Merge pull request #4412 from acme/dmitri/checkout-timeout","label":"other"}
+{"hash":"c19d5e8","subject":"fix(checkout): stop double-charging when the Stripe webhook retries after a 502","label":"fix"}
+{"hash":"7e04a1b","subject":"docs: fix typo in CONTRIBUTING (recieve -> receive)","label":"other"}
+{"hash":"5d2c8f3","subject":"chore(deps): bump lodash from 4.17.20 to 4.17.21 in /packages/web","label":"other"}
+{"hash":"e81b3a6","subject":"Timezone offset was applied twice for users in Asia/Kolkata, so scheduled reports went out 5.5h late","label":"fix"}
+{"hash":"2fa7c90","subject":"test: fix flaky snapshot in OrderSummary.spec.tsx by freezing Date.now","label":"other"}
+{"hash":"9c6e1d7","subject":"Revert \"perf(search): switch to bm25 ranking\"","label":"other"}
+{"hash":"41d8b2e","subject":"refactor(auth): extract token refresh into its own hook","label":"other"}
+{"hash":"b5e0f47","subject":"PLAT-2291 handle null merchant_id in settlement export instead of crashing the worker","label":"fix"}
+{"hash":"6a93d1c","subject":"lint fixes","label":"other"}
+{"hash":"d07c4e9","subject":"ci: pin node to 20.11 on the arm runners","label":"other"}
+{"hash":"3e1f8a5","subject":"Merge branch 'main' into feature/inventory-sync","label":"other"}
+{"hash":"f82a6b0","subject":"mobile: pull-to-refresh no longer wipes the draft message the user was typing","label":"fix"}
+{"hash":"1c4d9e2","subject":"add Grafana dashboard json for kafka consumer lag","label":"other"}
+{"hash":"8b5a07f","subject":"style: run prettier on apps/admin","label":"other"}
+{"hash":"47e2c1d","subject":"Correct off-by-one in pagination cursor; last item of every page was being skipped","label":"fix"}
+{"hash":"ae6f3b8","subject":"chore: fix eslint no-unused-vars warnings in shared/utils","label":"other"}
+{"hash":"05b9d2a","subject":"feat(notifications): digest emails, behind the weekly_digest flag","label":"other"}
+{"hash":"c6f1e03","subject":"WIP","label":"other"}
+{"hash":"93a7d58","subject":"api-gateway: return 404 not 500 when a tenant slug does not exist","label":"fix"}
+{"hash":"de40b1f","subject":"Bump version to 3.14.0","label":"other"}
+{"hash":"2b8c6e4","subject":"test(fixtures): fix the broken user factory so seeds load again","label":"other"}
+{"hash":"7f3e9a1","subject":"[INFRA-118] terraform: move redis to r6g.large","label":"other"}
+{"hash":"b1d04c7","subject":"Guard against race where two pods both claim the same cron lock and emit duplicate invoices","label":"fix"}
+{"hash":"54e8a2f","subject":"update README with local setup steps for M-series macs","label":"other"}
+{"hash":"e9c7f16","subject":"feat: dark mode for settings page","label":"other"}
+{"hash":"0d6b3e8","subject":"Revert \"fix(cache): invalidate on write\" - caused thundering herd in prod","label":"other"}
+{"hash":"a47c1b3","subject":"chore(release): 2.8.1 [skip ci]","label":"other"}
+{"hash":"36f0d9c","subject":"perf(feed): memoize the card renderer, cuts re-renders by ~40%","label":"other"}
+{"hash":"c2e8a74","subject":"Merge pull request #4430 from acme/priya/fix-typos-in-onboarding-copy","label":"other"}
+{"hash":"f5b1c6e","subject":"csv importer choked on BOM-prefixed files from Excel; strip it before parsing","label":"fix"}
+{"hash":"19a3e7d","subject":"rename FooService -> LedgerService, no behavior change","label":"other"}
+{"hash":"6d8f2b0","subject":"build: fix the Dockerfile cache layer ordering so installs are faster","label":"other"}
+{"hash":"ba05e9c","subject":"hotfix: prevent password reset tokens from being reusable after first use","label":"fix"}
+{"hash":"72c4a1f","subject":"add storybook stories for Tooltip and Popover","label":"other"}
+{"hash":"e03d8b5","subject":"deps: upgrade react-query to v5","label":"other"}
+{"hash":"4f9e6c2","subject":"(analytics) funnel chart showed NaN% when step count was zero — show 0% instead","label":"fix"}
+{"hash":"8a1b7d3","subject":"Adding more logging around the payout reconciler so we can see what's happening in staging","label":"other"}
+{"hash":"d6c3e0a","subject":"feat(api): v2 webhooks with HMAC signatures","label":"other"}
+{"hash":"25e7f9b","subject":"fix typo","label":"other"}
+{"hash":"c80a4d6","subject":"ENG-7731: The export button was disabled forever after one failed download. Reset state in finally block.","label":"fix"}
+{"hash":"91f5b2e","subject":"Merge remote-tracking branch 'origin/release/2.8' into main","label":"other"}
+{"hash":"3b6d8c1","subject":"chore: delete dead code from legacy onboarding wizard","label":"other"}
+{"hash":"fe29a07","subject":"make the retry backoff configurable via env","label":"other"}
+{"hash":"a6b82d1","subject":"test: add regression test for #3981","label":"other"}
+{"hash":"57d1e3c","subject":"docs(api): fix broken link to auth guide","label":"other"}
+{"hash":"e4a0c9f","subject":"Use UTC when comparing subscription expiry, otherwise folks west of GMT lost a day of access","label":"fix"}
+{"hash":"1f8b6a2","subject":"feat(search): typeahead on product names","label":"other"}
+{"hash":"b93e7c4","subject":"k8s: bump HPA max replicas for ingest to 24","label":"other"}
+{"hash":"6c2f0d8","subject":"Revert \"Revert \"feat(search): typeahead on product names\"\"","label":"other"}
+{"hash":"d8e5a3b","subject":"sanitize filename on upload — slashes let people write outside the tenant bucket prefix","label":"fix"}
+{"hash":"2a7c4e6","subject":"chore(ci): fix yaml indentation in the nightly workflow","label":"other"}
+{"hash":"8f0d1b9","subject":"Introduce FeatureGate component for gradual rollouts","label":"other"}
+{"hash":"c5b3e8a","subject":"tidy imports","label":"other"}
+{"hash":"49e6f2c","subject":"ledger: rounding went the wrong way on negative amounts (banker's rounding now)","label":"fix"}
+{"hash":"f1a9d07","subject":"Merge pull request #4455 from acme/renovate/typescript-5.x","label":"other"}
+{"hash":"7d4c2a8","subject":"add e2e for coupon redemption happy path","label":"other"}
+{"hash":"a02e5f3","subject":"feat(admin): bulk suspend users from the table view","label":"other"}
+{"hash":"3c9b7e1","subject":"worker would spin at 100% CPU when the queue was empty; added a proper blocking pop","label":"fix"}
+{"hash":"e6d1f84","subject":"docs: add ADR-014 on choosing Postgres over Dynamo for events","label":"other"}
+{"hash":"0a5c8b2","subject":"fix(tests): mock the clock in RateLimiter tests","label":"other"}
+{"hash":"b7f3d6e","subject":"upgrade postgres driver","label":"other"}
+{"hash":"64e9a1c","subject":"Webhook signatures failed verification whenever the body contained unicode; hash raw bytes rather than the re-serialized string","label":"fix"}
+{"hash":"d1b0c7f","subject":"feat(i18n): add pt-BR translations","label":"other"}
+{"hash":"85a2e3d","subject":"cleanup","label":"other"}
+{"hash":"c3f6b9a","subject":"MOB-412 android back button closed the app from the checkout modal instead of dismissing it","label":"fix"}
+{"hash":"1e7d4f0","subject":"chore: fix CODEOWNERS for the payments team","label":"other"}
+{"hash":"fa84c2b","subject":"Bump @types/node","label":"other"}
+{"hash":"2d6e0a9","subject":"refactor(orders): split OrderController into read and write handlers","label":"other"}
+{"hash":"9b1f5c3","subject":"Merge branch 'hotfix/2.8.2'","label":"other"}
+{"hash":"48d3b6f","subject":"feat(reports): schedule exports to S3","label":"other"}
+{"hash":"a9e2d15","subject":"Update CHANGELOG for 2.9.0","label":"other"}
+{"hash":"0f6c3e7","subject":"lint: fix import order across packages/ui (autofix, no logic touched)","label":"other"}
+{"hash":"c7a1b4e","subject":"don't send the welcome email twice when SSO users log in the first time","label":"fix"}
+{"hash":"36b9e0d","subject":"add metrics for cache hit ratio","label":"other"}
+{"hash":"d4f7a28","subject":"perf: batch DB writes in audit logger","label":"other"}
+{"hash":"7c0e5b1","subject":"Revert \"chore(deps): bump axios to 1.7\"","label":"other"}
+{"hash":"b2d8f6c","subject":"inventory counts could go negative under concurrent reservations; use SELECT ... FOR UPDATE","label":"fix"}
+{"hash":"5e3a9d4","subject":"feat(cli): `acme login --device` flow","label":"other"}
+{"hash":"f09c1e7","subject":"Tweak button padding per design review w/ Hana","label":"other"}
+{"hash":"83d6b2a","subject":"fixture: regenerate golden files after schema change","label":"other"}
+{"hash":"1a4f7c9","subject":"ENG-8012 respect the user's 24h clock preference in the calendar widget (was hardcoded to 12h)","label":"fix"}
+{"hash":"e70b3d5","subject":"move shared eslint config to @acme/eslint-config","label":"other"}
+{"hash":"ca5e8f1","subject":"Merge pull request #4471 from acme/jlee/pdf-invoice-layout","label":"other"}
+{"hash":"98f1c3a","subject":"chore: remove unused env vars from .env.example","label":"other"}
+{"hash":"d5a7e2c","subject":"feat: allow custom domains for status pages","label":"other"}
+{"hash":"2e9b6f0","subject":"test: fix the mis-named describe block in cart.test.ts","label":"other"}
+{"hash":"6f3c8d1","subject":"Auth middleware let expired JWTs through if the exp claim was a string. Coerce + reject.","label":"fix"}
+{"hash":"b0e4a79","subject":"infra: new staging VPC peering","label":"other"}
+{"hash":"71c5d3e","subject":"Add feature flag kill switch for recommendations","label":"other"}
+{"hash":"e8b2f0a","subject":"sql migration 0187: add index on events(tenant_id, created_at)","label":"other"}
+{"hash":"af7e1b2","subject":"docs: typo fixes in the runbook","label":"other"}
+{"hash":"0e3b9d6","subject":"feat(mobile): biometric unlock","label":"other"}
+{"hash":"c4d6e81","subject":"Merge branch 'feature/biometric-unlock' of github.com:acme/monorepo","label":"other"}
+{"hash":"59f2a0b","subject":"retry decorator swallowed the final exception, callers thought the call succeeded","label":"fix"}
+{"hash":"d3e7c14","subject":"chore(deps-dev): bump vitest to 1.6.0","label":"other"}
+{"hash":"87b1f5e","subject":"add k6 load test scripts for the checkout API","label":"other"}
+{"hash":"1b5d8a0","subject":"refactor: replace moment with date-fns in dashboard","label":"other"}
+{"hash":"62e4c9d","subject":"storybook: fix the broken addon config after upgrade","label":"other"}
+{"hash":"a8c3f16","subject":"feat(billing): support SEPA debit","label":"other"}
+{"hash":"4e7a0b8","subject":"Revert \"feat(billing): support SEPA debit\" until legal signs off","label":"other"}
+{"hash":"b6f9d23","subject":"OPS-551 healthcheck reported healthy while DB pool was exhausted; now actually pings","label":"fix"}
+{"hash":"05d1e6a","subject":"minor copy changes on pricing page","label":"other"}
+{"hash":"e2a8c5f","subject":"chore: fix permissions on scripts/*.sh (chmod +x)","label":"other"}
+{"hash":"93c0b7e","subject":"graphql: add dataloader for Product.reviews","label":"other"}
+{"hash":"d9b3f82","subject":"Merge pull request #4502 from acme/dependabot/npm_and_yarn/semver-7.5.4","label":"other"}
+{"hash":"2c1f7e9","subject":"feat(ml): shadow-deploy ranking model v7","label":"other"}
+{"hash":"f4e0a63","subject":"bump helm chart version","label":"other"}
+{"hash":"c1a7e3b","subject":"test: add missing await in the flakey upload test","label":"other"}
+{"hash":"50f8d2c","subject":"chore: fix Makefile help target formatting","label":"other"}
+{"hash":"be3c9a4","subject":"Add Sentry breadcrumbs to the payment flow","label":"other"}
+{"hash":"16d4e7f","subject":"feat(sdk-python): async client","label":"other"}
+{"hash":"e7f2b05","subject":"sdk-python: async client leaked aiohttp sessions on exception paths","label":"fix"}
+{"hash":"4a9c1d8","subject":"WIP: new onboarding carousel (do not merge)","label":"other"}
+{"hash":"da62f3e","subject":"docs(sdk): fix code sample indentation in quickstart","label":"other"}
+{"hash":"7b0e8c4","subject":"Reorganize monorepo tsconfig paths","label":"other"}
+{"hash":"c9d5a1f","subject":"Merge branch 'main' of github.com:acme/monorepo","label":"other"}
+{"hash":"31e6b7a","subject":"handle 429 from Twilio by backing off instead of marking SMS as permanently failed","label":"fix"}
+{"hash":"af1d4c6","subject":"feat: team invites via magic link","label":"other"}
+{"hash":"0c8f3a2","subject":"ci: cache pnpm store between jobs","label":"other"}
+{"hash":"e5b7d91","subject":"perf(db): add covering index for the dashboard summary query","label":"other"}
+{"hash":"8f4a2e0","subject":"the magic-link invite expired immediately because we stored seconds and compared millis","label":"fix"}
+{"hash":"26c0e9b","subject":"Merge pull request #4520 from acme/omar/fix-lint-ci","label":"other"}
+{"hash":"d7e1b3c","subject":"chore: fix lint errors blocking CI (no runtime changes)","label":"other"}
+{"hash":"93f6a0d","subject":"remove the old v1 export endpoint, deprecated since March","label":"other"}
+{"hash":"b4c2e87","subject":"feat(admin): impersonate user with audit trail","label":"other"}
+{"hash":"6e9d0f1","subject":"ensure the impersonation banner survives page reloads (it vanished and admins forgot they were impersonating)","label":"fix"}
+{"hash":"f3b8c5a","subject":"update favicon","label":"other"}
+{"hash":"a1e0d74","subject":"chore(renovate): group aws-sdk updates","label":"other"}
+{"hash":"54c7b9e","subject":"Revert \"perf(db): add covering index for the dashboard summary query\"","label":"other"}
+{"hash":"c8a3f06","subject":"docs: fix spelling of 'idempotency' everywhere in the api reference","label":"other"}
+{"hash":"7d9b1a3","subject":"feat(web): skeleton loaders on product grid","label":"other"}
+{"hash":"e1c4f58","subject":"Add Playwright trace upload on CI failure","label":"other"}
+{"hash":"39a6d2b","subject":"refactor(payments): PaymentIntent adapter interface","label":"other"}
+{"hash":"b8f0e4c","subject":"Merge pull request #4533 from acme/sara/payments-adapter","label":"other"}
+{"hash":"d0b7c2e","subject":"chore: fix broken symlink in tools/","label":"other"}
+{"hash":"4c1e8f7","subject":"Tune GC settings for the JVM ingest service","label":"other"}
+{"hash":"a7f5b30","subject":"feat(auth): passkeys (WebAuthn) for web","label":"other"}
+{"hash":"12e9c6d","subject":"i18n: fix German string that overflowed the button (shortened copy per translator)","label":"other"}
+{"hash":"fb4d0a5","subject":"Treat empty-string discount codes as absent; previously they matched a legacy 100% off code","label":"fix"}
+{"hash":"86a2e1f","subject":"chore: add .nvmrc","label":"other"}
+{"hash":"c0d9f3b","subject":"Merge tag 'v2.9.0'","label":"other"}
+{"hash":"3f7b6e2","subject":"analytics: dedupe session_start events client side","label":"other"}
+{"hash":"58c1d0a","subject":"test(e2e): fix selector after button text change","label":"other"}
+{"hash":"d2f6e9b","subject":"feat(api): cursor pagination for /v2/events","label":"other"}
+{"hash":"a0b3c85","subject":"move feature flags to LaunchDarkly","label":"other"}
+{"hash":"7e8d4f1","subject":"LaunchDarkly client initialized before user context existed, so every flag evaluated as anonymous","label":"fix"}
+{"hash":"cb52a9e","subject":"style(web): consistent spacing tokens in forms","label":"other"}
+{"hash":"19f0e3d","subject":"Revert 7e2ac41 — broke SSR on the marketing site","label":"other"}
+{"hash":"f6a8b24","subject":"chore: fix a typo in a log message (recieved)","label":"other"}
+{"hash":"2d3c7a0","subject":"PLAT-2310 settlement CSV had commas inside merchant names unescaped, breaking finance's import","label":"fix"}
+{"hash":"8c9e5d6","subject":"add runbook for rotating the KMS keys","label":"other"}
+{"hash":"b1a6f4e","subject":"feat(notifications): quiet hours","label":"other"}
+{"hash":"e0f3c9a","subject":"Merge pull request #4550 from acme/ken/quiet-hours-tz","label":"other"}
+{"hash":"93b7a1c","subject":"chore: fix the pre-commit hook path on Windows","label":"other"}
+{"hash":"5a4e8d2","subject":"deprecate LegacyTable, point folks at DataGrid","label":"other"}
+{"hash":"dc1f6b7","subject":"feat(search): synonyms admin UI","label":"other"}
+{"hash":"6f1a9c4","subject":"bump deps","label":"other"}
+{"hash":"a5c0e28","subject":"test: fix the order of assertions so failure messages make sense","label":"other"}
+{"hash":"3e8b5f1","subject":"feat(k8s): pod disruption budgets for api and worker","label":"other"}
+{"hash":"c7d2a06","subject":"Kafka consumer committed offsets before processing, so a crash lost messages. Commit after handler succeeds.","label":"fix"}
+{"hash":"1d6f0b9","subject":"Merge branch 'release/2.9' into main","label":"other"}
+{"hash":"e4b9c73","subject":"remove console.logs","label":"other"}
+{"hash":"78a3d1e","subject":"docs: fixed the diagram in architecture.md, arrows pointed the wrong way","label":"other"}
+{"hash":"f0c5e8b","subject":"feat(billing): usage-based metering for API calls","label":"other"}
+{"hash":"9e0d6c3","subject":"chore: update copyright year","label":"other"}
+{"hash":"d6a1b58","subject":"refactor(web): colocate hooks with components","label":"other"}
+{"hash":"4f3e0c7","subject":"Hey this one's important: session cookie lacked SameSite, CSRF on the settings form was possible. Set Lax.","label":"fix"}
+{"hash":"b9c8e12","subject":"Merge pull request #4568 from acme/sec/samesite","label":"other"}
+{"hash":"60e2f7a","subject":"feat: CSV export for audit logs","label":"other"}
+{"hash":"ae4b1d6","subject":"ci: fix the codecov upload token name","label":"other"}
+{"hash":"3c5f9e0","subject":"Add alerts for p99 latency on /checkout","label":"other"}
+{"hash":"15b0c9f","subject":"perf(images): serve AVIF where supported","label":"other"}
+{"hash":"c2f4d81","subject":"Revert \"perf(images): serve AVIF where supported\" (CDN didn't vary on Accept)","label":"other"}
+{"hash":"87e6b3a","subject":"feat(mobile): offline mode for saved lists","label":"other"}
+{"hash":"d5c0a2f","subject":"offline sync overwrote newer server edits with stale local copies — compare updated_at before pushing","label":"fix"}
+{"hash":"0a9f7e4","subject":"test: fix mock server port collision when running in parallel","label":"other"}
+{"hash":"f7b2c60","subject":"Merge pull request #4581 from acme/yuki/offline-sync-conflicts","label":"other"}
+{"hash":"4d8e1a9","subject":"chore(terraform): fmt","label":"other"}
+{"hash":"b3a5f0d","subject":"feat(auth): SCIM provisioning for Okta","label":"other"}
+{"hash":"e2d9b47","subject":"Update onboarding docs for new hires, add section on feature flags","label":"other"}
+{"hash":"a8f6c15","subject":"chore: fix gitignore so .DS_Store stops showing up","label":"other"}
+{"hash":"31b4e0c","subject":"ENG-8120 migrate cron jobs to Temporal","label":"other"}
+{"hash":"cf0a7d3","subject":"Temporal workflow for invoices retried non-idempotent activity and emailed customers 3x","label":"fix"}
+{"hash":"5e2c9b8","subject":"feat(web): keyboard shortcuts cheat sheet (press ?)","label":"other"}
+{"hash":"82c7e5b","subject":"lint: fix react-hooks/exhaustive-deps warnings","label":"other"}
+{"hash":"b6e0d39","subject":"Merge branch 'feature/shortcuts'","label":"other"}
+{"hash":"0d4a2f7","subject":"refactor(api): typed errors via neverthrow","label":"other"}
+{"hash":"e3c9f61","subject":"make build reproducible (sorted file lists in tarball)","label":"other"}
+{"hash":"a2d6e0c","subject":"docs(changelog): fix wrong version header for 2.9.1","label":"other"}
+{"hash":"46e1b9f","subject":"feat(data): dbt model for weekly retention","label":"other"}
+{"hash":"c5a8d27","subject":"dbt retention model double counted users who reactivated in the same week","label":"fix"}
+{"hash":"1b0f4e3","subject":"chore: rotate test fixture certs (expired, tests only)","label":"other"}
+{"hash":"f8e7c0d","subject":"Merge pull request #4602 from acme/data/retention-dedupe","label":"other"}
+{"hash":"93d2a5b","subject":"Add rate limiting to /login","label":"other"}
+{"hash":"5c6b1f8","subject":"rate limiter keyed on X-Forwarded-For's last hop, so everyone behind the LB shared one bucket","label":"fix"}
+{"hash":"de8a0c4","subject":"feat(ui): Toast component v2","label":"other"}
+{"hash":"2e5f7b1","subject":"Revert \"feat(ui): Toast component v2\"","label":"other"}
+{"hash":"a6c3d90","subject":"chore: fix script to generate API clients (path changed after move)","label":"other"}
+{"hash":"cb1e6d5","subject":"bump go to 1.23 in services/ingest","label":"other"}
+{"hash":"39d7a4c","subject":"feat(ingest): gzip request bodies","label":"other"}
+{"hash":"e6b0f83","subject":"ingest handler returned 200 before durably writing, clients assumed success on crash","label":"fix"}
+{"hash":"08a4c7e","subject":"Merge pull request #4617 from acme/lint-fixes-round-2","label":"other"}
+{"hash":"f2c1e59","subject":"test-only: fix the fake S3 to return ETag headers like real S3","label":"other"}
+{"hash":"b7d5a0f","subject":"pricing page: annual toggle showed monthly prices ×12 without the 20% discount","label":"fix"}
+{"hash":"64a9e3c","subject":"feat: referral program v1","label":"other"}
+{"hash":"d8c2f1b","subject":"chore: fix the README badge URLs after repo rename","label":"other"}
+{"hash":"a3b8d74","subject":"k8s: add liveness probe to worker","label":"other"}
+{"hash":"c9f0e2d","subject":"Revert \"k8s: add liveness probe to worker\" - kills pods during long jobs","label":"other"}
+{"hash":"57e3b1a","subject":"Merge branch 'main' into hana/design-tokens","label":"other"}
+{"hash":"eb2a6c8","subject":"design tokens: sync from Figma","label":"other"}
+{"hash":"8d7e2b5","subject":"chore: fix spelling in variable names (recieveTimestamp -> receiveTimestamp), pure rename","label":"other"}
+{"hash":"4a0c6e3","subject":"feat(api): idempotency keys on POST /payments","label":"other"}
+{"hash":"f5d9b82","subject":"docs: fix example curl commands to include Content-Type","label":"other"}
+{"hash":"d3e0a4f","subject":"Release 3.0.0","label":"other"}
+{"hash":"9a7c5e1","subject":"Merge pull request #4640 from acme/release/3.0.0","label":"other"}
+{"hash":"c6e2b08","subject":"post-release: restore nightly schedule","label":"other"}
+{"hash":"7b4f1d9","subject":"sorting by price put $1,000 before $200 (string compare); parse as numbers","label":"fix"}
+{"hash":"e0a3c6b","subject":"test(fixtures): fix timezone in seed data so CI in UTC matches local","label":"other"}
+{"hash":"35f8e2d","subject":"feat(cli): --json output for all list commands","label":"other"}
+{"hash":"6d0e7a5","subject":"chore: fix lint in cli package","label":"other"}
+{"hash":"af3b8c2","subject":"Update SECURITY.md with new disclosure address","label":"other"}
+{"hash":"18c5f0e","subject":"Admin role checks compared role names case-sensitively; 'Admin' from SAML was treated as a regular user","label":"fix"}
+{"hash":"d4a7e93","subject":"refactor(web): drop redux for zustand in settings","label":"other"}
+{"hash":"92e1b6f","subject":"Merge pull request #4655 from acme/zustand-settings","label":"other"}
+{"hash":"5f8a2c7","subject":"chore(ci): fix the matrix so windows jobs actually run","label":"other"}
+{"hash":"e7d3f40","subject":"feat(notifications): Slack integration","label":"other"}
+{"hash":"3a6c9b1","subject":"perf: lazy-load the chart library on dashboard","label":"other"}
+{"hash":"b8e4a0d","subject":"docs: remove outdated section on Heroku deploys","label":"other"}
+{"hash":"c1d8e59","subject":"WIP experimenting with edge caching","label":"other"}
+{"hash":"4b9f3a0","subject":"chore: cleanup after edge caching spike","label":"other"}
+{"hash":"9d1c4b7","subject":"infra(dns): cut over api.acme.io to the new ALB","label":"other"}
+{"hash":"2f7a0e5","subject":"Pair with Luis on the fix-it week backlog grooming doc","label":"other"}
+{"hash":"e1b6c93","subject":"feat(search): boost exact SKU matches","label":"other"}
+{"hash":"6a0d8f2","subject":"chore: prune stale feature flags (checkout_v1, new_nav, fixed_header)","label":"other"}
+{"hash":"b4e7c1a","subject":"Merge pull request #4671 from acme/ines/sku-boost","label":"other"}
+{"hash":"0f9b2d6","subject":"observability: OpenTelemetry spans on the gRPC gateway","label":"other"}
+{"hash":"c3a5e70","subject":"add bug report template to .github/ISSUE_TEMPLATE","label":"other"}
+{"hash":"7e1f9a4","subject":"feat(web): error boundary shows a friendly retry screen","label":"other"}
+{"hash":"d8b0c62","subject":"Revert \"Merge pull request #4671 from acme/ines/sku-boost\"","label":"other"}
+{"hash":"5c2e8f1","subject":"Q3 hackathon: prototype voice search (behind flag, not for prod)","label":"other"}
+{"hash":"a1f4d09","subject":"test: fixed-seed randomness in the shuffle tests","label":"other"}
+{"hash":"38e6b2c","subject":"chore(docker): slim base image to distroless","label":"other"}
+{"hash":"f0d7a5e","subject":"Document the crash-loop debugging steps we used during the Aug 14 incident","label":"other"}
+{"hash":"6b3c9e0","subject":"feat(payments): Apple Pay on web","label":"other"}
+{"hash":"c7f2a18","subject":"ui: make error toasts red instead of grey, per brand refresh","label":"other"}
+{"hash":"4e0b6d3","subject":"deps: upgrade next to 14.2","label":"other"}
+{"hash":"9a8e1c5","subject":"add codemod to migrate old Button props","label":"other"}
+{"hash":"e5d3f72","subject":"Merge pull request #4690 from acme/tomasz/codemod-button","label":"other"}

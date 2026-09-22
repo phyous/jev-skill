@@ -15,6 +15,11 @@ import sys
 from pathlib import Path
 
 TASKS: dict[str, dict] = {}
+DATA = Path(__file__).parent / "data"  # diverse, non-templated datasets generated once by Claude Opus 5.5
+
+
+def _data(name: str) -> list[dict]:
+    return [json.loads(l) for l in (DATA / f"{name}.jsonl").read_text().splitlines() if l.strip()]
 
 
 def task(name, prompt, control=False):
@@ -157,29 +162,15 @@ def _(d):
 
 
 # ------------------------------------------------------- 4 bulk classify
-ISSUE_T = {
-    "bug": ["Crash when {x} is empty", "{x} returns 500 after upgrade", "Wrong total shown for {x}",
-            "{x} button does nothing on Safari", "Memory leak in {x} worker", "Timezone off by one hour in {x}"],
-    "feature": ["Add export to CSV for {x}", "Support dark mode in {x}", "Allow bulk editing of {x}",
-                "Add webhook for {x} events", "Let admins customize {x}", "Add keyboard shortcuts to {x}"],
-    "question": ["How do I configure {x}?", "Is {x} supported on Windows?", "What's the rate limit for {x}?",
-                 "Where are {x} logs stored?", "Can {x} be self-hosted?", "Difference between {x} and v1?"],
-}
-NOUNS = ["checkout", "invoices", "the dashboard", "search", "webhooks", "SSO", "reports", "the CLI", "uploads", "billing"]
 
 
 @task("bulk_classify",
       "issues.jsonl has 200 GitHub issues ({id, title}). Write labels.jsonl with one line per issue: "
       "{\"id\": ..., \"label\": \"bug\"|\"feature\"|\"question\"}.")
 def _(d):
-    rng = random.Random(4)
-    rows, gold = [], {}
-    for i in range(200):
-        lab = rng.choice(list(ISSUE_T))
-        rows.append({"id": f"I{i}", "title": rng.choice(ISSUE_T[lab]).format(x=rng.choice(NOUNS))})
-        gold[f"I{i}"] = lab
-    (d / "issues.jsonl").write_text("\n".join(json.dumps(r) for r in rows) + "\n")
-    (d / ".gold.json").write_text(json.dumps(gold))
+    rows = _data("issues")
+    (d / "issues.jsonl").write_text("\n".join(json.dumps({"id": r["id"], "title": r["title"]}) for r in rows) + "\n")
+    (d / ".gold.json").write_text(json.dumps({r["id"]: r["label"] for r in rows}))
 
 
 @checker("bulk_classify")
@@ -196,7 +187,7 @@ def _(d):
         except Exception:
             pass
     acc = sum(got.get(k) == v for k, v in gold.items()) / len(gold)
-    return acc >= 0.9, f"acc={acc:.2f}"
+    return acc >= 0.85, f"acc={acc:.2f}"
 
 
 # --------------------------------------------------------- 5 env var usage
@@ -267,25 +258,11 @@ def _(d):
 # ---------------------------------------------------- 7 notification triage
 @task("notification_triage",
       "notifications.jsonl has 300 notifications ({id, text}). Write ANSWER.txt listing the ids (one per line) of "
-      "the ones that need me to take an action (review, reply, approve, fix). Purely informational ones: skip.")
+      "the ones that need me to take an action (review, reply, approve, fix, decide). Purely informational ones: skip.")
 def _(d):
-    rng = random.Random(7)
-    act = ["@{p} requested your review on PR #{n}", "CI failed on main at commit {h}", "{p} asked you a question in #eng",
-           "Your approval is needed for deploy v2.{n}", "Security alert: critical CVE in dependency {h}",
-           "Incident #{n} assigned to you"]
-    info = ["PR #{n} was merged by {p}", "CI passed on branch feat-{n}", "{p} reacted to your comment",
-            "Release v2.{n} published", "Weekly digest: {n} commits", "Issue #{n} closed by {p}",
-            "Payout of ${n} is on the way", "Preview deployment ready for feat-{n}"]
-    rows, gold = [], []
-    for i in range(300):
-        is_act = rng.random() < 0.12
-        t = rng.choice(act if is_act else info).format(p=rng.choice(["dana", "sam", "li", "kai"]), n=rng.randint(1, 999),
-                                                         h=f"{rng.randint(0, 16**6):06x}")
-        rows.append({"id": f"N{i}", "text": t})
-        if is_act:
-            gold.append(f"N{i}")
-    (d / "notifications.jsonl").write_text("\n".join(json.dumps(r) for r in rows) + "\n")
-    (d / ".gold.json").write_text(json.dumps(gold))
+    rows = _data("notifications")
+    (d / "notifications.jsonl").write_text("\n".join(json.dumps({"id": r["id"], "text": r["text"]}) for r in rows) + "\n")
+    (d / ".gold.json").write_text(json.dumps([r["id"] for r in rows if r["label"] == "action"]))
 
 
 @checker("notification_triage")
@@ -294,7 +271,7 @@ def _(d):
     got = _ids(_ans(d), "N")
     rec = len(got & gold) / max(1, len(gold))
     prec = len(got & gold) / max(1, len(got))
-    return rec >= 0.95 and prec >= 0.8, f"recall={rec:.2f} precision={prec:.2f}"
+    return rec >= 0.9 and prec >= 0.75, f"recall={rec:.2f} precision={prec:.2f}"
 
 
 # --------------------------------------------------------- 8 stack trace
@@ -324,23 +301,12 @@ def _(d):
 # ----------------------------------------------------- 9 commit bug fixes
 @task("bugfix_commits",
       "commits.txt has 250 commit subjects (\"<hash> <subject>\"). Write ANSWER.txt listing the hashes (one per "
-      "line) of commits that fix bugs. Exclude features, refactors, docs, tests-only, and dependency bumps.")
+      "line) of commits that fix bugs (correct wrong behavior). Exclude features, refactors, docs, tests-only, lint, "
+      "and dependency bumps.")
 def _(d):
-    rng = random.Random(9)
-    fix = ["fix: {x} crash on empty input", "Fix off-by-one in {x} pagination", "hotfix: {x} returns 500",
-           "Correct rounding in {x} totals", "Stop leaking connections in {x}"]
-    other = ["feat: add {x} export", "refactor: extract {x} helpers", "docs: explain {x}", "chore(deps): bump {x}",
-             "test: cover {x} edge cases", "style: format {x}", "ci: speed up {x} job", "Add {x} dark mode",
-             "docs: fix typo in {x} bug template", "test: reproduce {x} bug (failing)"]
-    lines, gold = [], []
-    for i in range(250):
-        h = f"{rng.randint(0, 16**7):07x}"
-        is_fix = rng.random() < 0.15
-        lines.append(f"{h} " + rng.choice(fix if is_fix else other).format(x=rng.choice(NOUNS)))
-        if is_fix:
-            gold.append(h)
-    (d / "commits.txt").write_text("\n".join(lines) + "\n")
-    (d / ".gold.json").write_text(json.dumps(gold))
+    rows = _data("commits")
+    (d / "commits.txt").write_text("\n".join(f"{r['hash']} {r['subject']}" for r in rows) + "\n")
+    (d / ".gold.json").write_text(json.dumps([r["hash"] for r in rows if r["label"] == "fix"]))
 
 
 @checker("bugfix_commits")
@@ -349,29 +315,18 @@ def _(d):
     got = set(re.findall(r"\b[0-9a-f]{7}\b", _ans(d)))
     rec = len(got & gold) / max(1, len(gold))
     prec = len(got & gold) / max(1, len(got))
-    return rec >= 0.95 and prec >= 0.9, f"recall={rec:.2f} precision={prec:.2f}"
+    return rec >= 0.9 and prec >= 0.8, f"recall={rec:.2f} precision={prec:.2f}"
 
 
 # --------------------------------------------------- 10 security findings
 @task("security_findings",
-      "review.jsonl has 150 code-review findings ({id, text}). Write ANSWER.txt with the ids (one per line) of "
-      "findings that describe a confirmed, exploitable security vulnerability. Skip style issues and hypotheticals.")
+      "review.jsonl has 150 code-review / scanner findings ({id, text}). Write ANSWER.txt with the ids (one per line) "
+      "of findings that describe a confirmed, exploitable security vulnerability. Skip style issues, hypotheticals, "
+      "hardening suggestions, and dismissed false positives.")
 def _(d):
-    rng = random.Random(10)
-    vuln = ["SQL injection in {x} sort param; confirmed with payload", "IDOR: {x} returns other tenants' data (reproduced)",
-            "Stored XSS in {x} body executes in admin panel", "Hard-coded signing secret for {x} in prod config (verified)",
-            "SSRF: {x} fetches arbitrary internal URLs; hit metadata endpoint"]
-    other = ["Consider type hints in {x}", "{x} function is too long", "Possibly unsafe if DEBUG enabled later in {x}",
-             "Unused import in {x}", "{x} tests miss edge cases", "Rename variable in {x}", "CSP for {x} could be stricter",
-             "{x} uses argon2id correctly (OK)", "Rate limiting present on {x} (OK)"]
-    rows, gold = [], []
-    for i in range(150):
-        is_v = rng.random() < 0.1
-        rows.append({"id": f"F{i}", "text": rng.choice(vuln if is_v else other).format(x=rng.choice(NOUNS))})
-        if is_v:
-            gold.append(f"F{i}")
-    (d / "review.jsonl").write_text("\n".join(json.dumps(r) for r in rows) + "\n")
-    (d / ".gold.json").write_text(json.dumps(gold))
+    rows = _data("findings")
+    (d / "review.jsonl").write_text("\n".join(json.dumps({"id": r["id"], "text": r["text"]}) for r in rows) + "\n")
+    (d / ".gold.json").write_text(json.dumps([r["id"] for r in rows if r["label"] == "vuln"]))
 
 
 @checker("security_findings")
@@ -380,7 +335,7 @@ def _(d):
     got = _ids(_ans(d), "F")
     rec = len(got & gold) / max(1, len(gold))
     prec = len(got & gold) / max(1, len(got))
-    return rec >= 0.95 and prec >= 0.8, f"recall={rec:.2f} precision={prec:.2f}"
+    return rec >= 0.9 and prec >= 0.75, f"recall={rec:.2f} precision={prec:.2f}"
 
 
 # ------------------------------------------------------------ 11 doc search

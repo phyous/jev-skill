@@ -1,0 +1,150 @@
+{"id":"F1","text":"Trailing whitespace in src/routes/orders.ts lines 40-52; prettier would fix.","label":"other"}
+{"id":"F2","text":"Semgrep rule javascript.express.security.audit.xss flagged res.send(template) but template is a compile-time constant string. Dismissed.","label":"other"}
+{"id":"F3","text":"Scanner flagged possible IDOR on the invoice PDF endpoint, but the id is validated against session tenant in a policy middleware; manual attempt to fetch another tenant's doc returned 403. FP.","label":"other"}
+{"id":"F4","text":"consider bumping bcrypt cost factor from 10 to 12 at some point","label":"other"}
+{"id":"F5","text":"N+1 query on dashboard widget load — 212 SELECTs per page render per Datadog APM trace.","label":"other"}
+{"id":"F6","text":"Dependabot: lodash 4.17.20 -> 4.17.21 (prototype pollution in zipObjectDeep). We never call zipObjectDeep; upgrade anyway for hygiene.","label":"other"}
+{"id":"F7","text":"Payroll report filter builds its WHERE clause via string concatenation in ReportDao.java:118 and QA confirmed the field is injectable — arbitrary rows returned. Needs parameterization before release.","label":"vuln"}
+{"id":"F8","text":"Missing `rel=noopener` on two external footer links. low.","label":"other"}
+{"id":"F9","text":"Burp active scan: 'Possible SQL injection' on /search?q= — manual follow-up shows parameterized query via knex; timing delta was network jitter. False positive.","label":"other"}
+{"id":"F10","text":"Function handleSubmit is 340 lines long, recommend splitting.","label":"other"}
+{"id":"F11","text":"Reviewed reset-token generation — 32 bytes from a CSPRNG, HMAC'd with a server secret, 15-min TTL, single use. Not guessable. Implementation is sound.","label":"other"}
+{"id":"F12","text":"CSP header present but includes 'unsafe-inline' for styles; tighten when feasible, no injection sink identified.","label":"other"}
+{"id":"F13","text":"Unused import `crypto` in utils/hash.js","label":"other"}
+{"id":"F14","text":"informational: TLS 1.2 and 1.3 enabled, weak ciphers disabled, HSTS max-age 1y. pass.","label":"other"}
+{"id":"F15","text":"Snyk Code reports hardcoded secret in tests/fixtures/stripe.json — it's the documented sk_test_ placeholder from Stripe docs, not a live key.","label":"other"}
+{"id":"F16","text":"Unrestricted file upload: extension/content-type checks are trivially bypassable and uploads land in a php-executable path. Our engagement confirmed remote code execution as www-data. Critical, fix before launch.","label":"vuln"}
+{"id":"F17","text":"nitpick: variable named `data2` in checkout controller, rename for clarity","label":"other"}
+{"id":"F18","text":"Threat-model note: IF the admin bastion were ever exposed to the internet AND creds leaked, lateral movement could follow. Currently VPN-only, so this is hypothetical.","label":"other"}
+{"id":"F19","text":"session cookie set without Secure flag over http in local dev only; prod terminates TLS at ALB and sets it. no action.","label":"other"}
+{"id":"F20","text":"The /admin/users/export route looked unguarded in the diff, but the @requires_role('admin') decorator is applied globally at the blueprint level; a standard account gets 401. Confirmed guarded.","label":"other"}
+{"id":"F21","text":"GraphQL introspection enabled in staging. Fine for staging; ensure it's off in prod config (it already is).","label":"other"}
+{"id":"F22","text":"perf: memoize the currency formatter, it's re-instantiated on every row.","label":"other"}
+{"id":"F23","text":"Stored XSS in the comment body — markdown renderer passes raw HTML through and the sanitizer allow-list omits onerror attrs. Payload in a comment executes for every viewer of the thread. Repro attached.","label":"vuln"}
+{"id":"F24","text":"CodeQL: 'Clear-text logging of sensitive information' — the field logged is a public order reference, not sensitive. downgraded to note.","label":"other"}
+{"id":"F25","text":"Recommend adding rate limiting to /login as defense-in-depth; no evidence of active brute force, just hardening.","label":"other"}
+{"id":"F26","text":"typo in error message: 'Unautorized'","label":"other"}
+{"id":"F27","text":"JWT signature is verified but the code accepts alg:none tokens because the verify call is wrapped in a try that falls through to a decoded-but-unverified payload. Forged admin token accepted in testing.","label":"vuln"}
+{"id":"F28","text":"Docker base image node:18 has 4 CVEs flagged by Trivy, all in packages not present at runtime (dev tooling). Rebuild on slim to reduce surface.","label":"other"}
+{"id":"F29","text":"access-control matrix reviewed for /reports/* — every role check present and correct. pass, nice work.","label":"other"}
+{"id":"F30","text":"The debug query param only takes effect when NODE_ENV!=production and is stripped by the config loader in prod. verified it's a no-op on the live build. informational.","label":"other"}
+{"id":"F31","text":"Consider structured logging (JSON) instead of printf-style; easier to query in Splunk.","label":"other"}
+{"id":"F32","text":"CORS config checked: origins matched against an explicit allow-list, credentials mode only for those, wildcard never combined with credentials. behaves correctly.","label":"other"}
+{"id":"F33","text":"gosec G404: math/rand used — but only for jittering retry backoff, not security. suppress.","label":"other"}
+{"id":"F34","text":"API returns 500 with a full stack trace on malformed JSON; leaks file paths and framework version. Cosmetic info-leak, low sev, but tidy up the error handler.","label":"other"}
+{"id":"F35","text":"good: parameterized queries used consistently in the new payments module.","label":"other"}
+{"id":"F36","text":"Assessed the avatar-import fetcher for SSRF — it resolves the host, blocks RFC1918/link-local ranges, and disables redirects. Attempt to reach the metadata IP was refused. mitigated.","label":"other"}
+{"id":"F37","text":"deprecated moment.js in use; migrate to date-fns eventually. bundle-size concern more than anything.","label":"other"}
+{"id":"F38","text":"Potential race condition in the coupon redeem path if two requests arrive in the same millisecond — theoretically double-redeem. Could not reproduce across 5k concurrent attempts; row lock appears to hold. Noting for awareness.","label":"other"}
+{"id":"F39","text":"SAML parser reviewed for XXE: the library is initialized with DTD loading and external entities disabled (secure-processing on). crafted entity payloads were rejected. no issue.","label":"other"}
+{"id":"F40","text":"README still references the old repo name; update the clone URL.","label":"other"}
+{"id":"F41","text":"Content-Type sniffing not disabled (no X-Content-Type-Options). Hardening rec; no exploitable vector found given current responses.","label":"other"}
+{"id":"F42","text":"Mass assignment: the user-update handler binds the whole request body to the model, so a normal user can set their own `role` field to admin. Verified privilege escalation in QA env.","label":"vuln"}
+{"id":"F43","text":"checkmarx high 'reflected xss' at /faq?topic= — output is passed through the framework's auto-escaping template; not exploitable. FP.","label":"other"}
+{"id":"F44","text":"Add eslint-plugin-security to CI so we catch these earlier.","label":"other"}
+{"id":"F45","text":"Tested the 'view as' impersonation feature for priv-esc: it gates on an is_staff check and logs an audit event; a normal user's request 403s. working as intended.","label":"other"}
+{"id":"F46","text":"i18n strings hardcoded in three components; move to the locale files.","label":"other"}
+{"id":"F47","text":"aws s3 bucket policy audited: no public access, encryption at rest on, logging enabled. all green.","label":"other"}
+{"id":"F48","text":"Confirmed the /v1/legacy-auth route returns 410 Gone and was removed from routing last sprint; MFA is enforced on the only live path. cleanup done, closing.","label":"other"}
+{"id":"F49","text":"minor: inconsistent quote style, single vs double, across the styles dir.","label":"other"}
+{"id":"F50","text":"Observed that error responses differ between 'user not found' and 'wrong password' on login, a username-enumeration nicety. Low risk, consider unifying the message.","label":"other"}
+{"id":"F51","text":"Dead code: OldPaymentGateway class no longer referenced, safe to delete.","label":"other"}
+{"id":"F52","text":"Directory listing is enabled on the /static route in the apache conf — browsable but only contains public css/js assets. Turn off autoindex for tidiness.","label":"other"}
+{"id":"F53","text":"The 'remember me' cookie stores the raw user id, base64-only, and the app trusts it without a signature — swapping the id logs you in as that user. Account takeover, confirmed.","label":"vuln"}
+{"id":"F54","text":"performance: the profile image is served full-res then CSS-scaled; generate thumbnails.","label":"other"}
+{"id":"F55","text":"note for the team: rotate the SSH host keys next maintenance window, they're 4 years old. no compromise indicated.","label":"other"}
+{"id":"F56","text":"Path traversal in the file-download param — sequences in the filename escape the intended dir and we retrieved application source outside the uploads folder. Canonicalize and confine before serving.","label":"vuln"}
+{"id":"F57","text":"unit test coverage on the cart module dropped to 61%; add cases for the discount edge.","label":"other"}
+{"id":"F58","text":"Header X-Powered-By: Express is present; remove it to avoid advertising the stack. informational.","label":"other"}
+{"id":"F59","text":"webhook endpoint verifies the HMAC signature correctly against the shared secret before processing. good.","label":"other"}
+{"id":"F60","text":"Looked at SSTI risk in report generation: users pick from a fixed template registry by key, never supplying template text, and the engine runs in logic-less mode. no injection surface.","label":"other"}
+{"id":"F61","text":"accessibility: form inputs missing associated labels, screen-reader impact. not security but flagging.","label":"other"}
+{"id":"F62","text":"Zap alert 'Cookie without SameSite' on an analytics cookie that carries no auth context. cosmetic, set Lax anyway.","label":"other"}
+{"id":"F63","text":"suggest pinning github actions to commit SHAs rather than tags, supply-chain hygiene. no incident.","label":"other"}
+{"id":"F64","text":"Antivirus flagged our own pentest payload file in /tmp during the assessment; that's expected, it's our tooling, not a finding against the app.","label":"other"}
+{"id":"F65","text":"Business-logic flaw: the refund API doesn't cap the amount to the original charge, so a negative-quantity line item issues a refund larger than the payment. Reproduced a net-positive refund to a test card.","label":"vuln"}
+{"id":"F66","text":"todo comment left in auth middleware: '// remove before prod'. it's harmless logging but clean it up.","label":"other"}
+{"id":"F67","text":"The env file .env.example is committed — good, it only has placeholder values. verified no real secrets.","label":"other"}
+{"id":"F68","text":"Checked the post-login next param for open redirect — it's rejected unless it starts with a single slash and isn't protocol-relative. off-site targets 400. safe.","label":"other"}
+{"id":"F69","text":"code smell: magic number 86400 sprinkled around, extract a SECONDS_PER_DAY const.","label":"other"}
+{"id":"F70","text":"Reviewed the CSRF protections on state-changing forms: synchronizer tokens present and validated. pass.","label":"other"}
+{"id":"F71","text":"Hypothetically, if the Redis instance lost its password and were reachable, cache poisoning would be possible. It's bound to localhost with auth on, so this remains theoretical.","label":"other"}
+{"id":"F72","text":"Invite tokens: verified they're marked consumed in a transaction on first accept and a replay returns 'already used'. single-use enforced. good.","label":"other"}
+{"id":"F73","text":"perf regression: introducing the new logger added ~40ms p99 to every request. investigate async transport.","label":"other"}
+{"id":"F74","text":"Grype found CVE-2023-xxxxx in a transitive dep, but the vulnerable code path (XML parsing) is never reached from our call graph. no fix required, documented as not-affected.","label":"other"}
+{"id":"F75","text":"The proxy handler logs headers but a redaction middleware masks Authorization/Cookie before anything reaches stdout; grepped CloudWatch, tokens show as [REDACTED]. no leak.","label":"other"}
+{"id":"F76","text":"consider adding integrity (SRI) hashes to the two CDN script tags. hardening.","label":"other"}
+{"id":"F77","text":"the login page over-fetches: it loads the entire icon sprite. lazy-load instead.","label":"other"}
+{"id":"F78","text":"Second-order injection concern noted in the audit log viewer, but the field is written by the system, never user-controlled, so the sink is unreachable. Not exploitable.","label":"other"}
+{"id":"F79","text":"admin panel enforces IP allow-listing and mTLS — checked and working as designed.","label":"other"}
+{"id":"F80","text":"The order-status endpoint returns other customers' order details if you increment the sequential order number; no ownership check on the record. Enumerated several real orders in test. Add an owner filter.","label":"vuln"}
+{"id":"F81","text":"typo'd config key 'maxUplaods' silently ignored, so upload limit is the default. functional bug, not security.","label":"other"}
+{"id":"F82","text":"Recommend enabling Subresource Integrity monitoring and CSP report-uri to catch future issues. proactive.","label":"other"}
+{"id":"F83","text":"the healthcheck endpoint returns commit sha and uptime; minor info disclosure, acceptable for a /healthz. no change.","label":"other"}
+{"id":"F84","text":"We could not break the file-upload validation; magic-byte checks, extension allow-list, and out-of-webroot storage all held up under our attempts. solid.","label":"other"}
+{"id":"F85","text":"DELETE /api/projects/:id — reviewed the handler; it loads the project scoped to the caller's org and 404s if not owned before deleting. cross-account delete attempt failed. authz correct.","label":"other"}
+{"id":"F86","text":"lint: prefer const over let for the never-reassigned bindings in helpers.js.","label":"other"}
+{"id":"F87","text":"the 'forgot password' flow correctly rate-limits and expires tokens at 15 min. verified. good.","label":"other"}
+{"id":"F88","text":"Trufflehog hit on git history — a key that was rotated 2 years ago and is now invalid. no live exposure, but consider a history rewrite for cleanliness.","label":"other"}
+{"id":"F89","text":"Cache-Control missing on the account-settings response, so a shared/proxy cache could retain personal data. No evidence of a shared cache in the path today; add no-store as a precaution.","label":"other"}
+{"id":"F90","text":"NoSQL injection in the login: passing an object instead of a string for the password lets the query match without knowing the password. Authenticated as a real user by supplying an operator. Cast inputs to string.","label":"vuln"}
+{"id":"F91","text":"suggest splitting the mono-migration file into per-table files for reviewability.","label":"other"}
+{"id":"F92","text":"content spoofing possible on the 404 page since it reflects the requested path unencoded into text — but it's text/plain, no script execution. very low, encode anyway.","label":"other"}
+{"id":"F93","text":"Reviewed secrets handling: all pulled from Vault at boot, none in the image layers. checked with dive. clean.","label":"other"}
+{"id":"F94","text":"Verbose GraphQL errors expose the internal schema field names on validation failure — mild info leak, no data exposed. tune error masking in prod.","label":"other"}
+{"id":"F95","text":"ci flake: the e2e suite intermittently times out on the payments spec; unrelated to security, but blocks merges.","label":"other"}
+{"id":"F96","text":"Encryption review: PII columns use AES-256-GCM with keys from KMS, IVs unique per record. correct implementation.","label":"other"}
+{"id":"F97","text":"The multi-step checkout trusts a hidden `price` field posted from the client, so the final charge can be set to any value the client sends. Purchased a $400 item for $0.01 in the test env. Recompute price server-side.","label":"vuln"}
+{"id":"F98","text":"the mobile app pins the API cert; rotation runbook exists and was tested. good posture.","label":"other"}
+{"id":"F99","text":"Timing side-channel in the API-key comparison: it uses === not a constant-time compare. Theoretically leaks key bytes; over the internet the signal is buried in jitter, so practical risk is low. Switch to timingSafeEqual anyway.","label":"other"}
+{"id":"F100","text":"deprecation warning from the ORM about implicit joins; will break on next major. schedule the fix.","label":"other"}
+{"id":"F101","text":"WebSocket auth reviewed: the upgrade handshake validates the session cookie and rejects the connection before any subscribe is possible; channels are scoped to the authenticated user id. solid.","label":"other"}
+{"id":"F102","text":"the analytics beacon fires twice on page load; dedupe to save quota. not security.","label":"other"}
+{"id":"F103","text":"Reviewed the deserialization path: only JSON via a schema-validated parser, no native object deserialization. no gadget risk. pass.","label":"other"}
+{"id":"F104","text":"Header injection theoretically possible if the `filename` reached the Content-Disposition unescaped, but the framework strips CR/LF automatically. verified stripped. not exploitable.","label":"other"}
+{"id":"F105","text":"suggest a pre-commit hook running gitleaks to stop secrets before they land.","label":"other"}
+{"id":"F106","text":"An unauthenticated /metrics endpoint (Prometheus) is exposed on the public interface and includes request paths with embedded user emails as labels. Scraped PII without any credentials. Move it behind auth or an internal ACL.","label":"vuln"}
+{"id":"F107","text":"unnecessary re-render of the whole table on filter change; wrap rows in memo.","label":"other"}
+{"id":"F108","text":"Cookie has Secure+HttpOnly+SameSite=Strict and a sensible expiry. reviewed, all good.","label":"other"}
+{"id":"F109","text":"The 'export my data' GDPR feature includes the internal fraud-risk score in the JSON, which shouldn't be user-visible. Data-classification issue, not an auth bypass. Redact the field.","label":"other"}
+{"id":"F110","text":"Clickjacking check on the transfer-funds page: CSP frame-ancestors 'none' is set and framing was blocked in the browser. protected. pass.","label":"other"}
+{"id":"F111","text":"image alt text missing on the hero banner; a11y and SEO.","label":"other"}
+{"id":"F112","text":"the rate limiter uses a per-IP token bucket; behind Cloudflare all users share the edge IP so limits are too coarse. availability tuning, not a vuln.","label":"other"}
+{"id":"F113","text":"Potential for log injection if newline chars reached the log line, but inputs are JSON-encoded before logging, neutralizing it. checked. fine.","label":"other"}
+{"id":"F114","text":"Reviewed the OAuth flow: state param present and validated, PKCE used, redirect_uri exact-matched. textbook. pass.","label":"other"}
+{"id":"F115","text":"the CHANGELOG wasn't updated for this release; add the entry.","label":"other"}
+{"id":"F116","text":"Two-factor can be disabled via an API call that only requires the current session, not re-authentication or the current OTP, so a hijacked session permanently strips 2FA. Confirmed we turned it off without the code. Require step-up auth.","label":"vuln"}
+{"id":"F117","text":"consider a WAF in front for defense in depth; no specific bypass motivating it, just layered defense.","label":"other"}
+{"id":"F118","text":"the swagger UI is reachable in prod but read-only and behind the same auth as the API; documents public endpoints only. acceptable.","label":"other"}
+{"id":"F119","text":"gcs signed urls are generated with a 10-minute expiry and least-priv scope. reviewed, correct.","label":"other"}
+{"id":"F120","text":"tech debt: the feature-flag service is polled synchronously on the hot path, adding latency. cache it.","label":"other"}
+{"id":"F121","text":"Password handling: the hash is computed over the full input before storage (fixed-width digest, no truncation of the plaintext), and a 72-byte pre-hash guards the bcrypt limit. no collision. reviewed ok.","label":"other"}
+{"id":"F122","text":"prettier and eslint disagree on the arrow-body style; align the configs.","label":"other"}
+{"id":"F123","text":"the CSV export escapes formula-triggering characters (=,+,-,@) to prevent spreadsheet formula execution. verified. good.","label":"other"}
+{"id":"F124","text":"noticed the session doesn't rotate its id after login (fixation risk in theory), but the app issues an entirely new cookie on auth, which mitigates it. checked. ok.","label":"other"}
+{"id":"F125","text":"Broken object-level auth on the messaging API: message ids are UUIDs but the read endpoint doesn't check the requester is a participant, so knowing/guessing an id returns the private message. Retrieved another pair's DM in test.","label":"vuln"}
+{"id":"F126","text":"minor: the loading spinner flashes on cached responses; add a delay.","label":"other"}
+{"id":"F127","text":"Trivy flags the golang stdlib version for a net/http DoS CVE; we're one patch behind. Low, no active exploitation, bump on next build.","label":"other"}
+{"id":"F128","text":"the admin audit log is append-only, checksummed, and shipped to a separate account. tamper-evidence reviewed and solid.","label":"other"}
+{"id":"F129","text":"Tested reflected XSS on search results — the query is rendered via the framework's text interpolation which HTML-encodes, and a script-bearing term appeared inert as literal text. not exploitable.","label":"other"}
+{"id":"F130","text":"performance: bundle is 2.3MB gzipped; code-split the admin routes.","label":"other"}
+{"id":"F131","text":"the /robots.txt lists an admin path, which is harmless but tells scanners where to look. remove the entry, rely on auth.","label":"other"}
+{"id":"F132","text":"Reviewed input validation on the amount field: server enforces min/max, precision, and currency. correct.","label":"other"}
+{"id":"F133","text":"in theory an attacker with DB write could tamper the flags table to enable maintenance mode — but that presupposes full DB compromise, so it's not an independent finding.","label":"other"}
+{"id":"F134","text":"The reset-password endpoint doesn't invalidate existing sessions after a password change, so a session stolen earlier keeps working post-reset. Confirmed old session still authenticated. Revoke sessions on password change.","label":"vuln"}
+{"id":"F135","text":"suggest adding a security.txt with a disclosure contact. good practice.","label":"other"}
+{"id":"F136","text":"the cookie prefix __Host- is used correctly and the domain isn't set. reviewed. nice.","label":"other"}
+{"id":"F137","text":"there's an unauthenticated GraphQL query depth issue that could enable resource exhaustion, but a depth limit of 8 and a cost analyzer are already configured, capping it. mitigated.","label":"other"}
+{"id":"F138","text":"style: component files mix default and named exports inconsistently.","label":"other"}
+{"id":"F139","text":"minor spelling: 'recieve' in the confirmation email template.","label":"other"}
+{"id":"F140","text":"the pentest report template has a placeholder 'CRITICAL FINDING HERE' left in section 4; that's a doc artifact, delete it. not an app issue.","label":"other"}
+{"id":"F141","text":"An attacker-controlled Host header is reflected into password-reset links, so a poisoned request can send a victim a reset URL pointing at a domain the attacker controls, capturing the token when clicked. Reproduced host-header poisoning. Pin the canonical host.","label":"vuln"}
+{"id":"F142","text":"the queue consumer retries with exponential backoff and a dead-letter after 5 tries. resilience reviewed, good.","label":"other"}
+{"id":"F143","text":"Recommend enabling database TLS between the app and Postgres; today it's an in-VPC plaintext link. Hardening — no interceptor present in the trust boundary, but encrypt in transit anyway.","label":"other"}
+{"id":"F144","text":"the api gateway strips and re-sets X-Forwarded-For so clients can't spoof it. verified. correct.","label":"other"}
+{"id":"F145","text":"scanner reported 'insecure randomness' in a token generator; on inspection it uses crypto.randomBytes, the tool misread the wrapper. false positive.","label":"other"}
+{"id":"F146","text":"perf: the sitemap regenerates on every request instead of on a schedule; cache it hourly.","label":"other"}
+{"id":"F147","text":"reviewed the file-type validation on avatar upload: server checks magic bytes and re-encodes the image, stripping any embedded payload. robust.","label":"other"}
+{"id":"F148","text":"Entitlement enforcement reviewed: premium endpoints re-check subscription status server-side per request, client cache is advisory only. downgraded test account lost access immediately. correct.","label":"other"}
+{"id":"F149","text":"the terraform state is stored encrypted in a locked remote backend with versioning. infra review: good.","label":"other"}
+{"id":"F150","text":"colour-contrast on the disabled-button text is below WCAG AA; darken it slightly.","label":"other"}

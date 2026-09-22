@@ -19,7 +19,7 @@ Not supported yet: Portkey (issue #1815). Unverified: Requesty, LLM Gateway, Net
 
 - **Order.** `providers` in config is the priority list. The default is `["typesafe", "openrouter", "vercel"]`, filtered to those with keys.
 - **Failover.** A provider is skipped for the rest of the invocation on 401, 5xx, 529, or connection errors. On 429, retry with backoff (max 3 attempts), then fail over. A 422 validation error does **not** fail over, because it's a bug in our request.
-- **Chunking** uses the limit of the provider actually serving the chunk. If a failover changes the limit mid-run, the remaining chunks are re-planned.
+- **Chunking** plans against the active provider's limit, using 75% of it. Before each request, the router checks the body against the provider it is about to use. If a failover landed on a smaller-context provider, it raises `ChunkTooLarge`, and the engine splits that chunk in half recursively. Nothing is truncated silently.
 - **Model version.** Always request `jev-latest` or the provider's equivalent alias. Record the `model` field from the response. Vercel returns only the alias, so `jev status` warns that the version can't be verified.
 - **Normalization.** Every provider's response is normalized to the native TypeSafe answer shape before it reaches subcommand logic. Provider extras (`usage.cost`, `provider_metadata`) go to the usage log.
 
