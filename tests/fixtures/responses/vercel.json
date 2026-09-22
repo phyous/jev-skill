@@ -1,0 +1,1 @@
+{"model": "typesafe-ai/jev", "answers": {"ok": {"type": "noul", "noul": 0.95}}, "usage": {"input_tokens": 41, "output_tokens": 3}, "provider_metadata": {"gateway": {"routing": {"resolvedProvider": "typesafe"}}}}

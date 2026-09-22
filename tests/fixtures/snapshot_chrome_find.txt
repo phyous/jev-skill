@@ -1,0 +1,8 @@
+Found 3 matching elements
+
+- ref_101: link "Zip Dak" (href="/store/zip-dak/DwHYiR23Ug-k09uNy62nkA") - This is the first search result for "Zip Dak"
+- ref_102: button "Add to cart" - Adds the selected item to the cart
+- ref_103: textbox "Search Uber Eats" - Main search input in the header
+
+Tab Context:
+- Executed on tabId: 2023263821

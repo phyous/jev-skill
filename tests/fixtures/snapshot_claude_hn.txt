@@ -1,0 +1,40 @@
+table [ref_1]
+ table [ref_2]
+  link [ref_3] href="https://news.ycombinator.com"
+  generic "| | | | | |" [ref_4]
+   link "Hacker News" [ref_5] href="news"
+   link "new" [ref_6] href="newest"
+   link "past" [ref_7] href="front"
+   link "comments" [ref_8] href="newcomments"
+   link "ask" [ref_9] href="ask"
+   link "show" [ref_10] href="show"
+   link "jobs" [ref_11] href="jobs"
+   link "submit" [ref_12] href="submit"
+  link "login" [ref_13] href="login?goto=news"
+ table [ref_14]
+  link [ref_15] href="vote?id=49805509&how=up&goto=news"
+   generic "upvote" [ref_16]
+  link "GPT-6 Sol and Luna" [ref_17] href="https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+  link [ref_18] href="from?site=openai.com"
+   generic "openai.com" [ref_19]
+  generic "by | |" [ref_20]
+   generic "990 points" [ref_21]
+   link "OfficialTurkey" [ref_22] href="user?id=OfficialTurkey"
+   generic "2026-09-22T18:00:34" [ref_23]
+    link "4 hours ago" [ref_24] href="item?id=49805509"
+   link "hide" [ref_25] href="hide?id=49805509&goto=news"
+   link "535 comments" [ref_26] href="item?id=49805509"
+  link [ref_27] href="vote?id=49803892&how=up&goto=news"
+   generic "upvote" [ref_28]
+  link "Claude Opus 5.5" [ref_29] href="https://www.anthropic.com/claude-opus-5-5"
+  link [ref_30] href="from?site=anthropic.com"
+   generic "anthropic.com" [ref_31]
+  generic "by | |" [ref_32]
+   generic "1029 points" [ref_33]
+   link "km144" [ref_34] href="user?id=km144"
+   link "hide" [ref_37] href="hide?id=49803892&goto=news"
+   link "744 comments" [ref_38] href="item?id=49803892"
+  link "Microsoft killed FoxPro in 2007. Anyway, here's FoxPro revived" [ref_41] href="https://foxscript.org/"
+   link "71 comments" [ref_50] href="item?id=49808023"
+  link "SAML: A fractal of bad design" [ref_77] href="https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/"
+   link "60 comments" [ref_86] href="item?id=49806335"

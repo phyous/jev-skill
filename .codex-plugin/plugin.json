@@ -1,0 +1,19 @@
+{
+  "name": "jev",
+  "version": "0.1.0",
+  "description": "Fast structured decisions (filter, rank, classify, pick) via TypeSafe Jev, so the agent reads less and moves faster.",
+  "author": { "name": "phyous" },
+  "homepage": "https://github.com/phyous/jev-skill",
+  "license": "MIT",
+  "keywords": ["jev", "typesafe", "classification", "triage", "browser"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Jev",
+    "shortDescription": "Narrow before you read",
+    "longDescription": "Filter, rank, classify, and pick with TypeSafe Jev (~100-500ms, fractions of a cent) so Codex keeps bulk material out of context.",
+    "developerName": "phyous",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "websiteURL": "https://github.com/phyous/jev-skill"
+  }
+}

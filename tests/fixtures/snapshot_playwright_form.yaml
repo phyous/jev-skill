@@ -1,0 +1,26 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "Acme Travel" [ref=e3] [cursor=pointer]:
+      - /url: /
+    - navigation [ref=e4]:
+      - link "Flights" [ref=e5] [cursor=pointer]:
+        - /url: /flights
+      - link "Hotels" [ref=e6] [cursor=pointer]:
+        - /url: /hotels
+  - main [ref=e7]:
+    - heading "Search flights" [level=1] [ref=e8]
+    - group "Trip type" [ref=e9]:
+      - radio "Round trip" [checked] [ref=e10]
+      - radio "One way" [ref=e11]
+    - textbox "Where from?" [ref=e12]: San Francisco
+    - textbox "Where to?" [ref=e13]
+    - combobox "Cabin class" [ref=e14]:
+      - option "Economy" [selected]
+      - option "Business"
+    - textbox "Departure date" [ref=e15]:
+      - /placeholder: YYYY-MM-DD
+    - button "Search" [ref=e16] [cursor=pointer]
+    - checkbox "Flexible dates" [ref=e17]
+  - contentinfo [ref=e18]:
+    - link "Privacy" [ref=e19] [cursor=pointer]:
+      - /url: /privacy

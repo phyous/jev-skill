@@ -1,0 +1,14 @@
+{
+  "name": "jev-skill",
+  "description": "jev-skill: fast structured decisions for coding agents via TypeSafe Jev",
+  "owner": {
+    "name": "phyous"
+  },
+  "plugins": [
+    {
+      "name": "jev",
+      "source": "./",
+      "description": "Fast structured decisions (filter, rank, classify, pick) via TypeSafe Jev."
+    }
+  ]
+}

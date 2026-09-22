@@ -1,0 +1,49 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 9 * * 1"   # weekly: catch jev-latest drift
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv run --extra dev pytest -q
+      - name: fixtures are up to date
+        run: python3 evals/fixtures/build.py && git diff --exit-code evals/fixtures
+      - name: validate plugin manifests
+        run: python3 -c "import json;[json.load(open(p)) for p in ['.claude-plugin/plugin.json','.claude-plugin/marketplace.json','.codex-plugin/plugin.json']]"
+
+  gates:
+    needs: test
+    runs-on: ubuntu-latest
+    env:
+      TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
+      JEV_HOME: ${{ github.workspace }}/.jev-home
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: skip when no key
+        id: key
+        run: echo "present=$([ -n "$TYPESAFE_API_KEY" ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
+      - name: agreement gates (synthetic fixtures)
+        if: steps.key.outputs.present == 'yes'
+        run: |
+          uv run jev doctor --offline || true
+          uv run jev eval gates | tee gates.txt
+      - name: open an issue on scheduled regression
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Agreement gates regressed ($(date -u +%F))" \
+            --body "Weekly \`jev eval gates\` failed on jev-latest. See run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

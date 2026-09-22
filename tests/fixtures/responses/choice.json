@@ -1,0 +1,1 @@
+{"model": "jev-1.13.0", "answers": {"department": {"type": "choice", "choice": "billing", "probabilities": {"billing": 0.84, "technical": 0.15, "sales": 0.0, "other": 0.01}, "confidence": 0.6}}, "usage": {"input_tokens": 120, "output_tokens": 8}}
