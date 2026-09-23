@@ -1,6 +1,6 @@
 {
   "name": "jev",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Fast structured decisions (filter, rank, classify, pick) via TypeSafe Jev, so the agent reads less and moves faster.",
   "author": { "name": "phyous" },
   "homepage": "https://github.com/phyous/jev-skill",
