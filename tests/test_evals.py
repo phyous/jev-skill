@@ -116,7 +116,7 @@ def test_scrub_secrets():
 def test_ab_tasks_load_and_checks_fail_untouched(tmp_path):
     from jev.evals import ab
     tasks = ab.load_tasks()
-    assert len(tasks) == 15 and sum(t["control"] for t in tasks.values()) == 3
+    assert len(tasks) == 18 and sum(t["control"] for t in tasks.values()) == 3 and sum(t["jev"] for t in tasks.values()) == 3
     d = tmp_path / "w"
     d.mkdir()
     tasks["snapshot_pick"]["setup"](d)
@@ -132,3 +132,12 @@ def test_ab_summarize():
                          "wall_s": 10, "input_tokens": 1000, "jev_calls": 1 if arm == "on" else 0, "control": False})
     s = ab.summarize(rows)
     assert "| claude | trigger | on | 2/2 |" in s and "-40%" in s
+
+
+def test_jev_command_detector():
+    from jev.evals.ab import JEV_CMD
+    hits = ["jev filter 'x' --in a.txt", "cat n.jsonl | jev classify --labels a=b,c=d", "rg x | jev rank goal",
+            "cd /tmp && jev pick 'go' --snapshot s.txt", "$(jev ask --state s --q a:noul:b)"]
+    misses = ["jev --version", "jev status", "echo jevons filter", "grep -r jev src", "cat skills/jev/SKILL.md"]
+    assert all(JEV_CMD.search(h) for h in hits)
+    assert not any(JEV_CMD.search(m) for m in misses)

@@ -14,6 +14,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
+import re
 import shutil
 import statistics
 import subprocess
@@ -59,24 +60,48 @@ def prepare(task, arm: str) -> Path:
     return d
 
 
+JEV_CMD = re.compile(r"(^|[\s|;&(`$])jev\s+(filter|rank|classify|pick|ask|guard|tier)\b")
+
+
 def run_claude(d: Path, prompt: str, tag: str) -> dict:
-    cmd = ["claude", "-p", prompt, "--model", CLAUDE_MODEL, "--effort", "low", "--output-format", "json",
-           "--permission-mode", "bypassPermissions", "--setting-sources", "project,local", "--strict-mcp-config",
-           "--no-session-persistence"]
+    cmd = ["claude", "-p", prompt, "--model", CLAUDE_MODEL, "--effort", "low", "--output-format", "stream-json",
+           "--verbose", "--permission-mode", "bypassPermissions", "--setting-sources", "project,local",
+           "--strict-mcp-config", "--no-session-persistence"]
     t0 = time.monotonic()
     r = subprocess.run(cmd, cwd=d, capture_output=True, text=True, timeout=TIMEOUT_S,
                        env={**os.environ, "JEV_RUN_TAG": tag, "JEV_QUIET": "0"})
     wall = time.monotonic() - t0
-    try:
-        j = json.loads(r.stdout)
-    except json.JSONDecodeError:
-        return {"error": (r.stderr or r.stdout)[-400:], "wall_s": wall, "cost_usd": 0.0}
-    u = j.get("usage") or {}
-    return {"wall_s": round(wall, 1), "cost_usd": float(j.get("total_cost_usd") or 0),
+    tdir = C.home() / "evals" / "results" / "transcripts"
+    tdir.mkdir(parents=True, exist_ok=True)
+    (tdir / f"{tag}.jsonl").write_text(r.stdout)
+    final, attempts, skill_loaded, tools = None, [], False, 0
+    for line in r.stdout.splitlines():
+        try:
+            ev = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if ev.get("type") == "result":
+            final = ev
+        elif ev.get("type") == "assistant":
+            for b in ev["message"].get("content", []):
+                if b.get("type") != "tool_use":
+                    continue
+                tools += 1
+                inp = b.get("input") or {}
+                if b["name"] == "Skill" and "jev" in json.dumps(inp):
+                    skill_loaded = True
+                c = inp.get("command")
+                if isinstance(c, str) and JEV_CMD.search(c):
+                    attempts.append(c[:200])
+    if not final:
+        return {"error": (r.stderr or r.stdout)[-400:], "wall_s": wall, "cost_usd": 0.0, "jev_attempts": len(attempts)}
+    u = final.get("usage") or {}
+    return {"wall_s": round(wall, 1), "cost_usd": float(final.get("total_cost_usd") or 0),
             "input_tokens": int(u.get("input_tokens", 0)) + int(u.get("cache_read_input_tokens", 0))
                             + int(u.get("cache_creation_input_tokens", 0)),
-            "output_tokens": int(u.get("output_tokens", 0)), "turns": j.get("num_turns"),
-            "error": j.get("result") if j.get("is_error") else None}
+            "output_tokens": int(u.get("output_tokens", 0)), "turns": final.get("num_turns"), "tool_calls": tools,
+            "jev_attempts": len(attempts), "jev_commands": attempts[:5], "skill_loaded": skill_loaded,
+            "error": final.get("result") if final.get("is_error") else None}
 
 
 def run_codex(d: Path, prompt: str, tag: str) -> dict:
@@ -86,13 +111,17 @@ def run_codex(d: Path, prompt: str, tag: str) -> dict:
     r = subprocess.run(cmd, capture_output=True, text=True, timeout=TIMEOUT_S,
                        env={**os.environ, "JEV_RUN_TAG": tag, "JEV_QUIET": "0"})
     wall = time.monotonic() - t0
-    inp = cached = out = turns = 0
+    inp = cached = out = turns = jev_attempts = 0
     err = None
     for line in r.stdout.splitlines():
         try:
             ev = json.loads(line)
         except json.JSONDecodeError:
             continue
+        item = ev.get("item") or {}
+        if ev.get("type") == "item.completed" and item.get("type") == "command_execution":
+            if JEV_CMD.search(str(item.get("command", ""))):
+                jev_attempts += 1
         if ev.get("type") == "turn.completed":
             u = ev.get("usage") or {}
             inp += int(u.get("input_tokens", 0))
@@ -105,7 +134,7 @@ def run_codex(d: Path, prompt: str, tag: str) -> dict:
         err = (r.stderr or "")[-300:]
     cost = ((inp - cached) * CODEX_PRICE["input"] + cached * CODEX_PRICE["cached"] + out * CODEX_PRICE["output"]) / 1e6
     return {"wall_s": round(wall, 1), "cost_usd": round(cost, 5), "input_tokens": inp, "output_tokens": out,
-            "turns": turns, "error": err, "cost_estimated": True}
+            "turns": turns, "error": err, "cost_estimated": True, "jev_attempts": jev_attempts}
 
 
 RUNNERS = {"claude": run_claude, "codex": run_codex}
@@ -136,7 +165,52 @@ def bootstrap_ci(xs: list[float], n: int = 2000) -> tuple[float, float]:
     return meds[int(0.025 * n)], meds[int(0.975 * n)]
 
 
+def triggers(a, cfg) -> int:
+    """Skill-trigger eval: on-arm only, no Jev key needed. Trigger tasks should invoke jev
+    (exit 2 without a key is fine); control tasks should not."""
+    tasks = load_tasks()
+    names = a.tasks.split(",") if a.tasks else list(tasks)
+    harnesses = [h for h in a.harness.split(",") if h in RUNNERS and shutil.which(h)]
+    rows, spent = [], 0.0
+    stamp = int(time.time())
+    out_dir = C.home() / "evals" / "results"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for h in harnesses:
+        for t in names:
+            for r in range(a.runs):
+                if spent >= a.budget:
+                    break
+                task = tasks[t]
+                arm = getattr(a, "arm", None) or "on"
+                d = prepare(task, arm)
+                tag = f"trig-{arm}-{t}-{stamp}-{uuid.uuid4().hex[:6]}"
+                try:
+                    res = RUNNERS[h](d, task["prompt"], tag)
+                except subprocess.TimeoutExpired:
+                    res = {"error": "timeout", "cost_usd": 0.0, "jev_attempts": 0}
+                passed, detail = task["check"](d)
+                spent += float(res.get("cost_usd") or 0)
+                row = {"task": t, "harness": h, "run": r, "arm": arm, "tag": tag, "control": task["control"],
+                       "expect_jev": task.get("jev", False),
+                       "pass": passed, "detail": detail, **res}
+                rows.append(row)
+                print(f"{t:24s} {h:6s} {arm:3s} {'expect' if task.get('jev') else 'no-jev':6s} jev={res.get('jev_attempts', 0)} "
+                      f"skill={res.get('skill_loaded')} pass={passed} ${res.get('cost_usd', 0):.3f} {res.get('wall_s', 0)}s"
+                      + (f" ERR {str(res['error'])[:80]}" if res.get("error") else ""))
+                shutil.rmtree(d, ignore_errors=True)
+                (out_dir / f"triggers-{stamp}.json").write_text(json.dumps(rows, indent=1))
+    trig = [x for x in rows if x["expect_jev"]]
+    ctl = [x for x in rows if not x["expect_jev"]]
+    fired = sum(1 for x in trig if x.get("jev_attempts"))
+    false_fire = sum(1 for x in ctl if x.get("jev_attempts"))
+    print(f"\ntrigger recall {fired}/{len(trig)} · false triggers {false_fire}/{len(ctl)} · "
+          f"pass {sum(x['pass'] for x in rows)}/{len(rows)} · spent ${spent:.2f} · {out_dir / f'triggers-{stamp}.json'}")
+    return 0
+
+
 def main(a, cfg) -> int:
+    if getattr(a, "triggers", False):
+        return triggers(a, cfg)
     tasks = load_tasks()
     names = a.tasks.split(",") if a.tasks else list(tasks)
     harnesses = [h for h in a.harness.split(",") if h in RUNNERS]

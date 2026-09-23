@@ -172,7 +172,7 @@ def build_parser() -> argparse.ArgumentParser:
     h.add_argument("event", choices=["permission-request", "prompt-submit"])
 
     e = sub.add_parser("eval", help="agreement gates, transcript mining, tuning, end-to-end A/B")
-    e.add_argument("action", choices=["gates", "mine", "tune", "ab"])
+    e.add_argument("action", choices=["gates", "mine", "tune", "ab", "triggers"])
     e.add_argument("--local", action="store_true", help="use transcript-mined data (never leaves this machine)")
     e.add_argument("--types", help="comma list: filter,rank,pick,classify,guard")
     e.add_argument("--harness", default="claude,codex")
@@ -181,6 +181,7 @@ def build_parser() -> argparse.ArgumentParser:
     e.add_argument("--tasks", help="comma list of task names (A/B)")
     e.add_argument("--limit", type=int, help="max cases per type")
     e.add_argument("--dry-run", action="store_true")
+    e.add_argument("--arm", choices=["on", "off"], help="triggers: which arm to run (default on)")
 
     u = sub.add_parser("uninstall")
     u.add_argument("--remove-keys", action="store_true")

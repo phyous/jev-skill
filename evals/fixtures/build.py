@@ -288,6 +288,12 @@ def _rows(name):
 
 
 for name, key, pos, question, goal in [
+    ("notifications_xl", "text", "action",
+     "The notification requires the engineer to personally do something (review, reply, approve, fix, decide, prepare)",
+     "Which notifications do I need to act on?"),
+    ("commits_xl", "subject", "fix",
+     "The commit fixes a bug, i.e. corrects wrong behavior (not a feature, refactor, docs, test-only, lint, or dependency change)",
+     "Which commits fixed bugs?"),
     ("notifications", "text", "action",
      "The notification requires the engineer to personally do something (review, reply, approve, fix, decide, prepare)",
      "Which notifications do I need to act on?"),
@@ -376,7 +382,7 @@ CLASSIFY.append({"labels": {"source": "Application or library source code", "tes
                  "items": [a for a, _ in z], "gold": [b for _, b in z]})
 
 
-_issues = _rows("issues")
+_issues = _rows("issues") + _rows("issues_xl")
 CLASSIFY.append({"labels": {"bug": "Something is broken or behaves incorrectly",
                             "feature": "A request for new or changed functionality",
                             "question": "Asking how to do something or whether something is supported"},

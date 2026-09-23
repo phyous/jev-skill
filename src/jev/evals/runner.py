@@ -250,6 +250,10 @@ def main(a, cfg) -> int:
     if a.action == "mine":
         from . import mine
         return mine.main(a, cfg)
+    if a.action == "triggers":
+        from . import ab
+        a.triggers = True
+        return ab.main(a, cfg)
     if a.action == "ab":
         from . import ab
         return ab.main(a, cfg)

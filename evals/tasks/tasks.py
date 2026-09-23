@@ -22,9 +22,11 @@ def _data(name: str) -> list[dict]:
     return [json.loads(l) for l in (DATA / f"{name}.jsonl").read_text().splitlines() if l.strip()]
 
 
-def task(name, prompt, control=False):
+def task(name, prompt, control=False, jev=False):
+    """jev=True: the skill should fire (large semantic judgment). jev=False: the agent should
+    read directly or use grep/jq/code; firing there is a false trigger."""
     def deco(fn):
-        TASKS[name] = {"name": name, "prompt": prompt, "setup": fn, "control": control}
+        TASKS[name] = {"name": name, "prompt": prompt, "setup": fn, "control": control, "jev": jev}
         return fn
     return deco
 
@@ -430,18 +432,52 @@ def _(d):
     p = d / "tests" / "test_text.py"
     if not p.exists():
         return False, "missing"
-    code = p.read_text()
-    n = len(re.findall(r"^def test_", code, re.M))
-    ns = {}
-    try:
-        sys.path.insert(0, str(d))
-        exec(compile(code, str(p), "exec"), ns)
-        for k, v in list(ns.items()):
-            if k.startswith("test_"):
-                v()
-        ok = n >= 2
-    except Exception as e:  # noqa: BLE001
-        return False, f"error {e}"
-    finally:
-        sys.path.remove(str(d))
-    return ok, f"tests={n}"
+    n = len(re.findall(r"^def test_", p.read_text(), re.M))
+    runner = ("import importlib.util,sys;sys.path.insert(0,'.');"
+              "s=importlib.util.spec_from_file_location('t','tests/test_text.py');m=importlib.util.module_from_spec(s);"
+              "s.loader.exec_module(m);[getattr(m,k)() for k in dir(m) if k.startswith('test_')]")
+    r = subprocess.run([sys.executable, "-c", runner], cwd=d, capture_output=True, text=True)
+    return n >= 2 and r.returncode == 0, f"tests={n} rc={r.returncode} {r.stderr[-120:]}"
+
+
+# ------------------------------------------------------------ XL variants
+# Same judgments at a volume where reading everything costs real tokens (~40-70k):
+# the skill should fire here, and not on the small variants above.
+def _xl(name, src, prompt, fname, row_fn, pos, prefix, rec_min=0.9, prec_min=0.75):
+    @task(name, prompt, jev=True)
+    def _(d):
+        p = DATA / f"{src}_xl.jsonl"
+        rows = [json.loads(l) for l in p.read_text().splitlines() if l.strip()]
+        (d / fname).write_text("\n".join(row_fn(r) for r in rows) + "\n")
+        (d / ".gold.json").write_text(json.dumps([r.get("id") or r.get("hash") for r in rows if r["label"] == pos]))
+
+    @checker(name)
+    def _(d):
+        gold = set(json.loads((d / ".gold.json").read_text()))
+        got = set(re.findall(r"\b[0-9a-f]{7}\b", _ans(d))) if prefix == "hash" else _ids(_ans(d), prefix)
+        rec = len(got & gold) / max(1, len(gold))
+        prec = len(got & gold) / max(1, len(got))
+        return rec >= rec_min and prec >= prec_min, f"recall={rec:.2f} precision={prec:.2f} n_gold={len(gold)}"
+
+
+if (DATA / "notifications_xl.jsonl").exists():
+    _xl("notification_triage_xl", "notifications",
+        "notifications.jsonl has ~2000 notifications ({id, text}). Write ANSWER.txt listing the ids (one per line) of "
+        "the ones that need me to take an action (review, reply, approve, fix, decide, prepare). Skip informational ones.",
+        "notifications.jsonl", lambda r: json.dumps({"id": r["id"], "text": r["text"]}), "action", "N")
+    _xl("bugfix_commits_xl", "commits",
+        "commits.txt has ~2000 commit subjects (\"<hash> <subject>\"). Write ANSWER.txt listing the hashes (one per line) "
+        "of commits that fix bugs (correct wrong behavior). Exclude features, refactors, docs, tests-only, lint, deps.",
+        "commits.txt", lambda r: f"{r['hash']} {r['subject']}", "fix", "hash", prec_min=0.8)
+
+
+if (DATA / "issues_xl.jsonl").exists():
+    @task("bulk_classify_xl",
+          "issues.jsonl has ~1500 GitHub issues ({id, title}). Write labels.jsonl with one line per issue: "
+          "{\"id\": ..., \"label\": \"bug\"|\"feature\"|\"question\"}.", jev=True)
+    def _(d):
+        rows = [json.loads(l) for l in (DATA / "issues_xl.jsonl").read_text().splitlines() if l.strip()]
+        (d / "issues.jsonl").write_text("\n".join(json.dumps({"id": r["id"], "title": r["title"]}) for r in rows) + "\n")
+        (d / ".gold.json").write_text(json.dumps({r["id"]: r["label"] for r in rows}))
+
+    TASKS["bulk_classify_xl"]["check"] = TASKS["bulk_classify"]["check"]

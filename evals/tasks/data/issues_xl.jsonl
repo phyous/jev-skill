@@ -1,0 +1,1500 @@
+{"id": "I0", "title": "quill-ledger double-posts a journal entry when the idempotency key is retried within 200ms", "label": "bug"}
+{"id": "I1", "title": "Support for FedNow instant payouts in payouts-svc", "label": "feature"}
+{"id": "I2", "title": "How do I map ACH return code R10 to a customer-facing reason in the dashboard?", "label": "question"}
+{"id": "I3", "title": "why does kyc-gate reject every passport scan from Chile? worked fine last week", "label": "bug"}
+{"id": "I4", "title": "It's honestly painful that there's no way to bulk-export ledger balances as CSV", "label": "feature"}
+{"id": "I5", "title": "Getting `InsufficientFundsError` on a sandbox account with $10k balance \u2014 is sandbox funding separate from the ledger view?", "label": "question"}
+{"id": "I6", "title": "quill-python 4.2.0: Payout.create() ignores the metadata kwarg", "label": "bug"}
+{"id": "I7", "title": "add webhook signature rotation w/o downtime", "label": "feature"}
+{"id": "I8", "title": "Is there a recommended pattern for reconciling SEPA settlement batches against our own GL?", "label": "question"}
+{"id": "I9", "title": "Dashboard shows negative available balance for a held account after the hold is released", "label": "bug"}
+{"id": "I10", "title": "Would love a dry-run mode for recon-engine rules before pushing them to prod", "label": "feature"}
+{"id": "I11", "title": "what's the difference between `pending` and `processing` on a transfer object? docs contradict each other", "label": "question"}
+{"id": "I12", "title": "Webhooks-relay sends transfer.settled twice after a region failover (seen by Farah on the Tuesday incident)", "label": "bug"}
+{"id": "I13", "title": "KYB: allow uploading beneficial owner docs after initial submission instead of restarting the flow", "label": "feature"}
+{"id": "I14", "title": "Q: can a virtual account receive both ACH and wire into the same ledger sub-account?", "label": "question"}
+{"id": "I15", "title": "quill-go client panics with nil map when FX quote response has no `spread` field", "label": "bug"}
+{"id": "I16", "title": "we keep having to hand-roll retry logic around idempotent POSTs. Could the node SDK just do it??", "label": "feature"}
+{"id": "I17", "title": "Sandbox returns 403 'kyc_required' for an individual who already passed verification \u2014 expected for test users?", "label": "question"}
+{"id": "I18", "title": "Chargeback amount rounds to 0.01 off in JPY (zero-decimal currency)", "label": "bug"}
+{"id": "I19", "title": "Add GBP Faster Payments as a payout rail", "label": "feature"}
+{"id": "I20", "title": "How are FX quotes locked \u2014 for how many seconds, and can we extend?", "label": "question"}
+{"id": "I21", "title": "iOS SDK: 3DS challenge sheet dismisses itself on iPadOS 19 split view", "label": "bug"}
+{"id": "I22", "title": "Feature request - granular API key scopes (read-only ledger key for our BI team)", "label": "feature"}
+{"id": "I23", "title": "Does sanctions screening re-run automatically when OFAC updates its list, or do we have to trigger it?", "label": "question"}
+{"id": "I24", "title": "Any idea why the balance endpoint is 3x slower since v2024-11 api version? p99 went from 120ms to 400ms", "label": "bug"}
+{"id": "I25", "title": "Tired of copy-pasting account IDs between sandbox and live. A 'clone config to live' button please", "label": "feature"}
+{"id": "I26", "title": "Where can I find the list of PEP match reasons returned by kyc-gate?", "label": "question"}
+{"id": "I27", "title": "recon-engine marks matched rows as unmatched when bank descriptor has trailing whitespace", "label": "bug"}
+{"id": "I28", "title": "android sdk: expose a Compose version of the card entry widget", "label": "feature"}
+{"id": "I29", "title": "Seeing 'ERR_LEDGER_LOCKED' in logs occasionally \u2014 what locks a ledger and how long should we back off?", "label": "question"}
+{"id": "I30", "title": "Refund webhook payload missing `original_transfer_id` since Monday", "label": "bug"}
+{"id": "I31", "title": "multi-currency ledgers pls", "label": "feature"}
+{"id": "I32", "title": "Is it safe to reuse an idempotency key across different endpoints, or are they scoped per route?", "label": "question"}
+{"id": "I33", "title": "Typo in error message: 'benificiary' in payouts-svc validation response", "label": "bug"}
+{"id": "I34", "title": "Our ops team (Obi, Mei) spends hours chasing stuck payouts because there's no alert when a payout sits in `pending` > 24h", "label": "feature"}
+{"id": "I35", "title": "Can we get test card numbers that trigger a soft decline + 3DS step-up in sandbox?", "label": "question"}
+{"id": "I36", "title": "quill-node TypeScript types say `amount` is number but API returns string for large values", "label": "bug"}
+{"id": "I37", "title": "Allow custom fields on counterparty objects", "label": "feature"}
+{"id": "I38", "title": "how do statement descriptors get truncated for card vs ACH? need to know the char limits", "label": "question"}
+{"id": "I39", "title": "Selfie liveness check loops forever on Pixel 9 front camera", "label": "bug"}
+{"id": "I40", "title": "Scheduled payouts (e.g. every 1st business day) directly via the API", "label": "feature"}
+{"id": "I41", "title": "Keanu here \u2014 getting a 422 `invalid_routing_number` for a valid Chase ABA. Is there a known-bad list we're hitting?", "label": "question"}
+{"id": "I42", "title": "Ledger entry timestamps are in local server time not UTC in the export", "label": "bug"}
+{"id": "I43", "title": "no way to see who approved a payout in the audit log?? compliance is asking and I have nothing to show them", "label": "feature"}
+{"id": "I44", "title": "What's the recommended way to handle partial refunds on a split settlement?", "label": "question"}
+{"id": "I45", "title": "Pagination cursor on /v2/transactions skips records when two entries share the same created_at", "label": "bug"}
+{"id": "I46", "title": "[quill-python] async client (httpx) support", "label": "feature"}
+{"id": "I47", "title": "are webhook deliveries ordered? we got settled before created", "label": "question"}
+{"id": "I48", "title": "KYC document upload returns 500 for HEIC files instead of a validation error", "label": "bug"}
+{"id": "I49", "title": "Expose the risk score from kyc-gate in the verification.completed webhook", "label": "feature"}
+{"id": "I50", "title": "Could someone explain how holds interact with available vs ledger balance? Luc\u00eda and I disagree", "label": "question"}
+{"id": "I51", "title": "payouts stuck in 'processing' forever when the bank returns an R02 after settlement", "label": "bug"}
+{"id": "I52", "title": "Dark mode for the dashboard, my eyes during on-call ...", "label": "feature"}
+{"id": "I53", "title": "Error 'currency_mismatch' when moving funds between two USD sub-accounts - what does it actually compare?", "label": "question"}
+{"id": "I54", "title": "quill-go: context cancellation doesn't abort in-flight HTTP request", "label": "bug"}
+{"id": "I55", "title": "Let us set a per-counterparty daily payout limit", "label": "feature"}
+{"id": "I56", "title": "Does the Go SDK support Go 1.21 or do we need 1.23+?", "label": "question"}
+{"id": "I57", "title": "Dashboard 'Export' button downloads an empty file for date ranges spanning DST change", "label": "bug"}
+{"id": "I58", "title": "Webhook replay from the dashboard for a specific time window", "label": "feature"}
+{"id": "I59", "title": "Which IP ranges does webhooks-relay send from? Need to allowlist in our WAF", "label": "question"}
+{"id": "I60", "title": "Is it expected that voiding an authorization still creates a ledger entry with amount 0? It breaks our trial balance", "label": "bug"}
+{"id": "I61", "title": "Support ISO 20022 pacs.008 export for wires", "label": "feature"}
+{"id": "I62", "title": "trying to understand the fee model for instant payouts vs standard \u2014 where is this documented?", "label": "question"}
+{"id": "I63", "title": "ios sdk crashes on launch when app is built with Xcode 18 beta 3 (EXC_BAD_ACCESS in QuillCore)", "label": "bug"}
+{"id": "I64", "title": "Sandbox should simulate ACH returns on a schedule instead of us calling the magic endpoint manually", "label": "feature"}
+{"id": "I65", "title": "getting `rate_limited` at ~20 rps. what are the actual limits per key?", "label": "question"}
+{"id": "I66", "title": "Retrying a failed payout creates a new payout ID but the old one still shows 'failed' AND gets settled", "label": "bug"}
+{"id": "I67", "title": "Tomasz asked: can recon-engine ingest MT940 files directly? right now we convert to CSV by hand which is error-prone", "label": "feature"}
+{"id": "I68", "title": "How do I close a ledger account that still has a zero balance but open holds from 2023?", "label": "question"}
+{"id": "I69", "title": "Address autocomplete in onboarding form drops the unit/apt number", "label": "bug"}
+{"id": "I70", "title": "Add `expand[]` support to the transfers list endpoint", "label": "feature"}
+{"id": "I71", "title": "Docs mention a `settlement_date` filter, but I get 'unknown parameter'. Removed or just not rolled out?", "label": "question"}
+{"id": "I72", "title": "Sanctions screening flags 'Muhammad' for every customer with that first name, even with DOB mismatch", "label": "bug"}
+{"id": "I73", "title": "it'd be nice if the CLI could tail webhooks locally like `quill listen`", "label": "feature"}
+{"id": "I74", "title": "What SLA do you guarantee on kyc-gate manual review?", "label": "question"}
+{"id": "I75", "title": "quill-node 7.x drops the `Quill-Version` header on redirected requests", "label": "bug"}
+{"id": "I76", "title": "Would be really useful to tag journal entries w/ cost center", "label": "feature"}
+{"id": "I77", "title": "Hi, we see 'signature verification failed' only for webhooks with emoji in the counterparty name. Are we hashing the body wrong?", "label": "question"}
+{"id": "I78", "title": "Card authorization webhook arrives after the capture webhook ~2% of the time", "label": "bug"}
+{"id": "I79", "title": "Role for 'finance viewer' that can see balances but not PII", "label": "feature"}
+{"id": "I80", "title": "Can transfers between two customers' ledgers be made atomic with a fee split in a single call?", "label": "question"}
+{"id": "I81", "title": "Balance history chart in the dashboard off by one day for users in UTC+ timezones", "label": "bug"}
+{"id": "I82", "title": "Apple Pay on the web via the JS SDK", "label": "feature"}
+{"id": "I83", "title": "How long are KYC documents retained after an account is closed? GDPR request from a user", "label": "question"}
+{"id": "I84", "title": "memory leak in quill-python when streaming /events for > 6h", "label": "bug"}
+{"id": "I85", "title": "Why can't I filter disputes by reason code in the dashboard. Every other page has filters", "label": "feature"}
+{"id": "I86", "title": "Question about 'duplicate_request' error: we changed the body but reused the key, is 409 correct here?", "label": "question"}
+{"id": "I87", "title": "Wire payout to Mexico (SPEI) fails with CLABE validation even when checksum is correct", "label": "bug"}
+{"id": "I88", "title": "Ability to reverse a journal entry via API rather than creating a manual offsetting entry", "label": "feature"}
+{"id": "I89", "title": "Does a returned ACH debit also reverse the fee you charged us?", "label": "question"}
+{"id": "I90", "title": "Onboarding link expires after 15 minutes even though config says 72h", "label": "bug"}
+{"id": "I91", "title": "Terraform provider for webhook endpoints + API keys", "label": "feature"}
+{"id": "I92", "title": "Is there a way to tell from the API whether a KYC failure was the document or the selfie?", "label": "question"}
+{"id": "I93", "title": "quill-android 3.1: ProGuard strips model classes, JSON parse fails in release builds", "label": "bug"}
+{"id": "I94", "title": "Push notifications to our Slack when recon-engine finds a break over $1000", "label": "feature"}
+{"id": "I95", "title": "What timezone is used for the daily settlement cut-off?", "label": "question"}
+{"id": "I96", "title": "hey, sometimes the ledger balance endpoint returns yesterday's balance for a few seconds after midnight UTC \u2014 cache thing?", "label": "bug"}
+{"id": "I97", "title": "Batch KYC: submit 500 individuals in one request", "label": "feature"}
+{"id": "I98", "title": "CORS error calling /v1/tokens from localhost \u2014 is the publishable key supposed to work from browsers?", "label": "question"}
+{"id": "I99", "title": "Deleting a webhook endpoint in the dashboard deletes the wrong one when list is sorted", "label": "bug"}
+{"id": "I100", "title": "Allow payouts in EUR from a USD ledger with auto FX at the quoted rate", "label": "feature"}
+{"id": "I101", "title": "any guidance on testing chargeback flows end-to-end in sandbox? Ananya is setting up our QA plan", "label": "question"}
+{"id": "I102", "title": "Transfer.list() in quill-go returns duplicates across pages under concurrent writes", "label": "bug"}
+{"id": "I103", "title": "honestly the lack of a sandbox for KYB is killing our integration timeline", "label": "feature"}
+{"id": "I104", "title": "What does status `requires_action` on a payment intent mean for ACH debits?", "label": "question"}
+{"id": "I105", "title": "Settlement report CSV has commas in merchant names unescaped, breaks column alignment", "label": "bug"}
+{"id": "I106", "title": "Webhook event filtering per endpoint (only get payout.* on endpoint B)", "label": "feature"}
+{"id": "I107", "title": "Can I use one API key across multiple sub-merchants or does each need its own?", "label": "question"}
+{"id": "I108", "title": "Dispute evidence upload silently fails for PDFs > 4MB (UI says success)", "label": "bug"}
+{"id": "I109", "title": "Show running balance column in the ledger entries table", "label": "feature"}
+{"id": "I110", "title": "we got 'account_frozen' on a payout this morning, nothing in the dashboard explains why \u2014 who do we contact?", "label": "question"}
+{"id": "I111", "title": "quill-python raises KeyError instead of QuillAPIError when error body is HTML (502 from LB)", "label": "bug"}
+{"id": "I112", "title": "Idempotency keys should last longer than 24h \u2014 our batch jobs retry next day", "label": "feature"}
+{"id": "I113", "title": "Are micro-deposit verifications still supported or fully replaced by instant account verification?", "label": "question"}
+{"id": "I114", "title": "two-factor code email arrives after the code already expired (5 min)", "label": "bug"}
+{"id": "I115", "title": "Add a `closed_at` field to ledger accounts", "label": "feature"}
+{"id": "I116", "title": "How to correctly compute net settlement including interchange + our platform fee? example in docs doesn't add up", "label": "question"}
+{"id": "I117", "title": "Why is the FX rate on the confirmation screen different from what quote returned 3 seconds earlier?", "label": "bug"}
+{"id": "I118", "title": "Could the dashboard remember my last selected ledger?? switching every time is annoying", "label": "feature"}
+{"id": "I119", "title": "Can we self-host webhooks-relay for data residency in the EU?", "label": "question"}
+{"id": "I120", "title": "recon-engine crashes on bank files with BOM at start", "label": "bug"}
+{"id": "I121", "title": "Support passkeys for dashboard login", "label": "feature"}
+{"id": "I122", "title": "Error 'unbalanced_entry: debits != credits' but my lines sum to zero... rounding? using 3-decimal KWD", "label": "question"}
+{"id": "I123", "title": "KYC status webhook fires `approved` then `pending_review` for the same user", "label": "bug"}
+{"id": "I124", "title": "Node SDK: ship ESM build alongside CJS", "label": "feature"}
+{"id": "I125", "title": "Is there an official Postman collection?", "label": "question"}
+{"id": "I126", "title": "Account statements PDF shows the wrong legal entity name (old Quillpay Inc instead of Quillpay Holdings)", "label": "bug"}
+{"id": "I127", "title": "We need to attach invoices to payouts so recipients see them in the remittance email", "label": "feature"}
+{"id": "I128", "title": "Dmitri: is `Transfer.retrieve` eventually consistent? we read right after create and sometimes 404", "label": "question"}
+{"id": "I129", "title": "Canceling a scheduled transfer via API returns 200 but it still executes", "label": "bug"}
+{"id": "I130", "title": "Payout approvals: require 2 approvers above a threshold", "label": "feature"}
+{"id": "I131", "title": "what's the max length of `external_id` on counterparties?", "label": "question"}
+{"id": "I132", "title": "Dashboard search can't find customers by email if it contains a plus sign", "label": "bug"}
+{"id": "I133", "title": "it's 2026 and we still can't reorder columns in the transactions table", "label": "feature"}
+{"id": "I134", "title": "How do we migrate from API version 2024-06 to 2026-03? breaking changes list seems incomplete", "label": "question"}
+{"id": "I135", "title": "iOS SDK leaks the card number to os_log in debug builds", "label": "bug"}
+{"id": "I136", "title": "Provide sandbox personas for PEP hits and sanctions near-matches", "label": "feature"}
+{"id": "I137", "title": "Should we listen to `payout.paid` or `payout.settled` to mark an invoice as paid on our side?", "label": "question"}
+{"id": "I138", "title": "Interest accrual job posts to closed ledger accounts", "label": "bug"}
+{"id": "I139", "title": "Add Rust SDK", "label": "feature"}
+{"id": "I140", "title": "Seeing TLS handshake errors against api.sandbox \u2014 did you drop TLS 1.2?", "label": "question"}
+{"id": "I141", "title": "Hmm, the transactions export has 1,204 rows but the UI count says 1,206. Which one is lying?", "label": "bug"}
+{"id": "I142", "title": "Surface bank-provided trace numbers on ACH transfers", "label": "feature"}
+{"id": "I143", "title": "Is there any way to test webhooks with a self-signed cert endpoint?", "label": "question"}
+{"id": "I144", "title": "quill-node: `autoPaginate` stops after the first 10 pages", "label": "bug"}
+{"id": "I145", "title": "kinda wild that KYC re-verification can only be triggered by support ticket. give us an endpoint", "label": "feature"}
+{"id": "I146", "title": "Our auditor wants to know how immutable ledger entries really are \u2014 can an admin edit one?", "label": "question"}
+{"id": "I147", "title": "Login redirects to /undefined after session timeout", "label": "bug"}
+{"id": "I148", "title": "CSV import for counterparties", "label": "feature"}
+{"id": "I149", "title": "Unexpected `amount_too_small` on a $0.50 card payment \u2014 what's the minimum per currency?", "label": "question"}
+{"id": "I150", "title": "Card BIN lookup returns wrong issuing country for some Revolut cards", "label": "bug"}
+{"id": "I151", "title": "Please add a webhook for when a hold auto-expires", "label": "feature"}
+{"id": "I152", "title": "Difference between a 'ledger account' and a 'virtual account'? onboarding guide uses them interchangeably", "label": "question"}
+{"id": "I153", "title": "Payouts-svc sends wire with beneficiary address lines swapped (line2 before line1)", "label": "bug"}
+{"id": "I154", "title": "Python SDK: support pydantic v2 models for responses", "label": "feature"}
+{"id": "I155", "title": "does verification.completed fire for KYB or only individual KYC?", "label": "question"}
+{"id": "I156", "title": "sandbox wipes our test data every Sunday? we lost a week of recon fixtures", "label": "bug"}
+{"id": "I157", "title": "Let finance export a trial balance as of any historical date", "label": "feature"}
+{"id": "I158", "title": "Is Quillpay a money transmitter for our flows or do we need our own MTLs? Legal asking", "label": "question"}
+{"id": "I159", "title": "Dispute deadline shown in dashboard is 1 day earlier than the network deadline", "label": "bug"}
+{"id": "I160", "title": "The only way to see failed webhook deliveries is scrolling forever. Need a 'failed only' view", "label": "feature"}
+{"id": "I161", "title": "how do I pass the device fingerprint from the Android SDK to our backend for risk?", "label": "question"}
+{"id": "I162", "title": "Go SDK retries non-idempotent POSTs on timeout, causing duplicate transfers", "label": "bug"}
+{"id": "I163", "title": "Add support for Pix (Brazil) collections", "label": "feature"}
+{"id": "I164", "title": "What's the correct way to represent a pending card auth in our own double-entry books mirroring Quill?", "label": "question"}
+{"id": "I165", "title": "Name matching in kyc-gate fails on names with apostrophes like O'Brien", "label": "bug"}
+{"id": "I166", "title": "Configurable webhook retry schedule", "label": "feature"}
+{"id": "I167", "title": "Getting 'NetworkError: socket hang up' from quill-node on Lambda cold start. known issue or our VPC config?", "label": "question"}
+{"id": "I168", "title": "Monthly fee invoice double-counts instant payouts that were later returned", "label": "bug"}
+{"id": "I169", "title": "Mei requested: per-user notification preferences (email vs slack) for dispute alerts", "label": "feature"}
+{"id": "I170", "title": "When will the 2025-01 API version be sunset?", "label": "question"}
+{"id": "I171", "title": "android: 3DS webview ignores system back button and leaves payment in limbo", "label": "bug"}
+{"id": "I172", "title": "search ledger entries by metadata value", "label": "feature"}
+{"id": "I173", "title": "Can a single customer have multiple KYC profiles (personal + sole prop)?", "label": "question"}
+{"id": "I174", "title": "`quill login` in the CLI opens the browser but never completes on WSL2", "label": "bug"}
+{"id": "I175", "title": "Bulk payout file upload in dashboard with validation preview", "label": "feature"}
+{"id": "I176", "title": "Does rotating the webhook secret invalidate in-flight retries signed with the old one?", "label": "question"}
+{"id": "I177", "title": "Tax form 1099-K generated with zero gross amount for merchants onboarded mid-year", "label": "bug"}
+{"id": "I178", "title": "Ledger snapshots \u2014 point-in-time read API so we don't have to replay entries", "label": "feature"}
+{"id": "I179", "title": "our QA found that a hold can be captured for more than the held amount. is over-capture intended?", "label": "question"}
+{"id": "I180", "title": "API returns 500 instead of 400 when `currency` is lowercase", "label": "bug"}
+{"id": "I181", "title": "Show the idempotency key on each request in the API logs page", "label": "feature"}
+{"id": "I182", "title": "Recon: how does matching tolerance work \u2014 absolute cents or percentage?", "label": "question"}
+{"id": "I183", "title": "Onboarding flow shows Spanish copy to users whose browser is set to Portuguese", "label": "bug"}
+{"id": "I184", "title": "Support SCIM provisioning for dashboard users", "label": "feature"}
+{"id": "I185", "title": "What are the retry semantics for failed webhooks \u2014 how many attempts over how long?", "label": "question"}
+{"id": "I186", "title": "the refund went through but the customer's ledger still shows the debit?? three days now", "label": "bug"}
+{"id": "I187", "title": "Webhooks should include the API version they were rendered with", "label": "feature"}
+{"id": "I188", "title": "Which fields in the payout object are safe to show end users vs internal only?", "label": "question"}
+{"id": "I189", "title": "quill-python type hints break mypy strict (Optional missing on nullable fields)", "label": "bug"}
+{"id": "I190", "title": "Allow negative balances on specific ledger accounts (overdraft lines)", "label": "feature"}
+{"id": "I191", "title": "Farah: getting ERR_KYC_DOC_UNREADABLE for crisp scans \u2014 what resolution do you require?", "label": "question"}
+{"id": "I192", "title": "Rate limit headers report remaining=0 while requests still succeed", "label": "bug"}
+{"id": "I193", "title": "GraphQL API??", "label": "feature"}
+{"id": "I194", "title": "Can we restrict a publishable key to specific origins?", "label": "question"}
+{"id": "I195", "title": "FX quote endpoint accepts expired quote IDs and books at stale rate", "label": "bug"}
+{"id": "I196", "title": "Our support agents can't impersonate/view-as a customer, so every ticket takes 3x longer", "label": "feature"}
+{"id": "I197", "title": "How should we store Quill IDs \u2014 are they guaranteed to be under 64 chars?", "label": "question"}
+{"id": "I198", "title": "Account freeze notifications sent to the wrong admin email after owner change", "label": "bug"}
+{"id": "I199", "title": "Swift async/await API for the iOS SDK", "label": "feature"}
+{"id": "I200", "title": "Can someone confirm whether ACH same-day cutoff moved to 4:45pm ET? our payouts missed it", "label": "question"}
+{"id": "I201", "title": "ledger reversal entries inherit the original entry's date instead of today, messing up period close", "label": "bug"}
+{"id": "I202", "title": "An OpenAPI spec that's actually complete (half the KYB endpoints are missing)", "label": "feature"}
+{"id": "I203", "title": "Is the `risk_level` in kyc-gate deterministic for the same inputs?", "label": "question"}
+{"id": "I204", "title": "Dashboard hangs when opening a customer with >50k ledger entries", "label": "bug"}
+{"id": "I205", "title": "Sub-ledger rollups: see a parent balance aggregating children", "label": "feature"}
+{"id": "I206", "title": "We keep getting 'webhook_endpoint_disabled' \u2014 what threshold of failures disables an endpoint?", "label": "question"}
+{"id": "I207", "title": "Sending a transfer with memo > 80 chars truncates silently instead of erroring", "label": "bug"}
+{"id": "I208", "title": "Nobody on our team can tell which API key made a given request. Label keys please", "label": "feature"}
+{"id": "I209", "title": "Recommended approach for handling a customer who fails KYC but already has funds in their ledger?", "label": "question"}
+{"id": "I210", "title": "quill-node webhook.constructEvent fails when body parsed by express.json first (error message misleading)", "label": "bug"}
+{"id": "I211", "title": "Add Canada EFT payouts", "label": "feature"}
+{"id": "I212", "title": "Does Quill support split payouts to multiple bank accounts from one instruction?", "label": "question"}
+{"id": "I213", "title": "Chargeback fee posted twice when dispute is reopened", "label": "bug"}
+{"id": "I214", "title": "Allow configuring the sender name on customer-facing emails", "label": "feature"}
+{"id": "I215", "title": "What happens to pending payouts if our platform account gets restricted?", "label": "question"}
+{"id": "I216", "title": "Duplicate-detection in recon-engine collapses two legit $25.00 payments on the same day into one", "label": "bug"}
+{"id": "I217", "title": "Luc\u00eda wants a read replica / data warehouse sync (Snowflake) of ledger tables", "label": "feature"}
+{"id": "I218", "title": "is there a changelog feed (RSS) for SDK releases?", "label": "question"}
+{"id": "I219", "title": "SSO login via Okta fails for users whose email domain has uppercase letters", "label": "bug"}
+{"id": "I220", "title": "Make the sandbox FX rates deterministic so our snapshot tests stop flaking", "label": "feature"}
+{"id": "I221", "title": "Why would a payout go from `paid` back to `failed`? happened twice this week", "label": "question"}
+{"id": "I222", "title": "KYB entity search returns results from the wrong US state registry", "label": "bug"}
+{"id": "I223", "title": "Webhook payload snapshots in the dashboard (show exact JSON we received)", "label": "feature"}
+{"id": "I224", "title": "How to link a returned wire to the original payout \u2014 is there a reference field?", "label": "question"}
+{"id": "I225", "title": "transfer to self (same source + destination ledger) is accepted and creates 2 entries", "label": "bug"}
+{"id": "I226", "title": "Rich statement descriptors per transfer instead of per-account", "label": "feature"}
+{"id": "I227", "title": "Seeing `ECONNRESET` from the Node SDK behind our corporate proxy \u2014 how do I configure an HTTPS agent?", "label": "question"}
+{"id": "I228", "title": "Customer's verified badge disappears after they update their phone number", "label": "bug"}
+{"id": "I229", "title": "please let us pin API version per webhook endpoint", "label": "feature"}
+{"id": "I230", "title": "Are ledger entry IDs sortable by time (ULID-ish) or random?", "label": "question"}
+{"id": "I231", "title": "Obi reports: the 'Mark as reconciled' button reconciles all rows on the page, not just selected", "label": "bug"}
+{"id": "I232", "title": "Add Kotlin coroutines API in the Android SDK", "label": "feature"}
+{"id": "I233", "title": "Can a card dispute be withdrawn by the cardholder and does Quill notify us?", "label": "question"}
+{"id": "I234", "title": "Instant payout eligibility endpoint says eligible, then payout fails with `instant_unavailable`", "label": "bug"}
+{"id": "I235", "title": "Spending controls on issued cards by MCC", "label": "feature"}
+{"id": "I236", "title": "what's the right way to unit test code that uses quill-go without hitting sandbox?", "label": "question"}
+{"id": "I237", "title": "Dashboard time filter 'Last 7 days' actually shows last 6", "label": "bug"}
+{"id": "I238", "title": "Our compliance lead keeps asking for a monthly KYC funnel report and we're building it in spreadsheets. Should be built-in", "label": "feature"}
+{"id": "I239", "title": "Does the balance endpoint include funds in transit from pending ACH credits?", "label": "question"}
+{"id": "I240", "title": "python sdk: `list()` auto-pagination re-requests page 1 forever when `has_more` is null", "label": "bug"}
+{"id": "I241", "title": "Let us attach notes to a counterparty visible to our whole team", "label": "feature"}
+{"id": "I242", "title": "We see 'ERR_ACCOUNT_NOT_FOUND' for accounts created under a connected platform \u2014 do we need a Quill-Account header?", "label": "question"}
+{"id": "I243", "title": "Webhook endpoint test button sends event with a signature that never verifies", "label": "bug"}
+{"id": "I244", "title": "Programmatic dispute evidence submission (currently dashboard only)", "label": "feature"}
+{"id": "I245", "title": "Which KYC countries require proof of address in addition to ID?", "label": "question"}
+{"id": "I246", "title": "Ananya found that exporting journal entries in XLSX drops leading zeros from account codes", "label": "bug"}
+{"id": "I247", "title": "embeddable onboarding component for React", "label": "feature"}
+{"id": "I248", "title": "is it normal for sandbox to take 30+ seconds to process a KYC document? prod seems fine", "label": "question"}
+{"id": "I249", "title": "Holds placed through the API don't appear in the dashboard holds tab until page refresh twice", "label": "bug"}
+{"id": "I250", "title": "SlotFinder returns 3:00pm slot for Dr. Okafor even though her template blocks Tuesdays after 2", "label": "bug"}
+{"id": "I251", "title": "Allow front desk to drag a booked visit onto another provider's column in Day View", "label": "feature"}
+{"id": "I252", "title": "What's the difference between `hold` and `tentative` status on an appointment object?", "label": "question"}
+{"id": "I253", "title": "clinora-py 4.2.0: `Appointment.reschedule()` silently drops the reason_code field", "label": "bug"}
+{"id": "I254", "title": "why do I have to re-enter insurance info every single time a patient books a follow up?? this is 2026", "label": "feature"}
+{"id": "I255", "title": "Is there a rate limit on /v3/availability? getting 429s during our nightly sync, want to know if that's expected", "label": "question"}
+{"id": "I256", "title": "Reminder SMS sent in English to patients whose preferred_language is 'es'", "label": "bug"}
+{"id": "I257", "title": "Waitlist: auto-offer cancelled slots to next patient in queue", "label": "feature"}
+{"id": "I258", "title": "how do i map our internal clinic IDs to location_id when importing via CSV", "label": "question"}
+{"id": "I259", "title": "Is it intended that deleting a provider template also wipes future booked appointments? Lost 40 visits at Riverside", "label": "bug"}
+{"id": "I260", "title": "Support HL7 SIU^S14 (modification) messages in ehr-bridge, currently we only emit S12 and S15", "label": "feature"}
+{"id": "I261", "title": "Does the Epic FHIR connector support Slot.$find or only Appointment search?", "label": "question"}
+{"id": "I262", "title": "Patient portal crashes on iOS 19 Safari when selecting a date in the booking calendar", "label": "bug"}
+{"id": "I263", "title": "Priya asked: can we get a CSV export of no-show rates per provider per month", "label": "feature"}
+{"id": "I264", "title": "Getting `ERR_TZ_MISMATCH` when creating appointments for our Phoenix clinic \u2014 is Arizona DST handled differently or am I misconfiguring the location?", "label": "question"}
+{"id": "I265", "title": "double booking possible when two schedulers click Confirm within ~200ms", "label": "bug"}
+{"id": "I266", "title": "Kiosk check-in: let patients sign HIPAA acknowledgement on the tablet instead of paper", "label": "feature"}
+{"id": "I267", "title": "Which webhook fires when a telehealth visit is converted to in-person?", "label": "question"}
+{"id": "I268", "title": "clinora-js types: `ProviderAvailability.windows` typed as string[] but API returns objects", "label": "bug"}
+{"id": "I269", "title": "It's really painful that recurring appointments can only repeat weekly. PT patients come 2x/week on Mon/Thu.", "label": "feature"}
+{"id": "I270", "title": "Recommended way to paginate /patients for a 300k record org?", "label": "question"}
+{"id": "I271", "title": "intake-forms: conditional question 'Are you pregnant?' shows for patients with sex=M after editing DOB", "label": "bug"}
+{"id": "I272", "title": "Add Go SDK support for context cancellation on long-poll event stream", "label": "feature"}
+{"id": "I273", "title": "Hey team \u2014 do eligibility checks count against our API quota or are they billed separately?", "label": "question"}
+{"id": "I274", "title": "Why does the provider calendar show yesterday's appointments after midnight until I hard refresh?", "label": "bug"}
+{"id": "I275", "title": "Bulk cancel + notify for a provider who calls in sick", "label": "feature"}
+{"id": "I276", "title": "Where are the docs for setting buffer time between procedures? Can't find them anywhere", "label": "question"}
+{"id": "I277", "title": "reminder-svc sends duplicate 24h reminders when appointment edited within reminder window", "label": "bug"}
+{"id": "I278", "title": "Our coordinators keep complaining that there's no color coding by visit type in week view", "label": "feature"}
+{"id": "I279", "title": "Can an appointment belong to two locations (e.g. split imaging + consult)?", "label": "question"}
+{"id": "I280", "title": "Android SDK 2.8 throws NullPointerException in BookingSheet when patient has no phone number", "label": "bug"}
+{"id": "I281", "title": "Expose prior-auth status on the Appointment resource so we can block booking until approved", "label": "feature"}
+{"id": "I282", "title": "Is `Retry-After` header respected by clinora-go automatically, or do we need our own backoff?", "label": "question"}
+{"id": "I283", "title": "CPT code dropdown missing 99214 after latest release", "label": "bug"}
+{"id": "I284", "title": "Lena Fischer (nurse coord @ Northgate) wants a 'call patient' task list generated from unconfirmed visits", "label": "feature"}
+{"id": "I285", "title": "we see `403 location_scope_denied` for a user who is admin of the org. what scopes do org admins actually get?", "label": "question"}
+{"id": "I286", "title": "Timezone off by one hour on appointment confirmation emails for UK clinics since BST ended", "label": "bug"}
+{"id": "I287", "title": "dark mode for the scheduler pls, night shift staff are going blind", "label": "feature"}
+{"id": "I288", "title": "How do sandbox and production API keys differ? Can sandbox hit real Cerner?", "label": "question"}
+{"id": "I289", "title": "Group visit capacity ignored \u2014 14 patients booked into 8-seat diabetes education class", "label": "bug"}
+{"id": "I290", "title": "Provide an iCal feed per provider so docs can see their schedule in Outlook", "label": "feature"}
+{"id": "I291", "title": "Could someone explain how 'overbook allowance' interacts with block scheduling?", "label": "question"}
+{"id": "I292", "title": "ehr-bridge: ADT A08 updates overwrite patient's preferred name with legal name", "label": "bug"}
+{"id": "I293", "title": "Would be nice if waitlist entries expired automatically after 30 days", "label": "feature"}
+{"id": "I294", "title": "Is there a way to test webhooks locally without exposing an ngrok tunnel?", "label": "question"}
+{"id": "I295", "title": "Anyone else seeing the booking widget embed render blank inside WordPress iframes since Monday?", "label": "bug"}
+{"id": "I296", "title": "Seriously, no way to require a referral before booking specialist visits? Our cardiology dept is drowning in unreferred bookings", "label": "feature"}
+{"id": "I297", "title": "clinora-ios: what's the minimum deployment target for 5.x?", "label": "question"}
+{"id": "I298", "title": "Cancelling a recurring series only cancels first occurrence", "label": "bug"}
+{"id": "I299", "title": "Spanish + Tagalog translations for patient portal", "label": "feature"}
+{"id": "I300", "title": "What does `slot_state: quarantined` mean? Saw it in the API response after an EHR sync error", "label": "question"}
+{"id": "I301", "title": "Copay estimate shows $0 for every patient after insurance plan switch", "label": "bug"}
+{"id": "I302", "title": "Let us set different reminder cadences per visit type (e.g. colonoscopy prep needs 72h + 24h)", "label": "feature"}
+{"id": "I303", "title": "do you support SMART on FHIR launch from within Epic Hyperspace", "label": "question"}
+{"id": "I304", "title": "`clinora-py` async client leaks aiohttp sessions \u2014 Unclosed client session warnings flood logs", "label": "bug"}
+{"id": "I305", "title": "Marcus from billing needs visit duration actuals (check-in to checkout) exported, not just scheduled length", "label": "feature"}
+{"id": "I306", "title": "How should we model a resident shadowing an attending \u2014 second provider or resource?", "label": "question"}
+{"id": "I307", "title": "Search patients by DOB returns nothing when date typed as MM/DD/YY", "label": "bug"}
+{"id": "I308", "title": "Provider self-service: let clinicians block their own PTO without calling admin", "label": "feature"}
+{"id": "I309", "title": "Got `invalid_grant` refreshing OAuth token after exactly 90 days \u2014 is that a hard refresh token lifetime?", "label": "question"}
+{"id": "I310", "title": "Waitlist offers are being sent to patients who already have an appointment that day", "label": "bug"}
+{"id": "I311", "title": "Add room/equipment as bookable resources (ultrasound machine, procedure room 2)", "label": "feature"}
+{"id": "I312", "title": "is the availability endpoint cached? changes to templates take ~5 min to show up", "label": "question"}
+{"id": "I313", "title": "Clicking 'Print day sheet' for Dr. Wierzbicki prints Dr. Wong's schedule", "label": "bug"}
+{"id": "I314", "title": "Honestly the lack of a keyboard shortcut to jump to today is killing our schedulers' productivity", "label": "feature"}
+{"id": "I315", "title": "Is there an official Postman collection for the v3 API?", "label": "question"}
+{"id": "I316", "title": "Kiosk freezes on 'Verifying insurance...' spinner forever if payer API times out", "label": "bug"}
+{"id": "I317", "title": "Support two-way SMS confirmation (reply C to confirm, R to reschedule)", "label": "feature"}
+{"id": "I318", "title": "How are no-shows determined \u2014 automatically after grace period or only when staff mark them?", "label": "question"}
+{"id": "I319", "title": "Why is the no-show flag being applied to telehealth visits where the patient did join? Zoom logs show 22 mins", "label": "bug"}
+{"id": "I320", "title": "Feature flag to hide the 'Reschedule' button from patient portal for certain visit types", "label": "feature"}
+{"id": "I321", "title": "what's the SLA for the booking-api? Our contract says 99.9 but status page shows different", "label": "question"}
+{"id": "I322", "title": "Webhook signature verification fails when payload contains unicode patient names (e.g. Zo\u00eb)", "label": "bug"}
+{"id": "I323", "title": "Clone a provider template to another location", "label": "feature"}
+{"id": "I324", "title": "Can the JS SDK run in a Cloudflare Worker or does it need Node APIs?", "label": "question"}
+{"id": "I325", "title": "Admin > Users page takes 40s+ to load for orgs with >2k staff", "label": "bug"}
+{"id": "I326", "title": "our MA's have to open 4 tabs to see a patient's upcoming visits across all our clinics. one unified view please", "label": "feature"}
+{"id": "I327", "title": "When migrating from Kareo, do historical appointments need to be imported for no-show analytics to work?", "label": "question"}
+{"id": "I328", "title": "Slot duration rounds 20-minute visits up to 30 in patient-facing booking only", "label": "bug"}
+{"id": "I329", "title": "Allow patients to book for dependents (kids) under one portal login", "label": "feature"}
+{"id": "I330", "title": "Error 'provider_not_credentialed' when booking Medicaid patient \u2014 where do we set payer credentialing per provider?", "label": "question"}
+{"id": "I331", "title": "android sdk: dark theme text unreadable on slot chips", "label": "bug"}
+{"id": "I332", "title": "API: filter appointments by `updated_since` so we don't have to pull everything nightly", "label": "feature"}
+{"id": "I333", "title": "Is there any guidance on BAA coverage for the reminder SMS vendor?", "label": "question"}
+{"id": "I334", "title": "Appointments created via API don't appear in audit log", "label": "bug"}
+{"id": "I335", "title": "it'd save us hours if the intake form could prefill from the last visit's answers", "label": "feature"}
+{"id": "I336", "title": "Which fields are required for a minimal Patient create call? Docs say email is optional but I get 422", "label": "question"}
+{"id": "I337", "title": "Reschedule link in reminder email expires before the appointment itself", "label": "bug"}
+{"id": "I338", "title": "Multi-provider appointments (surgeon + anesthesiologist) booked atomically", "label": "feature"}
+{"id": "I339", "title": "How do I get Dr. Okafor's availability for the next 90 days in one request? Max seems to be 31", "label": "question"}
+{"id": "I340", "title": "Does anyone know why the Go SDK panics on nil Location in AppointmentList? Seems like a missing nil check", "label": "bug"}
+{"id": "I341", "title": "Scheduler role that can view but not edit clinical notes on the appointment", "label": "feature"}
+{"id": "I342", "title": "Are webhook deliveries ordered? We got appointment.cancelled before appointment.created", "label": "question"}
+{"id": "I343", "title": "eligibility check hangs indefinitely for BCBS Texas", "label": "bug"}
+{"id": "I344", "title": "Can't believe there's still no way to set lunch breaks that repeat except on holidays", "label": "feature"}
+{"id": "I345", "title": "Recommended approach for syncing provider calendars with Google Workspace \u2014 one-way or bidirectional?", "label": "question"}
+{"id": "I346", "title": "Intake form PDF export cuts off long free-text answers", "label": "bug"}
+{"id": "I347", "title": "Add `visit_modality` (in_person|video|phone) filter to availability search", "label": "feature"}
+{"id": "I348", "title": "Question about the 'Smart Overbook' beta: how is predicted no-show probability computed?", "label": "question"}
+{"id": "I349", "title": "Patient merge in admin leaves orphaned appointments pointing at deleted patient ID", "label": "bug"}
+{"id": "I350", "title": "Notify the provider by push when a same-day slot gets booked", "label": "feature"}
+{"id": "I351", "title": "Where can I find changelog for clinora-android between 2.7 and 2.9?", "label": "question"}
+{"id": "I352", "title": "The 'Next available' button skips over openings that are less than 2 hours out, is that on purpose? Patients call us angry", "label": "bug"}
+{"id": "I353", "title": "Tomasz's team wants a sandbox seeded with realistic fake patients + providers", "label": "feature"}
+{"id": "I354", "title": "What happens to pending waitlist offers when a location is deactivated?", "label": "question"}
+{"id": "I355", "title": "TypeError: Cannot read properties of undefined (reading 'startsAt') in clinora-js 7.1 when calendar is empty", "label": "bug"}
+{"id": "I356", "title": "Please let us customize the reminder SMS sender name", "label": "feature"}
+{"id": "I357", "title": "we get `SLOT_TAKEN` about 5% of the time even though availability said the slot was free 2s earlier. is there a reservation/hold mechanism we should use?", "label": "question"}
+{"id": "I358", "title": "Provider photos not showing in patient portal after CDN migration", "label": "bug"}
+{"id": "I359", "title": "New patient vs established patient visit length should be automatic based on history", "label": "feature"}
+{"id": "I360", "title": "How do I disable reminders for a single patient who opted out verbally?", "label": "question"}
+{"id": "I361", "title": "Reports > Utilization chart shows >100% for providers with overbooks", "label": "bug"}
+{"id": "I362", "title": "Would love a Python SDK method to bulk-create availability exceptions", "label": "feature"}
+{"id": "I363", "title": "Does Clinora store PHI in the EU region if we select eu-west for our tenant?", "label": "question"}
+{"id": "I364", "title": "ehr-bridge drops appointments with CPT modifiers (-25, -59) on outbound DFT", "label": "bug"}
+{"id": "I365", "title": "Referral inbox: let staff triage incoming e-referrals and book from there", "label": "feature"}
+{"id": "I366", "title": "is there a way to see who cancelled an appointment? audit only says 'system'", "label": "question"}
+{"id": "I367", "title": "Holiday closures configured at org level don't apply to newly created locations", "label": "bug"}
+{"id": "I368", "title": "Our chiropractors hate that they can't book 10 minute slots. Minimum is 15. Why?", "label": "feature"}
+{"id": "I369", "title": "Does the iOS SDK support Swift concurrency (async/await) or only completion handlers?", "label": "question"}
+{"id": "I370", "title": "Login loop on patient portal when 3rd-party cookies blocked", "label": "bug"}
+{"id": "I371", "title": "Add GraphQL endpoint alongside REST", "label": "feature"}
+{"id": "I372", "title": "Confused by docs: is `start` inclusive and `end` exclusive for availability queries?", "label": "question"}
+{"id": "I373", "title": "Changing a patient's primary location reassigns all their future appointments to that location", "label": "bug"}
+{"id": "I374", "title": "Allow waitlist priority tiers (urgent / routine)", "label": "feature"}
+{"id": "I375", "title": "Hi, getting 'Consent form version mismatch' on check-in for returning patients \u2014 do they need to re-sign every time the form changes?", "label": "question"}
+{"id": "I376", "title": "Week view overlaps appointments visually when three share the same start time", "label": "bug"}
+{"id": "I377", "title": "Show estimated patient wait time on the check-in kiosk", "label": "feature"}
+{"id": "I378", "title": "Can webhooks be scoped to just one location?", "label": "question"}
+{"id": "I379", "title": "clinora-go retries non-idempotent POST /appointments on timeout \u2192 duplicate bookings", "label": "bug"}
+{"id": "I380", "title": "The only way to see cancellations is to scroll through the audit log. We need a cancellations report.", "label": "feature"}
+{"id": "I381", "title": "What's the proper way to represent interpreter services required on a booking?", "label": "question"}
+{"id": "I382", "title": "Reminder calls (IVR) reading out 'null' as the provider name", "label": "bug"}
+{"id": "I383", "title": "SSO via Okta SCIM provisioning for staff accounts", "label": "feature"}
+{"id": "I384", "title": "Should we use `external_id` or `mrn` as the join key with Athena?", "label": "question"}
+{"id": "I385", "title": "Slots from deactivated providers still bookable via public booking link", "label": "bug"}
+{"id": "I386", "title": "wish i could pin notes to a patient that show on every appointment (e.g. 'wheelchair, needs lift')", "label": "feature"}
+{"id": "I387", "title": "Are there plans to support FHIR R5, or is R4 the long-term target?", "label": "question"}
+{"id": "I388", "title": "Is it normal that the availability endpoint returns slots in the past when `start` is omitted?", "label": "bug"}
+{"id": "I389", "title": "Let admins set max bookings per patient per week to stop portal abuse", "label": "feature"}
+{"id": "I390", "title": "Webhook retries: how many attempts and what backoff?", "label": "question"}
+{"id": "I391", "title": "Telehealth link in confirmation email points to staging domain", "label": "bug"}
+{"id": "I392", "title": "Dr. Amara Okafor requests ability to see tomorrow's patients' intake answers the night before on mobile", "label": "feature"}
+{"id": "I393", "title": "We're seeing `ECONNRESET` from api.clinora.health roughly every 10 min from our GCP egress \u2014 known issue or something on our end?", "label": "question"}
+{"id": "I394", "title": "Appointment notes lose line breaks after save", "label": "bug"}
+{"id": "I395", "title": "Add an 'arrived late' status distinct from no-show", "label": "feature"}
+{"id": "I396", "title": "how long are audit logs retained? need 6 years for compliance", "label": "question"}
+{"id": "I397", "title": "Provider template edits made on the 31st apply to wrong month", "label": "bug"}
+{"id": "I398", "title": "Every other scheduling tool lets you text a patient straight from the appointment card, not sure why we can't", "label": "feature"}
+{"id": "I399", "title": "Can I use the booking widget without the Clinora branding on Pro plan?", "label": "question"}
+{"id": "I400", "title": "Search in scheduler is case-sensitive: 'mcdonald' doesn't find 'McDonald'", "label": "bug"}
+{"id": "I401", "title": "Offer 'first available with any provider' in portal for urgent care visits", "label": "feature"}
+{"id": "I402", "title": "ehr-bridge question: Cerner Millennium sends SIU with PV1-3 empty \u2014 how does Clinora pick the location then?", "label": "question"}
+{"id": "I403", "title": "clinora-py: `list_slots` generator stops after first page if page_size > 100", "label": "bug"}
+{"id": "I404", "title": "Admin API for managing visit types programmatically", "label": "feature"}
+{"id": "I405", "title": "Pricing q: are inactive providers counted as seats?", "label": "question"}
+{"id": "I406", "title": "Checked-in patients vanish from the queue board after 60 minutes even if not seen yet", "label": "bug"}
+{"id": "I407", "title": "Frustrating that reminders can't include parking directions per location", "label": "feature"}
+{"id": "I408", "title": "What error codes can /appointments POST return? Need exhaustive list for our retry logic", "label": "question"}
+{"id": "I409", "title": "iOS SDK: VoiceOver reads slot times as '1 5 0 0' instead of '3 PM'", "label": "bug"}
+{"id": "I410", "title": "Show provider's languages spoken on booking page", "label": "feature"}
+{"id": "I411", "title": "Is there any sort of idempotency key support for creating appointments?", "label": "question"}
+{"id": "I412", "title": "Rescheduling from portal doesn't release original slot until next sync (~15m)", "label": "bug"}
+{"id": "I413", "title": "Tele-visit waiting room with 'provider is running 10 min late' messaging", "label": "feature"}
+{"id": "I414", "title": "How do different locations share a single provider without double booking her?", "label": "question"}
+{"id": "I415", "title": "503s from slotfinder between 07:58 and 08:05 ET every weekday (clinic open rush)", "label": "bug"}
+{"id": "I416", "title": "Export schedule to PDF with patient names redacted for hallway display", "label": "feature"}
+{"id": "I417", "title": "When a patient books via portal, which user shows as 'created_by'?", "label": "question"}
+{"id": "I418", "title": "Insurance card OCR swaps member ID and group number for Aetna cards", "label": "bug"}
+{"id": "I419", "title": "Please add a reason-for-visit free text limit setting, some patients write novels", "label": "feature"}
+{"id": "I420", "title": "What does the `x-clinora-shard` response header mean and should we log it?", "label": "question"}
+{"id": "I421", "title": "Scheduler freezes when opening a patient with >500 past appointments", "label": "bug"}
+{"id": "I422", "title": "Automatic recall reminders: 'you're due for your annual physical'", "label": "feature"}
+{"id": "I423", "title": "Can I restrict certain visit types to patients over 18 only?", "label": "question"}
+{"id": "I424", "title": "Reports filter 'last 30 days' actually uses last calendar month", "label": "bug"}
+{"id": "I425", "title": "Android: support Material You dynamic color in prebuilt booking UI", "label": "feature"}
+{"id": "I426", "title": "Upgraded clinora-js from 6 to 7 and now `createClient` throws 'region is required' \u2014 what should region be for US customers?", "label": "question"}
+{"id": "I427", "title": "MRN leading zeros stripped on import (000123 \u2192 123)", "label": "bug"}
+{"id": "I428", "title": "Let providers set 'max new patients per day' in template", "label": "feature"}
+{"id": "I429", "title": "Do you guys have a status page RSS or webhook for incidents?", "label": "question"}
+{"id": "I430", "title": "Cancelled appointments still counted in provider's daily load on dashboard", "label": "bug"}
+{"id": "I431", "title": "annoying: after booking, the screen resets to today instead of staying on the date I was on", "label": "feature"}
+{"id": "I432", "title": "Any example of using the event stream with Kafka Connect?", "label": "question"}
+{"id": "I433", "title": "Password reset email for staff arrives ~45 min late", "label": "bug"}
+{"id": "I434", "title": "Add Terraform provider for Clinora org configuration", "label": "feature"}
+{"id": "I435", "title": "How are appointment durations handled across a DST change (e.g. 1:30am visit on Nov 1)?", "label": "question"}
+{"id": "I436", "title": "Waitlist page shows patients from other organizations (!!) when filtering by 'All'", "label": "bug"}
+{"id": "I437", "title": "Support Apple Wallet pass for appointment with check-in QR", "label": "feature"}
+{"id": "I438", "title": "Is Clinora HITRUST certified or just SOC 2 Type II?", "label": "question"}
+{"id": "I439", "title": "reminder-svc ignores quiet hours setting for WhatsApp channel", "label": "bug"}
+{"id": "I440", "title": "Configurable cancellation policy text + fee acknowledgement at booking", "label": "feature"}
+{"id": "I441", "title": "Getting 'template_conflict' when two templates overlap on Fridays \u2014 which one wins by default?", "label": "question"}
+{"id": "I442", "title": "Mobile web booking: 'Continue' button hidden behind keyboard on Android Chrome", "label": "bug"}
+{"id": "I443", "title": "Batch endpoint for creating many appointments in one call", "label": "feature"}
+{"id": "I444", "title": "Can we retrieve the intake form answers via API or only in the UI?", "label": "question"}
+{"id": "I445", "title": "Appt type color resets to grey after renaming visit type", "label": "bug"}
+{"id": "I446", "title": "Why is there no undo after accidentally cancelling? Had to rebuild a whole infusion series by hand", "label": "feature"}
+{"id": "I447", "title": "what timezone are the timestamps in the CSV export? no offset included", "label": "question"}
+{"id": "I448", "title": "SAML login fails for users whose email has a plus sign", "label": "bug"}
+{"id": "I449", "title": "Patient-facing reschedule should suggest 3 nearest alternatives instead of full calendar", "label": "feature"}
+{"id": "I450", "title": "Do we need a separate API key for each location or one per org?", "label": "question"}
+{"id": "I451", "title": "No-show fee charged even though appointment was cancelled by clinic", "label": "bug"}
+{"id": "I452", "title": "Allow custom fields on Appointment (e.g. 'transport arranged Y/N')", "label": "feature"}
+{"id": "I453", "title": "Heads up / question: our HL7 feed shows OBX segments being ignored. Is that by design?", "label": "question"}
+{"id": "I454", "title": "Day sheet sorts 10:00 before 9:00 (string sort)", "label": "bug"}
+{"id": "I455", "title": "Slack integration: post daily schedule gaps to #frontdesk channel", "label": "feature"}
+{"id": "I456", "title": "Is it possible to hide a provider from online booking but keep them bookable internally?", "label": "question"}
+{"id": "I457", "title": "Deleting a location via API returns 204 but location still appears in portal", "label": "bug"}
+{"id": "I458", "title": "the audit log should really show before/after values, right now it just says 'updated'", "label": "feature"}
+{"id": "I459", "title": "Recommended webhook timeout on our side? Your delivery seems to give up after 5s", "label": "question"}
+{"id": "I460", "title": "Repeated 'Session expired' popups every 2 minutes for staff on Firefox ESR", "label": "bug"}
+{"id": "I461", "title": "Surface payer eligibility result directly in the appointment side panel", "label": "feature"}
+{"id": "I462", "title": "How does Clinora decide which reminder channel to use when patient has both SMS and email?", "label": "question"}
+{"id": "I463", "title": "Kids' ages computed wrong in pediatrics view (shows 0 for 11-month-olds, should be months)", "label": "bug"}
+{"id": "I464", "title": "Offer a React Native wrapper for the booking components", "label": "feature"}
+{"id": "I465", "title": "Does archiving a visit type affect historical reporting?", "label": "question"}
+{"id": "I466", "title": "Webhook `appointment.updated` payload missing `previous_start` despite docs", "label": "bug"}
+{"id": "I467", "title": "Multiple waitlists per provider (morning-only, afternoon-only preferences)", "label": "feature"}
+{"id": "I468", "title": "Seeing 'FHIR OperationOutcome: duplicate identifier' on patient push to Epic \u2014 do we need to search-before-create?", "label": "question"}
+{"id": "I469", "title": "Portal allows booking on dates where the clinic is closed for holiday", "label": "bug"}
+{"id": "I470", "title": "Please add a per-appointment 'needs interpreter' toggle that notifies the interpreter pool", "label": "feature"}
+{"id": "I471", "title": "Where is the OpenAPI spec hosted? The link in README 404s", "label": "question"}
+{"id": "I472", "title": "Utilization export has duplicate rows for providers with two locations", "label": "bug"}
+{"id": "I473", "title": "Would you consider exposing slot scoring so we can rank options ourselves?", "label": "feature"}
+{"id": "I474", "title": "what's the best practice for handling walk-ins, create an appt at arrival time?", "label": "question"}
+{"id": "I475", "title": "python sdk 4.3 breaks on python 3.9 \u2014 uses `match` statement", "label": "bug"}
+{"id": "I476", "title": "Add a 'confirm by phone' checkbox so staff can log manual confirmations", "label": "feature"}
+{"id": "I477", "title": "Can SlotFinder account for travel time between clinics for floating providers?", "label": "question"}
+{"id": "I478", "title": "Intake form required checkbox can be bypassed by pressing Enter", "label": "bug"}
+{"id": "I479", "title": "Tired of manually adding the same 12 federal holidays to every location every year", "label": "feature"}
+{"id": "I480", "title": "How do I rotate the webhook signing secret without downtime?", "label": "question"}
+{"id": "I481", "title": "Staff with 'Scheduler' role can see billing tab contrary to permission matrix", "label": "bug"}
+{"id": "I482", "title": "Real-time schedule updates via websocket instead of 30s polling in the web app", "label": "feature"}
+{"id": "I483", "title": "Is a patient's portal account deleted when their record is merged?", "label": "question"}
+{"id": "I484", "title": "Reminder opt-out link returns 500", "label": "bug"}
+{"id": "I485", "title": "clinora-ios: expose theming tokens for BookingView fonts", "label": "feature"}
+{"id": "I486", "title": "Why doesn't cancelling via the SMS reply update the waitlist? Is that supposed to happen, because it's not", "label": "bug"}
+{"id": "I487", "title": "Support booking deposits via Stripe for cosmetic dermatology visits", "label": "feature"}
+{"id": "I488", "title": "Can I query availability for a visit type across all providers who offer it?", "label": "question"}
+{"id": "I489", "title": "Appointment duration shows NaN min in notification preview", "label": "bug"}
+{"id": "I490", "title": "Provider scorecard: on-time start %, avg overrun, no-show rate", "label": "feature"}
+{"id": "I491", "title": "Are there sample apps for the Android SDK using Jetpack Compose?", "label": "question"}
+{"id": "I492", "title": "Nightly ADT reconciliation job has been failing silently since 9/14, no alert fired", "label": "bug"}
+{"id": "I493", "title": "Let the kiosk print a visit ticket with queue number", "label": "feature"}
+{"id": "I494", "title": "'Invalid NPI' error for a provider whose NPI is definitely valid \u2014 do you validate against NPPES live?", "label": "question"}
+{"id": "I495", "title": "Filtering week view by provider resets when switching weeks", "label": "bug"}
+{"id": "I496", "title": "Pls add a way to mark a patient as 'do not overbook' \u2014 some of our dialysis folks can't wait", "label": "feature"}
+{"id": "I497", "title": "Is the `/v2` API getting sunset? Need a date for planning", "label": "question"}
+{"id": "I498", "title": "Tomorrow's schedule email to providers lists cancelled visits as active", "label": "bug"}
+{"id": "I499", "title": "Where should I ask about HIPAA logging for the Go SDK debug mode \u2014 does it log PHI?", "label": "question"}
+{"id": "I500", "title": "Quarry matchmaker puts 5-stack parties against solo queue players in Skyforge Arena ranked after 0.42 patch", "label": "bug"}
+{"id": "I501", "title": "Would be great if Rookery could schedule a limited-time shop rotation to go live at local midnight per region", "label": "feature"}
+{"id": "I502", "title": "how do I get a player's Hearth ID from inside the Anvil Unity SDK without an extra round trip?", "label": "question"}
+{"id": "I503", "title": "Why does the daily login reward grant twice when a player crosses the UTC boundary mid-session?", "label": "bug"}
+{"id": "I504", "title": "honestly exhausting that every economy tweak in Kestrel needs a full server deploy. tuning gem prices shouldnt take a release train", "label": "feature"}
+{"id": "I505", "title": "Getting ERR_TICKET_EXPIRED from Quarry when testing locally \u2014 is there a way to lengthen ticket TTL for dev builds or is that expected?", "label": "question"}
+{"id": "I506", "title": "Leaderboard season reset wiped Tidebound guild scores that should've carried over", "label": "bug"}
+{"id": "I507", "title": "Add bulk grant tool to Rookery for compensating players after outages (CSV upload of Hearth IDs + item SKUs)", "label": "feature"}
+{"id": "I508", "title": "Beacon telemetry: what's the recommended batch size for mobile clients on metered connections?", "label": "question"}
+{"id": "I509", "title": "anvil-unreal 3.8.1 crashes on PS5 devkit during GetEntitlements() if the PSN session refreshes", "label": "bug"}
+{"id": "I510", "title": "Is there any plan to support Godot in the Anvil SDK? Our jam team keeps asking", "label": "question"}
+{"id": "I511", "title": "Battle pass XP bar shows 100% but tier never unlocks \u2014 happens to ~3% of players per Dagny's CS queue", "label": "bug"}
+{"id": "I512", "title": "The live-ops calendar is unreadable once you have more than six overlapping events, we keep double-booking weekends", "label": "feature"}
+{"id": "I513", "title": "Can someone explain how Kestrel decides soft-currency sink ordering when a purchase spans two wallets?", "label": "question"}
+{"id": "I514", "title": "loot-table-svc returns legendary drop rate of 0 when the table json has a trailing comma instead of failing validation", "label": "bug"}
+{"id": "I515", "title": "Region override for matchmaking (let QA force a lobby into sa-east from any client)", "label": "feature"}
+{"id": "I516", "title": "Seeing 429 from Hearth /v2/session during load test at 8k CCU \u2014 are we hitting a documented limit or is something misconfigured on our side?", "label": "question"}
+{"id": "I517", "title": "Doesn't the friend list API paginate? We only ever get back 50 entries even for streamers with 900 friends", "label": "bug"}
+{"id": "I518", "title": "Support signed webhooks from Rookery so the Discord bot can verify event-start notifications", "label": "feature"}
+{"id": "I519", "title": "Where is the source of truth for SKU ids \u2014 the storefront repo or kestrel-catalog?", "label": "question"}
+{"id": "I520", "title": "Replay files from Skyforge ranked desync after round 3 when a player reconnects", "label": "bug"}
+{"id": "I521", "title": "feature req: A/B split for push notification copy in Rookery campaigns", "label": "feature"}
+{"id": "I522", "title": "What's the difference between `grant` and `award` in the Kestrel ledger API? docs use both", "label": "question"}
+{"id": "I523", "title": "Tobias here - anti-cheat heartbeat kicks players on Steam Deck when the device sleeps for >30s", "label": "bug"}
+{"id": "I524", "title": "I shouldn't have to open three dashboards (Beacon, Grafana, the CS tool) just to see why one whale's purchase failed", "label": "feature"}
+{"id": "I525", "title": "Quick q: does Quarry backfill respect party MMR spread or only average?", "label": "question"}
+{"id": "I526", "title": "Tidebound iOS: store receipt validation fails for family sharing purchases, player gets charged but no pearls", "label": "bug"}
+{"id": "I527", "title": "Expose a dry-run mode on the season rollover job so we can preview who gets which rank rewards", "label": "feature"}
+{"id": "I528", "title": "Tried the new anvil-js 2.x in our web companion app and got 'TypeError: crypto.subtle is undefined' \u2014 do we need HTTPS even on localhost?", "label": "question"}
+{"id": "I529", "title": "gift codes redeemable more than once if two devices submit within the same ~200ms window", "label": "bug"}
+{"id": "I530", "title": "Allow per-platform pricing overrides in the catalog (Switch eShop rounding is different)", "label": "feature"}
+{"id": "I531", "title": "Is it safe to call Hearth.LinkAccount while the player is in a match or should we wait until the lobby?", "label": "question"}
+{"id": "I532", "title": "Clan chat messages arrive out of order on Android after the websocket reconnects", "label": "bug"}
+{"id": "I533", "title": "we really need a 'pause event' button. killing the Halloween event because of a bad reward took 40 minutes last year", "label": "feature"}
+{"id": "I534", "title": "How are Beacon events deduplicated? we see the same match_end twice in BigQuery sometimes", "label": "question"}
+{"id": "I535", "title": "Rookery UI times out when previewing a segment larger than 2M players", "label": "bug"}
+{"id": "I536", "title": "Anvil SDK: add async/await overloads for the C# API instead of callbacks only", "label": "feature"}
+{"id": "I537", "title": "which service owns the 'player banned' state now, Hearth or the trust-and-safety svc Ines's team spun up?", "label": "question"}
+{"id": "I538", "title": "Isn't the XP boost supposed to stack with the weekend multiplier? players only get the higher of the two", "label": "bug"}
+{"id": "I539", "title": "Customizable cooldown for daily quest reroll per region", "label": "feature"}
+{"id": "I540", "title": "Why do we get PERMISSION_DENIED when the CI bot pushes a catalog change to staging? It works from my laptop", "label": "question"}
+{"id": "I541", "title": "quarry: lobbies of 9/10 sit forever at 3am PST instead of relaxing constraints after the 90s timeout", "label": "bug"}
+{"id": "I542", "title": "Please let us tag live-ops events with the owning designer so Marisol stops pinging all of #liveops", "label": "feature"}
+{"id": "I543", "title": "Do refunds from Google Play automatically claw back gems via Kestrel or is that a manual CS step?", "label": "question"}
+{"id": "I544", "title": "Skin preview in store renders default model for 1-2s then snaps \u2014 only on the web shop", "label": "bug"}
+{"id": "I545", "title": "Add Terraform provider for Rookery segments so we can review them in PRs", "label": "feature"}
+{"id": "I546", "title": "Getting 'NU1101 Unable to find package Emberfall.Anvil' after the feed move. what's the new nuget source URL?", "label": "question"}
+{"id": "I547", "title": "Tournament bracket generator seeds player #1 against #2 in round one when bracket size isn't a power of two", "label": "bug"}
+{"id": "I548", "title": "The only way to see a player's inventory history is raw SQL on the replica. CS agents can't do that", "label": "feature"}
+{"id": "I549", "title": "Recommended approach for rolling out a new matchmaking rule to 10% of the Skyforge population?", "label": "question"}
+{"id": "I550", "title": "Energy refill timer is off by one hour for players in Australia/Lord_Howe", "label": "bug"}
+{"id": "I551", "title": "Webhooks on ledger events (purchase, grant, revoke) for the fraud pipeline", "label": "feature"}
+{"id": "I552", "title": "Is Beacon supposed to drop events when the client clock is way ahead? Asking bc we lost a day of data from one QA device", "label": "question"}
+{"id": "I553", "title": "anvil-unity: WebGL build fails with 'Assembly Emberfall.Anvil.Native not found' since 4.0.0", "label": "bug"}
+{"id": "I554", "title": "can the shop support bundles that contain other bundles", "label": "feature"}
+{"id": "I555", "title": "What's the expected p99 for Hearth login in eu-west? trying to set an SLO", "label": "question"}
+{"id": "I556", "title": "Guild leader transfer leaves the old leader with admin perms", "label": "bug"}
+{"id": "I557", "title": "it's kind of absurd that the event config schema has no autocompletion, we fat-finger reward ids constantly", "label": "feature"}
+{"id": "I558", "title": "Jun asked: when a match is abandoned, does Quarry still report it to the rating service?", "label": "question"}
+{"id": "I559", "title": "Push notifications for event start sent twice to players with both iOS and Android devices linked... expected once per account", "label": "bug"}
+{"id": "I560", "title": "Let players opt out of specific notification categories (events vs. friend requests) server-side", "label": "feature"}
+{"id": "I561", "title": "How do I mock Kestrel in unit tests for the Unreal plugin? the interface is sealed", "label": "question"}
+{"id": "I562", "title": "Ranked decay applied to players who were on the whitelist for pro vacation", "label": "bug"}
+{"id": "I563", "title": "Rookery: add 'clone event' so we don't retype 40 reward rows for each weekly event", "label": "feature"}
+{"id": "I564", "title": "we saw 'upstream connect error or disconnect/reset before headers' from the gateway during the Tidebound launch \u2014 is that on the edge or Hearth?", "label": "question"}
+{"id": "I565", "title": "Currency conversion shows 1,00 \u20ac as 100 \u20ac in German locale on the web shop", "label": "bug"}
+{"id": "I566", "title": "Support Steam Inventory item sync as a Kestrel backend", "label": "feature"}
+{"id": "I567", "title": "should the season pass SKU be consumable or non-consumable on the Apple side?", "label": "question"}
+{"id": "I568", "title": "Spectator mode leaks enemy positions through the minimap packet (only for spectators with party members in the match)", "label": "bug"}
+{"id": "I569", "title": "Why can't I filter the crash dashboard by build branch? Hunting a regression across 3 release branches by hand is miserable", "label": "feature"}
+{"id": "I570", "title": "Anyone know if the Anvil SDK retries idempotently on purchase confirm, or can a retry double-charge?", "label": "question"}
+{"id": "I571", "title": "quarry-sim tool OOMs with more than 50k simulated tickets", "label": "bug"}
+{"id": "I572", "title": "Add an ops toggle to disable cross-play per platform during certification windows", "label": "feature"}
+{"id": "I573", "title": "Kestrel returns INSUFFICIENT_FUNDS but the wallet shows 1200 gems \u2014 what else is counted against the balance? pending escrow?", "label": "question"}
+{"id": "I574", "title": "Tidebound: fishing minigame rewards granted client-side can be replayed, got 40k pearls from one catch", "label": "bug"}
+{"id": "I575", "title": "Localization tool should flag strings longer than the UI slot (Russian titles overflowing event banners again)", "label": "feature"}
+{"id": "I576", "title": "what's the retention on Beacon raw events before they get rolled up?", "label": "question"}
+{"id": "I577", "title": "Hearth account merge drops cosmetic entitlements from the secondary account", "label": "bug"}
+{"id": "I578", "title": "Provide a sandbox storefront for creator-code partners to test their links", "label": "feature"}
+{"id": "I579", "title": "Priya: is the match history endpoint cached? seeing stale results up to 10 min after a game", "label": "question"}
+{"id": "I580", "title": "rookery segment builder: 'last_login < 7d' also matches players who never logged in (null)", "label": "bug"}
+{"id": "I581", "title": "Would love a CLI for rookery so I can script event rollouts from CI", "label": "feature"}
+{"id": "I582", "title": "Are Skyforge custom lobbies supposed to count towards daily quests? players say yes, design says no, code says\u2026?", "label": "question"}
+{"id": "I583", "title": "Voice chat stays connected to the previous team after a mid-match team shuffle in arcade mode", "label": "bug"}
+{"id": "I584", "title": "Deprecate the v1 inventory endpoint with a sunset header instead of silently breaking old clients", "label": "feature"}
+{"id": "I585", "title": "How do we handle GDPR delete for a player who's mid-tournament? Hearth docs don't cover it", "label": "question"}
+{"id": "I586", "title": "After Hearth token refresh the Anvil Unreal plugin keeps using the stale token for the websocket, all chat fails silently", "label": "bug"}
+{"id": "I587", "title": "Allow reward previews with 3D models in the event editor, designers are guessing from SKU names", "label": "feature"}
+{"id": "I588", "title": "Seeing Beacon ingest lag ~20min on dashboards this morning, known incident or should I file a ticket?", "label": "question"}
+{"id": "I589", "title": "The 'Mythic' rarity border shows up as purple ('Epic') in the shop grid on low graphics settings", "label": "bug"}
+{"id": "I590", "title": "Support staged rollouts for server-driven config (1%, 10%, 50%, 100%) with auto-rollback on crash spike", "label": "feature"}
+{"id": "I591", "title": "Could we get clarification on whether matchmaking tickets can be updated in place, or must they be cancelled and resubmitted?", "label": "question"}
+{"id": "I592", "title": "kestrel: negative balance possible via concurrent refund + spend", "label": "bug"}
+{"id": "I593", "title": "Emote wheel config should be server-side so we can add seasonal emotes without a client patch", "label": "feature"}
+{"id": "I594", "title": "why does the leaderboard endpoint return rank 0 for unranked players instead of null? intentional?", "label": "question"}
+{"id": "I595", "title": "Players who changed display name can't be found by friend search for ~24h", "label": "bug"}
+{"id": "I596", "title": "The CS tool gives us no audit trail of who granted what to whom. After the leak incident that's frankly scary", "label": "feature"}
+{"id": "I597", "title": "For Switch builds, does Anvil require NEX or can we go straight through our own auth?", "label": "question"}
+{"id": "I598", "title": "Server browser shows full lobbies as joinable, then join fails with LOBBY_FULL", "label": "bug"}
+{"id": "I599", "title": "Add p50/p95 queue time per MMR bucket to the Quarry dashboard", "label": "feature"}
+{"id": "I600", "title": "Does anyone have the runbook for rotating the Kestrel HSM keys? last one on Confluence 404s", "label": "question"}
+{"id": "I601", "title": "Daily shop refresh fails for accounts created in the last hour of a UTC day \u2014 shop stays empty till next day", "label": "bug"}
+{"id": "I602", "title": "Let live-ops attach a banner image directly in rookery instead of uploading to the CDN bucket and pasting a URL", "label": "feature"}
+{"id": "I603", "title": "How to test Apple subscription renewals end to end in staging? The sandbox accelerates time but Kestrel doesn't seem to notice", "label": "question"}
+{"id": "I604", "title": "Inviting a friend who's in a loading screen sends them to the main menu and drops them from the queue", "label": "bug"}
+{"id": "I605", "title": "ability to rate-limit individual gift codes (e.g. max 1000 redemptions/hour) to blunt reseller abuse", "label": "feature"}
+{"id": "I606", "title": "Is the anvil-python admin client officially supported or just something Ravi wrote for the data team?", "label": "question"}
+{"id": "I607", "title": "Game server fleet autoscaler scales down in the middle of a tournament final", "label": "bug"}
+{"id": "I608", "title": "Ugh, every time we add a new region we copy-paste 14 YAML files in fleet-config. Needs templating", "label": "feature"}
+{"id": "I609", "title": "When a player reports another player, where does the report land? The moderation queue looks empty in staging", "label": "question"}
+{"id": "I610", "title": "Tidebound Android: in-app purchase flow hangs on 'Processing\u2026' if the user backgrounds the app on the Play dialog", "label": "bug"}
+{"id": "I611", "title": "Party finder: add 'looking for more' flag that keeps the party discoverable while queued", "label": "feature"}
+{"id": "I612", "title": "what does the `soft_banned` flag actually do in Hearth? It's set on some accounts but nothing seems to check it", "label": "question"}
+{"id": "I613", "title": "Weekly quest 'Win 5 matches as support' counts wins as any role", "label": "bug"}
+{"id": "I614", "title": "Rookery should warn before publishing an event that overlaps another with the same currency reward", "label": "feature"}
+{"id": "I615", "title": "Error 'SchemaVersionMismatch: expected 12 got 11' when loading event configs on the hotfix branch \u2014 do I need to migrate or cherry-pick?", "label": "question"}
+{"id": "I616", "title": "Mute list not persisted across devices", "label": "bug"}
+{"id": "I617", "title": "Expose Quarry's estimated wait time to clients so we can show it in the queue UI", "label": "feature"}
+{"id": "I618", "title": "How long should a cross-region party expect extra latency? UX wants a warning threshold", "label": "question"}
+{"id": "I619", "title": "Doesn't the season rollover job lock the ledger? We saw purchases go through with the old season's prices for 2 minutes", "label": "bug"}
+{"id": "I620", "title": "Please support Unity 6's new input system in the anvil sample project, the sample is stuck on legacy input", "label": "feature"}
+{"id": "I621", "title": "Is there a way to look up which build a crash dump came from if the symbol server rejects the upload?", "label": "question"}
+{"id": "I622", "title": "Player profile shows 'Level 0' briefly for everyone after the Hearth cache failover", "label": "bug"}
+{"id": "I623", "title": "Add ability to target events by device tier (low/mid/high) for the perf-heavy Aurora event", "label": "feature"}
+{"id": "I624", "title": "Who's on-call for Quarry this week? PagerDuty rotation shows nobody after Dagny's handoff", "label": "question"}
+{"id": "I625", "title": "anvil-js: TS types say `wallet.balance` is number but API sends string for bigints >2^53", "label": "bug"}
+{"id": "I626", "title": "Achievements sync to Xbox should be retryable from the admin panel", "label": "feature"}
+{"id": "I627", "title": "Getting DEADLINE_EXCEEDED on Kestrel.BatchGrant with 500 items \u2014 should we chunk, and what's the max?", "label": "question"}
+{"id": "I628", "title": "Replay viewer: timeline scrubbing skips kill events in overtime", "label": "bug"}
+{"id": "I629", "title": "Referral system \u2014 reward both inviter and invitee once invitee hits account level 10", "label": "feature"}
+{"id": "I630", "title": "Can the event reward table reference loot tables, or only fixed SKUs?", "label": "question"}
+{"id": "I631", "title": "Promo banner links deep into a store tab that doesn't exist on console builds, lands on blank screen", "label": "bug"}
+{"id": "I632", "title": "Tired of guessing which Beacon event names are live. Please publish a schema registry with owners", "label": "feature"}
+{"id": "I633", "title": "is Hearth's email verification required before first purchase or just recommended?", "label": "question"}
+{"id": "I634", "title": "hitreg: rockets register on the attacker's screen but deal no damage above ~140 ping", "label": "bug"}
+{"id": "I635", "title": "Add 'last seen platform' to the player lookup page in the CS tool", "label": "feature"}
+{"id": "I636", "title": "How are ties broken on the global leaderboard, timestamp of reaching the score or player id?", "label": "question"}
+{"id": "I637", "title": "Tournament check-in window closes 5 min early for players whose device locale uses 12h time", "label": "bug"}
+{"id": "I638", "title": "Seasonal storefront themes (skin the whole shop, not just banners) configurable from rookery", "label": "feature"}
+{"id": "I639", "title": "Anvil Unreal: what's the right place to call Initialize \u2014 GameInstance or a subsystem? Examples disagree", "label": "question"}
+{"id": "I640", "title": "Player gets 'Account suspended' popup after a successful appeal until they reinstall", "label": "bug"}
+{"id": "I641", "title": "Server-side validation hooks for custom lobby settings so creators can't set 0s respawn in ranked-lookalike lobbies", "label": "feature"}
+{"id": "I642", "title": "Our dashboard says D1 retention dropped 6% overnight \u2014 is that a Beacon pipeline change or real? Nothing shipped", "label": "question"}
+{"id": "I643", "title": "Kestrel price cache not invalidated after sale ends, items stay 50% off on web shop", "label": "bug"}
+{"id": "I644", "title": "It's painful that we can't preview push notifications on an actual device before sending to 3M players", "label": "feature"}
+{"id": "I645", "title": "Which fields in the match_end event are PII and need redaction for the esports data export?", "label": "question"}
+{"id": "I646", "title": "Character select timer desyncs by 2-3s between players in the same lobby", "label": "bug"}
+{"id": "I647", "title": "let QA spawn bots into real Quarry lobbies on staging", "label": "feature"}
+{"id": "I648", "title": "Is 'first purchase bonus' tracked per platform or per Hearth account? Asking before we launch on Switch", "label": "question"}
+{"id": "I649", "title": "Crash in ShaderCache::Load when switching graphics preset mid-match (Skyforge, DX12)", "label": "bug"}
+{"id": "I650", "title": "Add support for time-limited cosmetic rentals in the entitlement model", "label": "feature"}
+{"id": "I651", "title": "anyone else seeing SSL handshake errors from the anvil SDK on older Android 7 devices? do we still support those?", "label": "question"}
+{"id": "I652", "title": "Party leader leaving during queue pop still starts the match with one fewer player", "label": "bug"}
+{"id": "I653", "title": "Rookery permissions are all-or-nothing. Interns shouldn't be able to edit the gem store", "label": "feature"}
+{"id": "I654", "title": "what's the process to request a new Beacon event type \u2014 PR to the schema repo, or ticket to data eng?", "label": "question"}
+{"id": "I655", "title": "Loot box odds disclosure page lists outdated percentages after the drop-rate hotfix", "label": "bug"}
+{"id": "I656", "title": "Provide a Rust client for the internal Hearth admin API (tools team is moving off Python)", "label": "feature"}
+{"id": "I657", "title": "Getting \"invalid audience\" JWT error only from the Tidebound PC launcher \u2014 which aud value should it be sending?", "label": "question"}
+{"id": "I658", "title": "why are some players seeing last season's battle pass tab after rollover? clearing cache fixes it", "label": "bug"}
+{"id": "I659", "title": "Let us set a max concurrent players cap per region for soft launches", "label": "feature"}
+{"id": "I660", "title": "How does Quarry handle a player who's on two tickets at once (e.g. ranked + event queue)?", "label": "question"}
+{"id": "I661", "title": "Clan emblem upload accepts 20MB PNGs and then the clan page fails to load for all members", "label": "bug"}
+{"id": "I662", "title": "can we please stop requiring a VPN just to look at rookery event status from my phone during a live event", "label": "feature"}
+{"id": "I663", "title": "Do we have load test numbers for Kestrel beyond 5k TPS? planning capacity for the anniversary sale", "label": "question"}
+{"id": "I664", "title": "Hearth /v2/profile returns 500 when avatar_url is null", "label": "bug"}
+{"id": "I665", "title": "Friend recommendations based on recent match teammates", "label": "feature"}
+{"id": "I666", "title": "Is 'surrender vote' logic in the game server or Quarry? I need to change the threshold", "label": "question"}
+{"id": "I667", "title": "Double XP weekend event started one hour late for all of NA \u2014 DST not applied to event schedule", "label": "bug"}
+{"id": "I668", "title": "Anvil SDK should expose a hook to inject our own logger instead of printing to stdout", "label": "feature"}
+{"id": "I669", "title": "Where are the anvil release notes published now that the wiki moved?", "label": "question"}
+{"id": "I670", "title": "Tidebound: boat cosmetics equipped on one device show as unequipped on the other", "label": "bug"}
+{"id": "I671", "title": "We need an emergency 'maintenance mode' flag that shows a friendly screen instead of login failures", "label": "feature"}
+{"id": "I672", "title": "I get 'Quota exceeded for quota metric write requests' in the Beacon exporter nightly job. is that our GCP project or theirs?", "label": "question"}
+{"id": "I673", "title": "Anti-cheat false positives spike on players using AMD's frame gen", "label": "bug"}
+{"id": "I674", "title": "Offer a 'gift to friend' flow for shop items with a daily limit", "label": "feature"}
+{"id": "I675", "title": "what's the recommended way to version server-driven UI layouts so older clients don't break?", "label": "question"}
+{"id": "I676", "title": "Match found sound plays but the accept dialog never appears if the game window is minimized", "label": "bug"}
+{"id": "I677", "title": "Make it possible to schedule a Kestrel price change in advance rather than someone clicking 'apply' at 00:00", "label": "feature"}
+{"id": "I678", "title": "Should CS agents be able to see purchase history from other platforms linked to a Hearth account?", "label": "question"}
+{"id": "I679", "title": "quarry-client-go panics on nil party when solo ticket is cancelled", "label": "bug"}
+{"id": "I680", "title": "Bots in practice range should use the same loadout rules as live ranked", "label": "feature"}
+{"id": "I681", "title": "Is there a staging env for the esports tournament API, or do people test against prod with test orgs?", "label": "question"}
+{"id": "I682", "title": "Why does the leaderboard show my score from before the rollback? Supposedly all scores after the exploit were reverted", "label": "bug"}
+{"id": "I683", "title": "The event editor loses unsaved changes when your SSO session expires. Lost an hour of work today, please autosave drafts", "label": "feature"}
+{"id": "I684", "title": "Can Kestrel express 'buy 3 get 1 free' natively or do we fake it with a bundle SKU?", "label": "question"}
+{"id": "I685", "title": "Game server logs rotate too aggressively on the eu-central fleet, we lose crash context", "label": "bug"}
+{"id": "I686", "title": "Add fuzzy search on SKU names in rookery reward picker", "label": "feature"}
+{"id": "I687", "title": "How long does a banned Hearth ID stay reserved before it can be reused for a new account?", "label": "question"}
+{"id": "I688", "title": "Region picker on Mac client lists 'unknown' for Middle East servers", "label": "bug"}
+{"id": "I689", "title": "A per-player 'debug trace' toggle so we can capture full server logs for one reported account", "label": "feature"}
+{"id": "I690", "title": "Getting 'MMR service unavailable' in the post-match screen of custom games \u2014 expected since customs aren't rated?", "label": "question"}
+{"id": "I691", "title": "Players stuck in 'Reconnecting\u2026' loop after server crash instead of being returned to menu", "label": "bug"}
+{"id": "I692", "title": "Allow grouping of Beacon dashboards by game title, the list mixes Skyforge and Tidebound", "label": "feature"}
+{"id": "I693", "title": "how do i regenerate the protobufs for quarry after pulling main? make target seems gone", "label": "question"}
+{"id": "I694", "title": "Store purchase confirmation emails show price in USD for players who paid in BRL", "label": "bug"}
+{"id": "I695", "title": "Tournament organizers want to export bracket results as CSV from the admin panel", "label": "feature"}
+{"id": "I696", "title": "Is there an agreed naming convention for live-ops event IDs? Seeing 'hw24', 'halloween_2024', and 'EVT-HALLO-24'", "label": "question"}
+{"id": "I697", "title": "Anvil Unity SDK leaks a coroutine per failed request, frame time climbs over long sessions", "label": "bug"}
+{"id": "I698", "title": "Shouldn't we have a kill switch for individual loot tables? Right now disabling one means disabling the whole event", "label": "feature"}
+{"id": "I699", "title": "Does the Hearth 'link Discord' flow work on console or is it web-only by design?", "label": "question"}
+{"id": "I700", "title": "Anniversary login calendar skips day 7 reward if claimed after server reset but before client refresh", "label": "bug"}
+{"id": "I701", "title": "Native support for regional pricing tiers from Steam's recommended price list", "label": "feature"}
+{"id": "I702", "title": "Why am I seeing CORS errors hitting Kestrel from the new web shop preview domain? Is there an allowlist to update?", "label": "question"}
+{"id": "I703", "title": "Surrender vote passes with 2 of 5 votes when two teammates disconnected", "label": "bug"}
+{"id": "I704", "title": "Build a 'what changed' diff view for rookery events between published versions", "label": "feature"}
+{"id": "I705", "title": "What happens to escrowed trade items if one player gets banned mid-trade?", "label": "question"}
+{"id": "I706", "title": "Ranked placement matches don't count if the first one was a remake", "label": "bug"}
+{"id": "I707", "title": "the matchmaking config repo has zero tests and every PR is a coin flip. can we get a validator in CI", "label": "feature"}
+{"id": "I708", "title": "Is there guidance on how many concurrent live-ops events is too many from a perf standpoint (client-side event polling)?", "label": "question"}
+{"id": "I709", "title": "Kestrel audit log shows actor 'system' for grants made by humans through the CS tool", "label": "bug"}
+{"id": "I710", "title": "Offer a lightweight REST version of the Quarry API for the web companion (gRPC-web is overkill)", "label": "feature"}
+{"id": "I711", "title": "Hitting ECONNRESET from anvil-js on long-poll after ~60s behind the corporate proxy \u2014 any known keepalive setting?", "label": "question"}
+{"id": "I712", "title": "Tidebound tutorial rewards regranted when a player reinstalls and skips the tutorial", "label": "bug"}
+{"id": "I713", "title": "Add an 'expected revenue impact' estimate to discount events in rookery using last year's baseline", "label": "feature"}
+{"id": "I714", "title": "Who approves new currency types? Design wants a 'festival token' for the summer event", "label": "question"}
+{"id": "I715", "title": "Map vote UI shows 4 options but server only considers the first 3", "label": "bug"}
+{"id": "I716", "title": "Honestly the lack of a staging data refresh means our QA segments are 8 months stale", "label": "feature"}
+{"id": "I717", "title": "If a player buys the battle pass on Xbox, will it show on PC through Hearth or does each store need its own SKU?", "label": "question"}
+{"id": "I718", "title": "Anvil Unreal plugin doesn't compile against UE 5.5 \u2014 'FHttpModule' ambiguous symbol", "label": "bug"}
+{"id": "I719", "title": "Rookery mobile view pls", "label": "feature"}
+{"id": "I720", "title": "Question on Quarry's backfill \u2014 I'm seeing players joining matches that are already 12-3, is there a score cutoff we can configure?", "label": "question"}
+{"id": "I721", "title": "Wallet screen briefly displays another player's gem balance on shared iPads (school mode)", "label": "bug"}
+{"id": "I722", "title": "Add a status page for players that pulls from our incident tooling automatically", "label": "feature"}
+{"id": "I723", "title": "How is 'active player' defined in the Beacon DAU metric \u2014 login or match start?", "label": "question"}
+{"id": "I724", "title": "Custom crosshair settings reset to default every time a patch downloads", "label": "bug"}
+{"id": "I725", "title": "Support pre-registration rewards tied to Hearth email before account creation", "label": "feature"}
+{"id": "I726", "title": "Is the Kestrel sandbox wiped nightly? my test wallets keep disappearing", "label": "question"}
+{"id": "I727", "title": "Streamer mode still shows real names in the post-match scoreboard", "label": "bug"}
+{"id": "I728", "title": "fleet-config should support weighted canaries for new game server builds", "label": "feature"}
+{"id": "I729", "title": "getting 'Too many open files' on the matchmaker pods after 2 days uptime, is there a known fd leak or do we just bump ulimit?", "label": "question"}
+{"id": "I730", "title": "Starter pack offer shows to players who already bought it on another platform", "label": "bug"}
+{"id": "I731", "title": "Would appreciate a reusable 'reward track' component for events instead of hand-rolling tiers each time", "label": "feature"}
+{"id": "I732", "title": "Which Beacon field should we use for session length \u2014 session_duration_ms or the diff of session_start/end?", "label": "question"}
+{"id": "I733", "title": "Queue dodge penalty applied to the whole party instead of the player who dodged", "label": "bug"}
+{"id": "I734", "title": "Chat filter needs per-language word lists; the Portuguese one blocks normal words", "label": "feature"}
+{"id": "I735", "title": "Can the SDK be used from a dedicated server build, or is it client-only? license and technically", "label": "question"}
+{"id": "I736", "title": "Rookery 'publish' button stays enabled while previous publish is in flight \u2192 duplicate events", "label": "bug"}
+{"id": "I737", "title": "Add season-over-season comparison to the ranked distribution report", "label": "feature"}
+{"id": "I738", "title": "what's the difference between Hearth guest accounts and 'lite' accounts? both exist in the schema", "label": "question"}
+{"id": "I739", "title": "Tidebound weather event doesn't end on servers that were restarted during it", "label": "bug"}
+{"id": "I740", "title": "Please add a changelog feed (RSS or Slack) for anvil SDK releases", "label": "feature"}
+{"id": "I741", "title": "We got 'ERR_ENTITLEMENT_CONFLICT' after merging two Hearth accounts that both owned the founder pack \u2014 how should CS resolve it?", "label": "question"}
+{"id": "I742", "title": "FPS cap setting ignored on 144Hz monitors when vsync is off", "label": "bug"}
+{"id": "I743", "title": "Split rookery audience targeting into reusable saved segments with owners and expiry", "label": "feature"}
+{"id": "I744", "title": "Is the global chat channel sharded by region or is it one room? moderation wants to know", "label": "question"}
+{"id": "I745", "title": "Kestrel webhook retries don't back off, hammering the fraud service during its outage", "label": "bug"}
+{"id": "I746", "title": "Our designers still email spreadsheets of drop rates to eng. There has to be a better handoff than that", "label": "feature"}
+{"id": "I747", "title": "Do Quarry region latencies come from client pings or from IP geolocation?", "label": "question"}
+{"id": "I748", "title": "Hearth password reset link expires immediately for users on Outlook (link prefetch consumes it)", "label": "bug"}
+{"id": "I749", "title": "Allow multiple reward currencies in one tournament prize pool", "label": "feature"}
+{"id": "I750", "title": "payouts-engine skips sellers whose bank country is PT after the IBAN validator upgrade", "label": "bug"}
+{"id": "I751", "title": "Allow storefront owners to pin up to three listings at the top of their shop page", "label": "feature"}
+{"id": "I752", "title": "How do I get the buy box eligibility score for a SKU through bazaarly-python?", "label": "question"}
+{"id": "I753", "title": "why does cartd drop the gift wrap line item when a coupon is applied?? happens every single time", "label": "bug"}
+{"id": "I754", "title": "It's honestly exhausting that there's no way to bulk-edit shipping templates, I have 400 listings", "label": "feature"}
+{"id": "I755", "title": "Getting 409 CONFLICT from /v2/listings/{id}/variants \u2014 is that expected when two admins edit the same product?", "label": "question"}
+{"id": "I756", "title": "Seller portal: CSV export of orders truncates the buyer note column at 255 chars", "label": "bug"}
+{"id": "I757", "title": "webhook for order.partially_refunded", "label": "feature"}
+{"id": "I758", "title": "Is escrow release tied to carrier delivery scan or to the buyer confirming receipt?", "label": "question"}
+{"id": "I759", "title": "bazaarly-js 4.2.0 throws 'Cannot read properties of undefined (reading currency)' on listings without a price override", "label": "bug"}
+{"id": "I760", "title": "Mireille from ops asked if we can surface chargeback reason codes directly in the dispute drawer instead of making people open Stripe", "label": "feature"}
+{"id": "I761", "title": "what's the difference between fulfillment_status=shipped and =handed_off in the orders API", "label": "question"}
+{"id": "I762", "title": "Promo engine applies BOGO twice when the cart contains two variants of the same parent SKU", "label": "bug"}
+{"id": "I763", "title": "Would be nice: dark mode for seller dashboard", "label": "feature"}
+{"id": "I764", "title": "Do refunds issued via the ruby SDK also reverse the platform take rate or only the seller share?", "label": "question"}
+{"id": "I765", "title": "Search returns zero results for 'cr\u00e8me br\u00fbl\u00e9e torch' but finds 'creme brulee torch' \u2014 accent folding broken on Tern index since Tuesday", "label": "bug"}
+{"id": "I766", "title": "Seriously, why can't buyers save a cart for later? Every competitor has this and we're bleeding conversions", "label": "feature"}
+{"id": "I767", "title": "Recommended way to paginate >10k reviews via reviews-api without hitting the cursor expiry?", "label": "question"}
+{"id": "I768", "title": "shipping-labels generates USPS label with sender address of the marketplace HQ instead of seller warehouse", "label": "bug"}
+{"id": "I769", "title": "Support Klarna as a payment method in checkout-svc for EU buyers", "label": "feature"}
+{"id": "I770", "title": "catalog-sync logs 'WARN: variant_attr_mismatch color' thousands of times per run \u2014 safe to ignore or do I need to fix my feed?", "label": "question"}
+{"id": "I771", "title": "Is it normal that the payout summary email shows yesterday's balance twice? Kenji noticed the totals don't add up", "label": "bug"}
+{"id": "I772", "title": "Add a `dry_run` flag to the bulk price update endpoint so we can preview changes", "label": "feature"}
+{"id": "I773", "title": "does the python sdk support async/await or should i wrap calls in a threadpool", "label": "question"}
+{"id": "I774", "title": "Order confirmation page shows 'undefined undefined' for buyer name when checking out as guest", "label": "bug"}
+{"id": "I775", "title": "Tired of manually copying tracking numbers from our 3PL into every order. An integration with ShipBob would save us hours a week.", "label": "feature"}
+{"id": "I776", "title": "Where is the rate limit for the Listings API documented? Couldn't find it in the reference", "label": "question"}
+{"id": "I777", "title": "RMA flow lets buyer select 'return for exchange' on final-sale items", "label": "bug"}
+{"id": "I778", "title": "feature req: tiered commission by category (electronics vs handmade)", "label": "feature"}
+{"id": "I779", "title": "Priyanka here \u2014 we're seeing ERR_PAYOUT_HOLD_ACTIVE on a seller that passed KYC last week. What triggers a hold after verification?", "label": "question"}
+{"id": "I780", "title": "Timezone bug: flash sale ends an hour early for sellers in Europe/Lisbon", "label": "bug"}
+{"id": "I781", "title": "Let us attach multiple videos per listing, not just one", "label": "feature"}
+{"id": "I782", "title": "Can a single seller account manage multiple storefronts or do I need separate logins?", "label": "question"}
+{"id": "I783", "title": "fulfillment-router sends split shipments to the same warehouse twice when inventory is exactly at the reorder threshold", "label": "bug"}
+{"id": "I784", "title": "Ugh, the review moderation queue has no keyboard shortcuts. Clicking approve 300 times a day is killing my wrist.", "label": "feature"}
+{"id": "I785", "title": "How are GMV numbers in the analytics tab calculated \u2014 before or after cancellations?", "label": "question"}
+{"id": "I786", "title": "bazaarly-ruby: Listing#update silently ignores the `tags` param", "label": "bug"}
+{"id": "I787", "title": "Expose inventory reservation TTL as a configurable setting per storefront", "label": "feature"}
+{"id": "I788", "title": "Anyone know if the sandbox environment supports testing chargebacks? Tried the magic card number and got 'unsupported_test_scenario'", "label": "question"}
+{"id": "I789", "title": "Coupon code field accepts expired codes and shows discount, then checkout fails with 422", "label": "bug"}
+{"id": "I790", "title": "Buyer-facing wishlists that can be shared via link", "label": "feature"}
+{"id": "I791", "title": "Is there a webhook ordering guarantee? e.g. will order.paid always arrive before order.shipped", "label": "question"}
+{"id": "I792", "title": "images uploaded as HEIC from iphone show as broken thumbnails in listing editor", "label": "bug"}
+{"id": "I793", "title": "Why is there still no API for managing seller vacation mode? We have to log in to 60 accounts by hand every December.", "label": "feature"}
+{"id": "I794", "title": "What's the correct scope for an OAuth app that only reads orders \u2014 orders:read or orders.read? docs say both", "label": "question"}
+{"id": "I795", "title": "Duplicate payout: seller 88213 got paid twice for batch 2026-09-14", "label": "bug"}
+{"id": "I796", "title": "Add an 'estimated delivery date' field to the product page powered by the carrier SLA data", "label": "feature"}
+{"id": "I797", "title": "How long does Tern take to reindex after a listing title change? Mine's been stale for 20 min", "label": "question"}
+{"id": "I798", "title": "Dalia reports that the seller portal logs her out every 5 minutes on Safari 19", "label": "bug"}
+{"id": "I799", "title": "Please support partial captures so we can charge when each item ships", "label": "feature"}
+{"id": "I800", "title": "Can I set different return windows per product or is it storefront-wide only?", "label": "question"}
+{"id": "I801", "title": "escrow-ledger reconciliation job fails with `numeric field overflow` for orders above 99,999.99 JPY", "label": "bug"}
+{"id": "I802", "title": "cli: `bazaarly listings export --format parquet`", "label": "feature"}
+{"id": "I803", "title": "Question about the 'Top Rated Seller' badge \u2014 what are the exact thresholds for response time and defect rate?", "label": "question"}
+{"id": "I804", "title": "Shouldn't the tax line update when I change the shipping address? It keeps showing the old state's sales tax until refresh", "label": "bug"}
+{"id": "I805", "title": "We keep losing sales because buyers can't message a seller before purchase. Pre-sale Q&A please.", "label": "feature"}
+{"id": "I806", "title": "Does the Listings API support idempotency keys for POST? We got duplicates after a timeout retry and aren't sure if it's on us", "label": "question"}
+{"id": "I807", "title": "product variant dropdown resets to first option after adding to cart", "label": "bug"}
+{"id": "I808", "title": "Allow sellers to offer local pickup (BOPIS) with a pickup window picker", "label": "feature"}
+{"id": "I809", "title": "is the node sdk safe to use in Cloudflare Workers? seeing 'crypto.createHmac is not a function'", "label": "question"}
+{"id": "I810", "title": "Reviews with emoji in the title get cut off mid-codepoint and render as \ufffd", "label": "bug"}
+{"id": "I811", "title": "Tomasz: a 'mark all as shipped' action in the orders grid would help our Friday rush", "label": "feature"}
+{"id": "I812", "title": "Which endpoint should I use to look up a buyer's lifetime order count \u2014 customers or orders/aggregate?", "label": "question"}
+{"id": "I813", "title": "Seller onboarding wizard crashes on step 4 if the business name contains an ampersand", "label": "bug"}
+{"id": "I814", "title": "Honestly the search filters are useless without a price range slider. Buyers are complaining in reviews.", "label": "feature"}
+{"id": "I815", "title": "How do you handle currency rounding for multi-currency carts \u2014 banker's rounding or half-up?", "label": "question"}
+{"id": "I816", "title": "webhook signature verification fails intermittently in bazaarly-python when payload contains unicode", "label": "bug"}
+{"id": "I817", "title": "Native Shopify import for new sellers migrating their catalog", "label": "feature"}
+{"id": "I818", "title": "Got `429 Too Many Requests` with Retry-After: 0 \u2014 how am I supposed to back off from that?", "label": "question"}
+{"id": "I819", "title": "Sold-out listings still appear in 'Recommended for you' carousel", "label": "bug"}
+{"id": "I820", "title": "Add CSV import for shipping rate tables", "label": "feature"}
+{"id": "I821", "title": "Can marketplace admins impersonate a seller for support purposes, and is it audited?", "label": "question"}
+{"id": "I822", "title": "how come the order count badge says 12 but the list only shows 9? filters are all cleared", "label": "bug"}
+{"id": "I823", "title": "Give sellers a way to respond publicly to reviews", "label": "feature"}
+{"id": "I824", "title": "What happens to pending payouts if a seller closes their account mid-cycle?", "label": "question"}
+{"id": "I825", "title": "promo-engine: percentage discount applied to shipping fee even though 'exclude shipping' is checked", "label": "bug"}
+{"id": "I826", "title": "the fact that I can't schedule a price change for midnight is ridiculous, I'm staying up to flip prices for Black Friday", "label": "feature"}
+{"id": "I827", "title": "Is the `listing.updated` webhook fired when only inventory changes, or is there a separate event?", "label": "question"}
+{"id": "I828", "title": "PDP breadcrumb links to deleted category 'Home > Kitchenware (old)'", "label": "bug"}
+{"id": "I829", "title": "Two-factor auth via passkeys for seller accounts", "label": "feature"}
+{"id": "I830", "title": "Could someone explain why my listing got flagged 'restricted item: blades'? It's a cheese slicer", "label": "question"}
+{"id": "I831", "title": "Inventory goes negative when two buyers checkout the last unit within ~200ms", "label": "bug"}
+{"id": "I832", "title": "Support webhooks delivery to multiple endpoints per app", "label": "feature"}
+{"id": "I833", "title": "Hi, getting 'ValidationError: gtin must be 8, 12, 13 or 14 digits' but my ISBN is 13 digits. Do books need a different field?", "label": "question"}
+{"id": "I834", "title": "bazaarly-js typings: `Order.lineItems` typed as optional but always present, forcing non-null assertions everywhere", "label": "bug"}
+{"id": "I835", "title": "Fatou asked for bundle listings \u2014 sell 3 separate SKUs as one discounted kit", "label": "feature"}
+{"id": "I836", "title": "Are sandbox API keys rate-limited the same as production?", "label": "question"}
+{"id": "I837", "title": "Checkout button stays disabled after fixing an invalid postal code", "label": "bug"}
+{"id": "I838", "title": "Our sellers in Canada keep asking why they can't print bilingual packing slips. That's a legal thing in Quebec, fyi.", "label": "feature"}
+{"id": "I839", "title": "what's the recommended way to test the payouts flow end to end locally?", "label": "question"}
+{"id": "I840", "title": "Seller analytics chart shows zero sales for Sept 1 across all shops", "label": "bug"}
+{"id": "I841", "title": "Add GraphQL endpoint alongside REST", "label": "feature"}
+{"id": "I842", "title": "Do I need to re-upload images when changing a listing's primary category?", "label": "question"}
+{"id": "I843", "title": "Is anyone else getting blank packing slips? PDF opens but every page is white since this morning", "label": "bug"}
+{"id": "I844", "title": "Allow buyers to split payment between gift card and credit card", "label": "feature"}
+{"id": "I845", "title": "Can the escrow hold period be shortened for sellers with a long clean history?", "label": "question"}
+{"id": "I846", "title": "catalog-sync deletes listings when the feed file is empty due to an upstream FTP error", "label": "bug"}
+{"id": "I847", "title": "i hate that every notification email looks identical. let me filter out 'new follower' spam", "label": "feature"}
+{"id": "I848", "title": "How is 'late shipment rate' calculated when the buyer changes the address after purchase?", "label": "question"}
+{"id": "I849", "title": "Refund button in order detail refunds full amount even when partial amount entered", "label": "bug"}
+{"id": "I850", "title": "Expose a `/health` endpoint on the webhooks relay for our uptime monitor", "label": "feature"}
+{"id": "I851", "title": "Error 'SELLER_TIER_INSUFFICIENT' when creating a promotion \u2014 which tier do I need for storewide sales?", "label": "question"}
+{"id": "I852", "title": "mobile app: pull to refresh on orders tab duplicates rows", "label": "bug"}
+{"id": "I853", "title": "Support for digital downloads as a listing type", "label": "feature"}
+{"id": "I854", "title": "is it possible to restrict shipping to specific zip codes for oversized furniture?", "label": "question"}
+{"id": "I855", "title": "Ruair\u00ed found that deleting a variant also deletes its reviews from the parent listing", "label": "bug"}
+{"id": "I856", "title": "Can we PLEASE get an audit log for staff account actions? Someone changed our return policy and nobody knows who.", "label": "feature"}
+{"id": "I857", "title": "What's the max number of variants per listing?", "label": "question"}
+{"id": "I858", "title": "Sales tax calculated on pre-discount subtotal for Washington state orders", "label": "bug"}
+{"id": "I859", "title": "Add sort-by-margin option in inventory view", "label": "feature"}
+{"id": "I860", "title": "Webhook retries: how many attempts and what backoff? Our endpoint was down for 3h during the Oyelaran migration", "label": "question"}
+{"id": "I861", "title": "Password reset link expires immediately if opened in a different browser", "label": "bug"}
+{"id": "I862", "title": "Automatic translation of listing descriptions for cross-border buyers", "label": "feature"}
+{"id": "I863", "title": "Is there a way to tell from the API whether an order came via the mobile app vs web?", "label": "question"}
+{"id": "I864", "title": "Why do my listings keep showing 'draft' after I hit publish? The success toast appears and then nothing", "label": "bug"}
+{"id": "I865", "title": "Abandoned cart reminder emails for sellers to opt into", "label": "feature"}
+{"id": "I866", "title": "When exactly does the payout cutoff happen \u2014 00:00 UTC or seller local time?", "label": "question"}
+{"id": "I867", "title": "python sdk: `client.orders.list(since=...)` ignores tz-aware datetimes and treats them as naive", "label": "bug"}
+{"id": "I868", "title": "Please add a Zapier trigger for new reviews", "label": "feature"}
+{"id": "I869", "title": "We got an 'insufficient_reserve' error on a refund \u2014 does that mean the seller's balance was too low or the platform's?", "label": "question"}
+{"id": "I870", "title": "Buy box awarded to seller with higher total price because shipping isn't included in comparison", "label": "bug"}
+{"id": "I871", "title": "Is there really no way to hide the 'Sold by' line for our own first-party listings? It confuses customers into thinking we're a reseller", "label": "feature"}
+{"id": "I872", "title": "can you explain the difference between a Collection and a Category in the seller API", "label": "question"}
+{"id": "I873", "title": "Search autocomplete suggests blocked/banned terms", "label": "bug"}
+{"id": "I874", "title": "Custom fields on orders (e.g. engraving text)", "label": "feature"}
+{"id": "I875", "title": "Is the bazaarly-ruby gem compatible with Ruby 3.4? CI shows deprecation warnings about frozen string literals", "label": "question"}
+{"id": "I876", "title": "Order export includes cancelled orders even when 'exclude cancelled' is ticked", "label": "bug"}
+{"id": "I877", "title": "More granular staff permissions \u2014 let packers see orders but not payouts", "label": "feature"}
+{"id": "I878", "title": "How should we handle a buyer claiming non-delivery when the tracking shows delivered?", "label": "question"}
+{"id": "I879", "title": "Listing editor autosave overwrites changes made in another tab", "label": "bug"}
+{"id": "I880", "title": "Every month I rebuild the same sales report in Excel because the dashboard can't group by week. Just saying.", "label": "feature"}
+{"id": "I881", "title": "Does deleting a storefront via API cancel open orders automatically?", "label": "question"}
+{"id": "I882", "title": "Free shipping threshold badge shows $50 but the rule is configured for $75", "label": "bug"}
+{"id": "I883", "title": "Add bulk download of shipping labels as a single ZIP", "label": "feature"}
+{"id": "I884", "title": "Seeing 'TypeError: fetch failed' from the JS SDK only in our Jest tests \u2014 do we need to mock the transport?", "label": "question"}
+{"id": "I885", "title": "returns portal accepts return request 90 days after delivery despite 30-day policy", "label": "bug"}
+{"id": "I886", "title": "Let sellers set a minimum order value", "label": "feature"}
+{"id": "I887", "title": "Are review star ratings rounded or truncated on the listing card?", "label": "question"}
+{"id": "I888", "title": "seller portal CSV upload hangs at 99% for files over 20MB", "label": "bug"}
+{"id": "I889", "title": "Offer a 'Make an offer' / negotiation feature for high-value vintage items", "label": "feature"}
+{"id": "I890", "title": "Which IP ranges do webhooks come from so we can allowlist them?", "label": "question"}
+{"id": "I891", "title": "did something change with thumbnail cropping? all my square product photos are now cut off at the top", "label": "bug"}
+{"id": "I892", "title": "Terraform provider for managing storefront settings", "label": "feature"}
+{"id": "I893", "title": "How do I migrate from API v1 order IDs (numeric) to v2 (ord_ prefixed)? Is there a lookup?", "label": "question"}
+{"id": "I894", "title": "Chargeback evidence upload rejects PDFs larger than 2MB with a generic 'Something went wrong'", "label": "bug"}
+{"id": "I895", "title": "The only way to contact a buyer is through the order page, and it's buried three clicks deep. Put it in the inbox.", "label": "feature"}
+{"id": "I896", "title": "Can I use one webhook secret across staging and prod or is that bad practice?", "label": "question"}
+{"id": "I897", "title": "Stock alert emails fire for listings that were archived months ago", "label": "bug"}
+{"id": "I898", "title": "Add 'Buy it again' section to buyer order history", "label": "feature"}
+{"id": "I899", "title": "Does the platform handle VAT OSS filing for EU sellers or is that on us?", "label": "question"}
+{"id": "I900", "title": "Kenji: the payout CSV has commas inside the memo field without quoting, breaks every parser", "label": "bug"}
+{"id": "I901", "title": "Would love a sandbox 'time travel' to fast forward escrow release in tests", "label": "feature"}
+{"id": "I902", "title": "What does the `hold_reason: velocity` mean on a new seller's first payout?", "label": "question"}
+{"id": "I903", "title": "Store policies page returns 500 when the seller hasn't set a privacy policy", "label": "bug"}
+{"id": "I904", "title": "Loyalty points program sellers can opt into", "label": "feature"}
+{"id": "I905", "title": "Is it expected that `listing.price` is a string in JSON responses? We're getting '19.90' not 19.9", "label": "question"}
+{"id": "I906", "title": "fulfillment-router ignores the 'ship from nearest warehouse' setting for Alaska and Hawaii", "label": "bug"}
+{"id": "I907", "title": "Would it kill anyone to add a search box to the seller help center? Scrolling through 200 articles isn't fun", "label": "feature"}
+{"id": "I908", "title": "how do sellers get paid if they don't have a bank account \u2014 is PayPal payout supported?", "label": "question"}
+{"id": "I909", "title": "Add-to-cart from quick view modal adds quantity 0", "label": "bug"}
+{"id": "I910", "title": "SDK: auto-pagination iterator for list endpoints in bazaarly-ruby", "label": "feature"}
+{"id": "I911", "title": "I keep getting `invalid_grant` when refreshing tokens after exactly 30 days. Do refresh tokens expire?", "label": "question"}
+{"id": "I912", "title": "Mireille: reviews page sorts 'most helpful' by date instead of helpful votes", "label": "bug"}
+{"id": "I913", "title": "Subscription listings (monthly coffee box etc.)", "label": "feature"}
+{"id": "I914", "title": "What image resolution does the listing gallery zoom need to look sharp?", "label": "question"}
+{"id": "I915", "title": "Why does the checkout total change by a cent between cart and payment page? Rounding somewhere?", "label": "bug"}
+{"id": "I916", "title": "Export reviews to CSV", "label": "feature"}
+{"id": "I917", "title": "Is there a staging URL for the seller portal we can point QA at?", "label": "question"}
+{"id": "I918", "title": "Deleting a promotion doesn't remove the strikethrough price from listings until cache purge", "label": "bug"}
+{"id": "I919", "title": "Hard to believe we still can't set per-variant shipping weights. The t-shirt and the hoodie ship at the same rate.", "label": "feature"}
+{"id": "I920", "title": "Can a buyer's review be edited after the seller responds?", "label": "question"}
+{"id": "I921", "title": "escrow-ledger double counts platform fee on orders with both a coupon and a gift card", "label": "bug"}
+{"id": "I922", "title": "Slack notifications for new high-value orders", "label": "feature"}
+{"id": "I923", "title": "Error 'LISTING_LOCKED: pending_review' \u2014 how long does manual review usually take?", "label": "question"}
+{"id": "I924", "title": "bazaarly-python 3.1 breaks on Python 3.13: `ImportError: cannot import name 'cgi'`", "label": "bug"}
+{"id": "I925", "title": "Add ability to duplicate a listing including variants", "label": "feature"}
+{"id": "I926", "title": "what counts as an 'active listing' for the monthly listing fee \u2014 drafts too?", "label": "question"}
+{"id": "I927", "title": "buyer receives 'your order shipped' email for items still marked as backordered", "label": "bug"}
+{"id": "I928", "title": "Sellers want low-stock thresholds per SKU, not one global number", "label": "feature"}
+{"id": "I929", "title": "Is the 'buy box' shown per-variant or per-parent listing?", "label": "question"}
+{"id": "I930", "title": "Tern search ranks sponsored listings below organic ones despite higher bid", "label": "bug"}
+{"id": "I931", "title": "Our warehouse team keeps asking for a barcode scan mode in the mobile app to confirm picks. Right now it's pen and paper.", "label": "feature"}
+{"id": "I932", "title": "How do I set up a test seller that bypasses KYC in the sandbox?", "label": "question"}
+{"id": "I933", "title": "Seller name with RTL characters breaks layout of order invoice", "label": "bug"}
+{"id": "I934", "title": "Webhook event replay from the dashboard", "label": "feature"}
+{"id": "I935", "title": "Any guidance on SEO for listing titles \u2014 does Tern weight the first 40 chars more?", "label": "question"}
+{"id": "I936", "title": "Shipping estimate shows 'Free' then charges $8.99 at the last step for PO boxes", "label": "bug"}
+{"id": "I937", "title": "Support Apple Pay on the mobile web checkout", "label": "feature"}
+{"id": "I938", "title": "We received a `SIGNATURE_MISMATCH` on webhooks right after rotating secrets. Is there a grace period where both are valid?", "label": "question"}
+{"id": "I939", "title": "Listing count in category sidebar includes out-of-stock items even when hidden", "label": "bug"}
+{"id": "I940", "title": "Priyanka: make the dispute SLA timer visible to sellers", "label": "feature"}
+{"id": "I941", "title": "How are multi-seller carts split into orders \u2014 one order per seller or one per shipment?", "label": "question"}
+{"id": "I942", "title": "HELP payouts stuck in 'processing' since friday for all our UK sellers", "label": "bug"}
+{"id": "I943", "title": "Add retry-with-jitter to the JS SDK by default", "label": "feature"}
+{"id": "I944", "title": "Is there a limit to how many coupons a buyer can stack?", "label": "question"}
+{"id": "I945", "title": "Clicking 'print label' opens the previous order's label", "label": "bug"}
+{"id": "I946", "title": "Gift messages at checkout", "label": "feature"}
+{"id": "I947", "title": "How do I read the `x-bazaarly-request-id` header from the python client for support tickets?", "label": "question"}
+{"id": "I948", "title": "Product Q&A answers from seller appear under the wrong listing after a listing merge", "label": "bug"}
+{"id": "I949", "title": "Nobody on our team can figure out which promotion is actually live because the list has no status column. Add one?", "label": "feature"}
+{"id": "I950", "title": "Does the platform support sellers shipping from outside the buyer's country, and who pays duties?", "label": "question"}
+{"id": "I951", "title": "Seller vacation mode doesn't hide listings from Google Shopping feed", "label": "bug"}
+{"id": "I952", "title": "Multi-language storefronts", "label": "feature"}
+{"id": "I953", "title": "What does 'reserved' mean in the inventory response vs 'committed'?", "label": "question"}
+{"id": "I954", "title": "order.cancelled webhook sent twice, second one with stale line_items", "label": "bug"}
+{"id": "I955", "title": "Offer a seller-level API key with read-only scope for accountants", "label": "feature"}
+{"id": "I956", "title": "Is it possible the reviews-api `rating_avg` field excludes reviews older than 12 months? Numbers don't match the storefront", "label": "question"}
+{"id": "I957", "title": "cart badge count doesn't update after removing item on mobile Safari", "label": "bug"}
+{"id": "I958", "title": "Holiday shipping cutoff banner that sellers can configure", "label": "feature"}
+{"id": "I959", "title": "Do storefront custom domains support automatic HTTPS?", "label": "question"}
+{"id": "I960", "title": "Dalia: bulk price edit rounds 19.995 to 19.99 instead of 20.00", "label": "bug"}
+{"id": "I961", "title": "Show seller response rate on the storefront header", "label": "feature"}
+{"id": "I962", "title": "Receiving 'account_frozen' on API calls \u2014 who do I contact and what info do you need?", "label": "question"}
+{"id": "I963", "title": "Listing images reorder randomly after saving", "label": "bug"}
+{"id": "I964", "title": "So many sellers email support just to change their payout day. Self-serve payout schedule, please.", "label": "feature"}
+{"id": "I965", "title": "How do I cancel a single line item from a multi-item order via API?", "label": "question"}
+{"id": "I966", "title": "catalog-sync treats 'N/A' in the brand column as a real brand and creates a brand page for it", "label": "bug"}
+{"id": "I967", "title": "Add a `listing.price_changed` webhook", "label": "feature"}
+{"id": "I968", "title": "Can I get historical buy box win rate for my SKUs?", "label": "question"}
+{"id": "I969", "title": "The 'estimated payout' on the dashboard ignores pending refunds, so sellers think they have more money than they do. Is that intentional?", "label": "bug"}
+{"id": "I970", "title": "Seller onboarding checklist progress bar", "label": "feature"}
+{"id": "I971", "title": "Which carriers are supported by shipping-labels in Mexico?", "label": "question"}
+{"id": "I972", "title": "Tomasz: logging in with Google SSO creates a second duplicate seller account", "label": "bug"}
+{"id": "I973", "title": "Buyers should be able to filter reviews by variant (size/color)", "label": "feature"}
+{"id": "I974", "title": "our webhook handler returns 200 but the dashboard marks deliveries failed \u2014 what timeout do you use?", "label": "question"}
+{"id": "I975", "title": "Seller portal date picker won't let you select Feb 29 2028", "label": "bug"}
+{"id": "I976", "title": "Add OpenAPI spec download so we can generate our own Go client", "label": "feature"}
+{"id": "I977", "title": "Is there a sandbox equivalent for the Tern search API or do we test against prod?", "label": "question"}
+{"id": "I978", "title": "Promo banner text overflows container on narrow Android screens", "label": "bug"}
+{"id": "I979", "title": "Sellers shouldn't have to email us to delete a review that's obviously spam. A 'report review' button would fix that.", "label": "feature"}
+{"id": "I980", "title": "How does the platform decide which seller wins when prices tie in the buy box?", "label": "question"}
+{"id": "I981", "title": "Payout reports for Aug are missing orders fulfilled on the 31st", "label": "bug"}
+{"id": "I982", "title": "Preorder support with deposit capture", "label": "feature"}
+{"id": "I983", "title": "Is `sku` unique per seller or across the whole marketplace?", "label": "question"}
+{"id": "I984", "title": "Fatou: 'Contact seller' form submits but message never arrives in seller inbox", "label": "bug"}
+{"id": "I985", "title": "Let sellers upload size charts as a reusable template", "label": "feature"}
+{"id": "I986", "title": "Got `DeprecationWarning: listings.search() will be removed` \u2014 what replaces it?", "label": "question"}
+{"id": "I987", "title": "Returns label cost deducted from seller even when return reason is 'item not as described' by our own policy it should be free", "label": "bug"}
+{"id": "I988", "title": "Ship a React component library for embedding product cards", "label": "feature"}
+{"id": "I989", "title": "What's the SLA on support tickets for Pro tier sellers?", "label": "question"}
+{"id": "I990", "title": "variant SKU uniqueness check is case-sensitive so 'TSHIRT-RED' and 'tshirt-red' both save", "label": "bug"}
+{"id": "I991", "title": "Import reviews from Etsy when migrating a shop", "label": "feature"}
+{"id": "I992", "title": "How are sponsored listing clicks billed if the buyer clicks twice?", "label": "question"}
+{"id": "I993", "title": "Oyelaran: dispute auto-closes in favor of buyer even though seller uploaded tracking within window", "label": "bug"}
+{"id": "I994", "title": "The checkout-svc error messages are just codes. Human-readable messages buyers can understand would cut support tickets in half.", "label": "feature"}
+{"id": "I995", "title": "Can we get notified when a competitor undercuts our price on a shared SKU, or is that not something the API exposes?", "label": "question"}
+{"id": "I996", "title": "storefront theme editor preview doesn't reflect font changes until publish", "label": "bug"}
+{"id": "I997", "title": "Weekly digest email summarizing sales, reviews and returns", "label": "feature"}
+{"id": "I998", "title": "Is there any official guidance on handling the ERR_STALE_INVENTORY_VERSION response, or should we just refetch and retry?", "label": "question"}
+{"id": "I999", "title": "After the Sept 20 deploy, shipping-labels returns FedEx labels with the wrong service level (Ground instead of 2Day)", "label": "bug"}
+{"id": "I1000", "title": "fwl deploy hangs forever at 'uploading artifacts' when the forgefile has more than 40 stages", "label": "bug"}
+{"id": "I1001", "title": "Support OIDC federation for Ledger secrets so we can stop pasting long-lived tokens into CI", "label": "feature"}
+{"id": "I1002", "title": "what's the difference between a stack and a workspace in Forgewell Cloud?", "label": "question"}
+{"id": "I1003", "title": "Why does forgewell-py return None from client.builds.get() for builds that definitely exist?", "label": "bug"}
+{"id": "I1004", "title": "honestly it's exhausting that Beacon dashboards can't be exported as JSON, we rebuild them by hand in every org", "label": "feature"}
+{"id": "I1005", "title": "Getting 'E_RELAY_AUTH: token scope mismatch' \u2014 which scope does the remote build cache actually need?", "label": "question"}
+{"id": "I1006", "title": "Relay cache hit rate drops to 0% after upgrading CLI to 3.14.0", "label": "bug"}
+{"id": "I1007", "title": "add --json flag to fwl stacks ls", "label": "feature"}
+{"id": "I1008", "title": "Is there a recommended way to pin Anvil runtime versions per environment?", "label": "question"}
+{"id": "I1009", "title": "forgewell-go: context cancellation is ignored in StreamLogs, goroutine leaks until process exit", "label": "bug"}
+{"id": "I1010", "title": "Would be great if the fwl.toml schema shipped with the CLI so VS Code could autocomplete it", "label": "feature"}
+{"id": "I1011", "title": "How do I rotate a service account key without downtime for running Anvil deploys?", "label": "question"}
+{"id": "I1012", "title": "billing page shows 3x the build minutes that fwl usage reports", "label": "bug"}
+{"id": "I1013", "title": "Ilse mentioned on the community call that hot-swap works for Python workers too \u2014 is that documented anywhere?", "label": "question"}
+{"id": "I1014", "title": "Every time I open the Cloud console I have to pick my org again. Can it just remember the last one??", "label": "feature"}
+{"id": "I1015", "title": "Secrets with a trailing newline are silently truncated when injected via ledger:// refs", "label": "bug"}
+{"id": "I1016", "title": "is fwl login supposed to open two browser tabs?", "label": "bug"}
+{"id": "I1017", "title": "Request: Terraform provider resource for Beacon alert policies", "label": "feature"}
+{"id": "I1018", "title": "forgewell-js types: can I use the SDK in a Cloudflare Worker or does it depend on node:fs?", "label": "question"}
+{"id": "I1019", "title": "Anvil rollback restores the previous image but not the previous env vars", "label": "bug"}
+{"id": "I1020", "title": "we keep hitting the 50-stack limit on the Team plan and there's no way to archive old ones instead of deleting", "label": "feature"}
+{"id": "I1021", "title": "After a failed deploy I see 'E_ANVIL_409 revision locked'. Should I wait or is there a manual unlock?", "label": "question"}
+{"id": "I1022", "title": "CLI crashes with panic: runtime error: index out of range [2] with length 2 on `fwl env diff`", "label": "bug"}
+{"id": "I1023", "title": "Please let us tag builds with arbitrary key/value metadata", "label": "feature"}
+{"id": "I1024", "title": "Does Relay dedupe identical artifacts across different repos in the same org?", "label": "question"}
+{"id": "I1025", "title": "timestamps in `fwl logs --follow` are in UTC even though i set tz = local in config", "label": "bug"}
+{"id": "I1026", "title": "Dark mode for the Beacon trace viewer", "label": "feature"}
+{"id": "I1027", "title": "Can someone explain how build minutes are counted when steps run in parallel?", "label": "question"}
+{"id": "I1028", "title": "forgewell-py 4.2 breaks on Python 3.9 because of a match statement in retry.py", "label": "bug"}
+{"id": "I1029", "title": "It'd save my team hours if `fwl init` could detect a monorepo and scaffold one forgefile per package", "label": "feature"}
+{"id": "I1030", "title": "what happens to queued builds if we downgrade from Pro to Free mid-cycle", "label": "question"}
+{"id": "I1031", "title": "Why are my webhook deliveries marked 'succeeded' when my endpoint returned 500?", "label": "bug"}
+{"id": "I1032", "title": "Beacon should let me mute an alert for a fixed window instead of forever", "label": "feature"}
+{"id": "I1033", "title": "Tunde's blog post says Anvil supports blue/green natively \u2014 is that GA or still preview?", "label": "question"}
+{"id": "I1034", "title": "The docs example for createDeployment uses a `region` param that the TS SDK rejects", "label": "bug"}
+{"id": "I1035", "title": "expose per-step cache keys in the build summary so we can debug misses", "label": "feature"}
+{"id": "I1036", "title": "Seeing ECONNRESET from api.forgewell.dev about once an hour from our runners in eu-west. Is there a known issue or should I add retries on my side?", "label": "question"}
+{"id": "I1037", "title": "fwl secrets pull writes the .env file with world-readable permissions", "label": "bug"}
+{"id": "I1038", "title": "why can't I filter the audit log by actor? scrolling through 9000 entries is not a workflow", "label": "feature"}
+{"id": "I1039", "title": "Best practice for sharing a Relay cache between GitHub Actions and local dev?", "label": "question"}
+{"id": "I1040", "title": "Stack drift detection reports changes on every run for resources with sorted tags", "label": "bug"}
+{"id": "I1041", "title": "ARM64 build for the fwl CLI on Linux please", "label": "feature"}
+{"id": "I1042", "title": "How are concurrent deploys to the same environment serialized? Docs are vague", "label": "question"}
+{"id": "I1043", "title": "Beacon traces missing spans from forgewell-go when using otelhttp wrappers", "label": "bug"}
+{"id": "I1044", "title": "Allow approving a gated deploy from Slack", "label": "feature"}
+{"id": "I1045", "title": "i am getting 'unknown field `cache_ttl`' in fwl.toml but the docs literally list it?? what version added it", "label": "question"}
+{"id": "I1046", "title": "Priya's migration guide step 4 deletes the old workspace before copying secrets \u2014 did anyone else lose everything?", "label": "bug"}
+{"id": "I1047", "title": "The CLI help output is a wall of text; group commands by category like gh does", "label": "feature"}
+{"id": "I1048", "title": "Is the Ledger audit trail retained after a secret is deleted?", "label": "question"}
+{"id": "I1049", "title": "Retry loop in forgewell-js doubles the POST on 502, creating duplicate deployments", "label": "bug"}
+{"id": "I1050", "title": "feature request: fwl completion for nushell", "label": "feature"}
+{"id": "I1051", "title": "Can Anvil deploy to our own Kubernetes cluster or only Forgewell-managed compute?", "label": "question"}
+{"id": "I1052", "title": "Console shows 'Something went wrong' when renaming an org with an emoji in the name", "label": "bug"}
+{"id": "I1053", "title": "Not being able to see who approved a production deploy is a compliance headache for us", "label": "feature"}
+{"id": "I1054", "title": "Where do I find the build ID inside a running step? Is there an env var like FWL_BUILD_ID?", "label": "question"}
+{"id": "I1055", "title": "fwl upgrade replaces the binary but leaves the old version in `fwl --version` until shell restart... wait, no, even after restart", "label": "bug"}
+{"id": "I1056", "title": "Webhooks: sign payloads with ed25519 in addition to HMAC", "label": "feature"}
+{"id": "I1057", "title": "Does the free tier include Beacon at all or only logs?", "label": "question"}
+{"id": "I1058", "title": "Memory leak in Relay agent daemon \u2014 RSS grows ~200MB/day on our build hosts", "label": "bug"}
+{"id": "I1059", "title": "can we get a python async client that isn't just the sync one wrapped in run_in_executor", "label": "feature"}
+{"id": "I1060", "title": "Hit 'E_QUOTA_ARTIFACT_SIZE: 2048MB exceeded' on a 1.1GB tarball. Is the limit measured before or after compression?", "label": "question"}
+{"id": "I1061", "title": "env var interpolation in forgefile doesn't handle ${VAR:-default} syntax, passes it literally", "label": "bug"}
+{"id": "I1062", "title": "Hana's team is asking for per-stack cost breakdowns; right now we only see org totals", "label": "feature"}
+{"id": "I1063", "title": "How do I migrate from the v2 REST API to v3 without breaking our internal dashboard?", "label": "question"}
+{"id": "I1064", "title": "Clicking 'Re-run failed steps' reruns the whole pipeline", "label": "bug"}
+{"id": "I1065", "title": "fwl should warn before deploying a branch that's behind main", "label": "feature"}
+{"id": "I1066", "title": "Q: Is Relay's cache content-addressed or keyed by step name?", "label": "question"}
+{"id": "I1067", "title": "Is it expected that `fwl stacks destroy --dry-run` actually destroyed my staging stack?", "label": "bug"}
+{"id": "I1068", "title": "sso group sync with okta", "label": "feature"}
+{"id": "I1069", "title": "Looking for guidance on structuring forgefiles for 30+ microservices \u2014 one big file or many?", "label": "question"}
+{"id": "I1070", "title": "forgewell-go client.Builds.List paginates forever when the cursor is an empty string", "label": "bug"}
+{"id": "I1071", "title": "Please add a way to set default resource class per org instead of per forgefile", "label": "feature"}
+{"id": "I1072", "title": "our security team wants to know where Ledger stores encryption keys \u2014 HSM? KMS?", "label": "question"}
+{"id": "I1073", "title": "Beacon latency chart p99 line is below p95 line on some intervals", "label": "bug"}
+{"id": "I1074", "title": "Why is there no way to schedule a deploy for a maintenance window? We literally set alarms at 2am", "label": "feature"}
+{"id": "I1075", "title": "Error 'x509: certificate signed by unknown authority' behind corporate proxy \u2014 how do I point the CLI to a custom CA bundle?", "label": "question"}
+{"id": "I1076", "title": "The deploy log viewer freezes the tab on logs over ~50k lines", "label": "bug"}
+{"id": "I1077", "title": "Support reading secrets from 1Password in local fwl run", "label": "feature"}
+{"id": "I1078", "title": "Does fwl respect NO_COLOR?", "label": "question"}
+{"id": "I1079", "title": "Mateo reported that invites expire after 1h instead of the 7 days stated in the email", "label": "bug"}
+{"id": "I1080", "title": "GraphQL endpoint for the Cloud API?", "label": "feature"}
+{"id": "I1081", "title": "How long do Anvil preview environments live after the PR is closed?", "label": "question"}
+{"id": "I1082", "title": "`fwl logs` exits 0 even when the stream disconnects with an error", "label": "bug"}
+{"id": "I1083", "title": "it's kind of absurd that I can't copy a forgefile step's resolved command from the UI", "label": "feature"}
+{"id": "I1084", "title": "Anyone know if the Relay cache survives a region failover?", "label": "question"}
+{"id": "I1085", "title": "Typo in CLI: 'Succesfully linked workspace'", "label": "bug"}
+{"id": "I1086", "title": "Add retries with backoff config to the webhook subscription settings", "label": "feature"}
+{"id": "I1087", "title": "forgewell-py: what's the right way to mock the client in pytest?", "label": "question"}
+{"id": "I1088", "title": "Status page said all green during the 40 min Anvil outage on Tuesday", "label": "bug"}
+{"id": "I1089", "title": "windows users get no love. fwl run shells out to bash and just dies", "label": "feature"}
+{"id": "I1090", "title": "Is there an SLA on build start latency for the Enterprise plan?", "label": "question"}
+{"id": "I1091", "title": "2FA recovery codes page renders codes in a font where 0 and O look identical", "label": "bug"}
+{"id": "I1092", "title": "allow build matrix across multiple node versions in forgefile", "label": "feature"}
+{"id": "I1093", "title": "When I run fwl env pull I get 'E_LEDGER_403 insufficient role'. I'm org admin \u2014 what role is missing?", "label": "question"}
+{"id": "I1094", "title": "Does anyone else see the TS SDK throwing `TypeError: fetch failed` on node 18 but not 20?", "label": "bug"}
+{"id": "I1095", "title": "Beacon: let us define SLOs and burn-rate alerts", "label": "feature"}
+{"id": "I1096", "title": "what does the 'degraded' badge next to a stack mean exactly", "label": "question"}
+{"id": "I1097", "title": "Deleting a workspace leaves its webhooks firing to our endpoint", "label": "bug"}
+{"id": "I1098", "title": "Could fwl open the relevant console page, like `fwl open build 1234`?", "label": "feature"}
+{"id": "I1099", "title": "Can I use Ledger secrets inside Relay cache keys without leaking them?", "label": "question"}
+{"id": "I1100", "title": "Cold starts on Anvil functions jumped from ~300ms to 4s after the 09/10 platform update", "label": "bug"}
+{"id": "I1101", "title": "Wish list: diff two build environments side by side", "label": "feature"}
+{"id": "I1102", "title": "How do I get the CLI to stop prompting for confirmation in CI? --yes doesn't seem to exist", "label": "question"}
+{"id": "I1103", "title": "forgewell-js ESM build imports a CJS-only file, breaks Vite", "label": "bug"}
+{"id": "I1104", "title": "The deploy button being right next to 'Destroy stack' is terrifying. Please move it or add a confirm.", "label": "feature"}
+{"id": "I1105", "title": "Are Forgewell Cloud runners' egress IPs static? Need to allowlist them", "label": "question"}
+{"id": "I1106", "title": "fwl stacks import silently skips resources whose names contain dots", "label": "bug"}
+{"id": "I1107", "title": "Expose Relay cache stats via the API", "label": "feature"}
+{"id": "I1108", "title": "Can a single forgefile target both Anvil and an external registry?", "label": "question"}
+{"id": "I1109", "title": "API returns 200 with an empty body for GET /v3/stacks/{id} when the stack is in another org", "label": "bug"}
+{"id": "I1110", "title": "Mobile-friendly approval flow for gated deploys", "label": "feature"}
+{"id": "I1111", "title": "After upgrading to forgewell-go v1.8 I see `undefined: forgewell.WithRetry` \u2014 was it renamed or removed?", "label": "question"}
+{"id": "I1112", "title": "Build badges cached for 24h so they show failing long after the fix", "label": "bug"}
+{"id": "I1113", "title": "why do I have to re-auth the GitHub app for every new repo, can't it inherit org access", "label": "feature"}
+{"id": "I1114", "title": "Is there a changelog RSS feed for the CLI?", "label": "question"}
+{"id": "I1115", "title": "Log search in Beacon returns zero results for queries containing a hyphen", "label": "bug"}
+{"id": "I1116", "title": "Custom domains for preview environments", "label": "feature"}
+{"id": "I1117", "title": "What's the recommended retry strategy for 429s from the Cloud API? Headers only show X-RateLimit-Remaining", "label": "question"}
+{"id": "I1118", "title": "fwl run ignores .fwlignore when the path starts with ./", "label": "bug"}
+{"id": "I1119", "title": "Let me pin a build so it's never garbage collected", "label": "feature"}
+{"id": "I1120", "title": "Does Anvil support websockets or only HTTP/1.1 request-response?", "label": "question"}
+{"id": "I1121", "title": "Stack outputs marked sensitive are printed in plaintext in `fwl stacks show`", "label": "bug"}
+{"id": "I1122", "title": "it's 2026 and I still can't use passkeys to log into the console", "label": "feature"}
+{"id": "I1123", "title": "How do workspaces map to billing seats? We have contractors in 3 workspaces", "label": "question"}
+{"id": "I1124", "title": "Should `fwl whoami` really print my full API token?", "label": "bug"}
+{"id": "I1125", "title": "forgefile: conditional steps based on changed paths", "label": "feature"}
+{"id": "I1126", "title": "Is Beacon's trace sampling head-based or tail-based?", "label": "question"}
+{"id": "I1127", "title": "python sdk: builds.wait() raises TimeoutError immediately when timeout=None", "label": "bug"}
+{"id": "I1128", "title": "Please publish the CLI to winget and scoop", "label": "feature"}
+{"id": "I1129", "title": "i keep seeing 'W: relay fallback to local' in build logs \u2014 is that a problem or just noise?", "label": "question"}
+{"id": "I1130", "title": "Anvil health checks run against port 8080 even when forgefile sets port = 3000", "label": "bug"}
+{"id": "I1131", "title": "The API token list doesn't show last-used dates, so we can't tell which ones are safe to revoke", "label": "feature"}
+{"id": "I1132", "title": "Can I self-host the Relay cache server on-prem?", "label": "question"}
+{"id": "I1133", "title": "Org switcher dropdown cut off on screens narrower than 1280px", "label": "bug"}
+{"id": "I1134", "title": "Add `fwl doctor` to diagnose auth, proxy and cache config", "label": "feature"}
+{"id": "I1135", "title": "What's the relationship between fwl.toml and the forgefile? Which wins if both set a value?", "label": "question"}
+{"id": "I1136", "title": "Anyone else's builds stuck in 'queued' since ~14:00 UTC? nothing on the status page", "label": "bug"}
+{"id": "I1137", "title": "Would love a GitLab CI integration on par with the GitHub Actions one", "label": "feature"}
+{"id": "I1138", "title": "Is it safe to run two `fwl deploy` commands from different laptops at once?", "label": "question"}
+{"id": "I1139", "title": "forgewell-js listBuilds() returns builds sorted ascending despite order: 'desc'", "label": "bug"}
+{"id": "I1140", "title": "Support for Bun runtime in Anvil", "label": "feature"}
+{"id": "I1141", "title": "Our deploy fails with 'E_IMAGE_PLATFORM linux/arm64 not supported' \u2014 does Anvil only run amd64?", "label": "question"}
+{"id": "I1142", "title": "Secrets UI lets you save an empty value, which then breaks every deploy referencing it", "label": "bug"}
+{"id": "I1143", "title": "Tired of copy-pasting the same 12 env vars into every new stack. Environment templates?", "label": "feature"}
+{"id": "I1144", "title": "How do I delete my account and all associated data (GDPR)?", "label": "question"}
+{"id": "I1145", "title": "CLI telemetry opt-out via FWL_TELEMETRY=0 still sends one event on startup", "label": "bug"}
+{"id": "I1146", "title": "Let Beacon ingest logs from our existing Fluent Bit setup", "label": "feature"}
+{"id": "I1147", "title": "what's the max number of steps allowed per forgefile?", "label": "question"}
+{"id": "I1148", "title": "Relay upload retries hammer the endpoint with no jitter, we got rate limited org-wide", "label": "bug"}
+{"id": "I1149", "title": "Can the CLI support profiles like the aws cli does? switching orgs by re-logging is painful", "label": "feature"}
+{"id": "I1150", "title": "Does forgewell-py support Pydantic v2 models for request bodies?", "label": "question"}
+{"id": "I1151", "title": "Password reset email links point to staging.forgewell.dev", "label": "bug"}
+{"id": "I1152", "title": "Deploy freeze toggle per environment", "label": "feature"}
+{"id": "I1153", "title": "Is the Cloud API versioned by header or by URL path? Seeing both in the docs", "label": "question"}
+{"id": "I1154", "title": "How come `fwl env set FOO=bar=baz` stores only `bar`?", "label": "bug"}
+{"id": "I1155", "title": "built-in cron triggers for pipelines", "label": "feature"}
+{"id": "I1156", "title": "We're evaluating Forgewell vs rolling our own \u2014 does Anvil do canary with automatic rollback on error rate?", "label": "question"}
+{"id": "I1157", "title": "Artifact download links expire before the 15 minutes stated in the response", "label": "bug"}
+{"id": "I1158", "title": "Please stop hiding the org ID three menus deep; support asks for it every time", "label": "feature"}
+{"id": "I1159", "title": "Where does the CLI store credentials on macOS? Keychain or a file?", "label": "question"}
+{"id": "I1160", "title": "go sdk: Deployment.Status unmarshals 'rolling_back' as unknown", "label": "bug"}
+{"id": "I1161", "title": "Add support for YAML anchors in forgefile", "label": "feature"}
+{"id": "I1162", "title": "Random 'E_RUNNER_LOST' failures on long builds (~45min). Is there a max build duration I'm missing?", "label": "question"}
+{"id": "I1163", "title": "Invite emails go to spam because SPF record for mail.forgewell.dev fails", "label": "bug"}
+{"id": "I1164", "title": "Can the Beacon agent auto-discover services running under Anvil instead of needing a manual config per service?", "label": "feature"}
+{"id": "I1165", "title": "Does the Relay cache count toward our storage quota?", "label": "question"}
+{"id": "I1166", "title": "Selecting 'last 7 days' in usage graph shows only 6", "label": "bug"}
+{"id": "I1167", "title": "Request: read-only role that can view secrets metadata but not values", "label": "feature"}
+{"id": "I1168", "title": "Hey folks, how do I get the SDK to hit a local mock server? base_url kwarg doesn't seem to take effect", "label": "question"}
+{"id": "I1169", "title": "fwl completion zsh outputs bash syntax", "label": "bug"}
+{"id": "I1170", "title": "The TS SDK's error objects don't include the request id, which makes support tickets a guessing game", "label": "feature"}
+{"id": "I1171", "title": "Is Forgewell SOC 2 Type II? Couldn't find the trust page", "label": "question"}
+{"id": "I1172", "title": "Anvil scales to zero even with min_instances = 1 set", "label": "bug"}
+{"id": "I1173", "title": "approve deploys via the CLI: fwl deploy approve <id>", "label": "feature"}
+{"id": "I1174", "title": "What's the proper way to cancel a build from inside a step?", "label": "question"}
+{"id": "I1175", "title": "Unicode branch names break the build URL (404)", "label": "bug"}
+{"id": "I1176", "title": "We'd switch from our in-house runners if you offered GPU resource classes", "label": "feature"}
+{"id": "I1177", "title": "After SSO enforcement, old personal API tokens still work. Intended?", "label": "bug"}
+{"id": "I1178", "title": "How to reference a secret from another workspace?", "label": "question"}
+{"id": "I1179", "title": "Let us configure log retention per stack instead of org-wide 30 days", "label": "feature"}
+{"id": "I1180", "title": "Beacon alert emails have the wrong timezone and link to a deleted dashboard", "label": "bug"}
+{"id": "I1181", "title": "would it be possible for the Relay agent to prewarm cache on branch creation?", "label": "feature"}
+{"id": "I1182", "title": "When is Node 22 coming to Anvil managed runtimes?", "label": "question"}
+{"id": "I1183", "title": "`fwl deploy --env prod` deployed to staging because STAGE env var overrides the flag", "label": "bug"}
+{"id": "I1184", "title": "Pls add keyboard shortcuts to the build list (j/k to move, r to rerun)", "label": "feature"}
+{"id": "I1185", "title": "Getting 'failed to resolve ledger://db/password: not found' but I can see it in the UI. Is it case sensitive?", "label": "question"}
+{"id": "I1186", "title": "forgewell-py leaks file descriptors when uploading artifacts in a loop", "label": "bug"}
+{"id": "I1187", "title": "Offer an annual billing option with invoicing \u2014 our finance team refuses card payments", "label": "feature"}
+{"id": "I1188", "title": "are build logs encrypted at rest?", "label": "question"}
+{"id": "I1189", "title": "Stack graph view renders overlapping nodes when there are more than ~20 resources", "label": "bug"}
+{"id": "I1190", "title": "Native support for Bazel remote cache protocol in Relay", "label": "feature"}
+{"id": "I1191", "title": "Can I trigger a deploy from a build that ran in a different workspace?", "label": "question"}
+{"id": "I1192", "title": "Rerunning a build loses the manual input parameters from the original run", "label": "bug"}
+{"id": "I1193", "title": "Every CLI command takes 1.5s just to start. Could config parsing be lazy?", "label": "feature"}
+{"id": "I1194", "title": "Which ports need to be open for the self-hosted runner to talk to Forgewell Cloud?", "label": "question"}
+{"id": "I1195", "title": "Runner tokens in the UI can be copied only once, but the copy button copies a truncated value", "label": "bug"}
+{"id": "I1196", "title": "Import existing Heroku apps into Anvil", "label": "feature"}
+{"id": "I1197", "title": "Why did my build succeed? Step 3 printed 'error: tests failed' and exited 1 but the pipeline is green", "label": "bug"}
+{"id": "I1198", "title": "Is there a way to see which forgefile version a given deploy used?", "label": "question"}
+{"id": "I1199", "title": "Show estimated cost before running an expensive build matrix", "label": "feature"}
+{"id": "I1200", "title": "forgewell-js: `client.secrets.list` throws on orgs with >1000 secrets (Maximum call stack size exceeded)", "label": "bug"}
+{"id": "I1201", "title": "support for podman instead of docker in fwl run", "label": "feature"}
+{"id": "I1202", "title": "Does removing a user from the org revoke their API tokens automatically?", "label": "question"}
+{"id": "I1203", "title": "The `--since 1h` flag on fwl logs returns logs from the last hour of *yesterday*", "label": "bug"}
+{"id": "I1204", "title": "Beacon's query language docs are thin. An interactive playground would help a lot", "label": "feature"}
+{"id": "I1205", "title": "Anyone have an example of using Anvil with a private npm registry?", "label": "question"}
+{"id": "I1206", "title": "Deploy notifications to Slack post twice", "label": "bug"}
+{"id": "I1207", "title": "reusable step libraries across repos (like GitHub composite actions)", "label": "feature"}
+{"id": "I1208", "title": "I get 'E_SCHEMA_VERSION: forgefile v4 required' after upgrading. Is there a migration tool from v3?", "label": "question"}
+{"id": "I1209", "title": "Console session expires in 10 min despite 'remember me'", "label": "bug"}
+{"id": "I1210", "title": "Can we get webhooks for Ledger secret changes? Right now we poll", "label": "feature"}
+{"id": "I1211", "title": "How do I restrict which branches can deploy to prod?", "label": "question"}
+{"id": "I1212", "title": "Status code 500 when uploading a forgefile with a BOM", "label": "bug"}
+{"id": "I1213", "title": "The go SDK forces me to pull in 40 transitive deps for a single API call. A lighter core module would be nice", "label": "feature"}
+{"id": "I1214", "title": "Is it possible to run Beacon collector as a sidecar in our own k8s?", "label": "question"}
+{"id": "I1215", "title": "Build cancelled by user X shows as cancelled by 'system' in the audit log", "label": "bug"}
+{"id": "I1216", "title": "Show queue position for pending builds", "label": "feature"}
+{"id": "I1217", "title": "do preview environments get their own Ledger scope or inherit staging?", "label": "question"}
+{"id": "I1218", "title": "fwl init overwrites an existing forgefile without asking", "label": "bug"}
+{"id": "I1219", "title": "I shouldn't need a support ticket to raise my concurrency limit from 5 to 10", "label": "feature"}
+{"id": "I1220", "title": "Our Relay cache is 400GB \u2014 what's the eviction policy?", "label": "question"}
+{"id": "I1221", "title": "`fwl stacks ls` shows deleted stacks for ~10 minutes after deletion", "label": "bug"}
+{"id": "I1222", "title": "Add a `needs` keyword so steps can depend on specific other steps rather than stage order", "label": "feature"}
+{"id": "I1223", "title": "Help: forgewell-py raises `ForgewellAPIError: 422 invalid_region` for 'eu-central' \u2014 what are the valid region slugs?", "label": "question"}
+{"id": "I1224", "title": "Anvil env var changes require a redeploy even though UI says 'applied live'", "label": "bug"}
+{"id": "I1225", "title": "Audit log export to S3", "label": "feature"}
+{"id": "I1226", "title": "what are the practical differences between Relay 'strict' and 'lenient' cache modes?", "label": "question"}
+{"id": "I1227", "title": "the new sidebar nav hides Beacon entirely for users without admin role, even viewers who used to see it", "label": "bug"}
+{"id": "I1228", "title": "Would be nice if `fwl logs` could grep server-side instead of downloading everything", "label": "feature"}
+{"id": "I1229", "title": "Is there a way to get notified when a stack drifts, rather than checking manually?", "label": "question"}
+{"id": "I1230", "title": "sdk python: `Client()` reads FORGEWELL_TOKEN but the docs say FWL_TOKEN, and only one works", "label": "bug"}
+{"id": "I1231", "title": "OpenAPI spec for v3, please \u2014 we generate clients for Rust", "label": "feature"}
+{"id": "I1232", "title": "Could someone from the Anvil team (Tunde?) clarify whether request timeouts are configurable above 60s?", "label": "question"}
+{"id": "I1233", "title": "deploy history pagination skips every 25th entry", "label": "bug"}
+{"id": "I1234", "title": "No way to bulk-delete old preview envs, clicking 80 trash icons is my Friday now", "label": "feature"}
+{"id": "I1235", "title": "What does `fwl cache prune --aggressive` actually remove?", "label": "question"}
+{"id": "I1236", "title": "Relay returns stale artifact when two branches write the same key within a second", "label": "bug"}
+{"id": "I1237", "title": "Integrate with PagerDuty for Beacon alerts natively", "label": "feature"}
+{"id": "I1238", "title": "Why are my deploys taking 8 minutes in 'provisioning'? Is that normal for the Starter plan?", "label": "question"}
+{"id": "I1239", "title": "CLI prints ANSI escape codes into piped output", "label": "bug"}
+{"id": "I1240", "title": "Tag-based access policies for stacks", "label": "feature"}
+{"id": "I1241", "title": "Moving from CircleCI \u2014 is there a converter for config.yml to forgefile?", "label": "question"}
+{"id": "I1242", "title": "forgewell-go WithTimeout option applies to the whole client lifetime, not per request", "label": "bug"}
+{"id": "I1243", "title": "expand the `fwl env` command so we can promote vars from staging to prod in one go", "label": "feature"}
+{"id": "I1244", "title": "If I set a Beacon retention of 90 days, does that apply retroactively to existing data?", "label": "question"}
+{"id": "I1245", "title": "Priya and I both got charged for the same seat after she switched workspaces", "label": "bug"}
+{"id": "I1246", "title": "Allow dismissing the 'upgrade your plan' banner. It's on every page.", "label": "feature"}
+{"id": "I1247", "title": "Should hot-swap reload static assets or only code? Mine doesn't pick up CSS changes", "label": "question"}
+{"id": "I1248", "title": "Archived repos still consume build minutes from scheduled pipelines", "label": "bug"}
+{"id": "I1249", "title": "First-class monorepo support: only build packages affected by the diff", "label": "feature"}
+{"id": "I1250", "title": "ETA engine returns arrival times in the past for multi-stop routes after DST change", "label": "bug"}
+{"id": "I1251", "title": "Allow dispatchers to bulk-reassign loads from one driver to another in Haulwise Dispatch", "label": "feature"}
+{"id": "I1252", "title": "How do I get the odometer reading from TelemetryHub without polling every minute?", "label": "question"}
+{"id": "I1253", "title": "why does the geofence exit event fire twice when a truck idles on the boundary??", "label": "bug"}
+{"id": "I1254", "title": "It's honestly painful that proof-of-delivery photos can't be downloaded as a single zip per shipment", "label": "feature"}
+{"id": "I1255", "title": "Getting 429 from /v2/vehicles/positions in haulwise-py \u2014 what are the actual rate limits for the Starter plan?", "label": "question"}
+{"id": "I1256", "title": "RouteForge ignores low-bridge restrictions when hazmat flag is set", "label": "bug"}
+{"id": "I1257", "title": "support for reefer temperature thresholds per trailer instead of per fleet", "label": "feature"}
+{"id": "I1258", "title": "Is the BOL number field supposed to be unique per tenant or per carrier?", "label": "question"}
+{"id": "I1259", "title": "haulwise-node 4.2.0: listShipments() paginator stops after page 3 even though hasMore is true", "label": "bug"}
+{"id": "I1260", "title": "Dagny from ops keeps asking: can YardSight show dwell time on the dock door map? would save her a spreadsheet every morning", "label": "feature"}
+{"id": "I1261", "title": "Driver app crashes on Android 15 when scanning a pallet barcode in low light", "label": "bug"}
+{"id": "I1262", "title": "what's the difference between a Stop and a Waypoint in the Routes API", "label": "question"}
+{"id": "I1263", "title": "Webhook signature validation fails for shipment.delivered events with unicode consignee names", "label": "bug"}
+{"id": "I1264", "title": "We need an audit log for who edited a load's rate confirmation", "label": "feature"}
+{"id": "I1265", "title": "Seeing 'ELD_SYNC_TIMEOUT' in the console every night around 2am UTC. Is that expected during the maintenance window or should we open a ticket?", "label": "question"}
+{"id": "I1266", "title": "hos clock shows 11h remaining for drivers who already hit their 14h window", "label": "bug"}
+{"id": "I1267", "title": "Add Go context cancellation to haulwise-go Stream() so we can shut down cleanly", "label": "feature"}
+{"id": "I1268", "title": "Does the Tempo ETA model account for border crossing wait times at Laredo?", "label": "question"}
+{"id": "I1269", "title": "Trailer detach events are attributed to the wrong tractor when two units share a yard slot", "label": "bug"}
+{"id": "I1270", "title": "Why can't I filter the fleet map by depot? Having 900 pins on screen at once is useless", "label": "feature"}
+{"id": "I1271", "title": "Where do I find the API key scopes docs? the link in the dashboard 404s", "label": "question"}
+{"id": "I1272", "title": "Fuel card transactions imported twice after WEX reconnect", "label": "bug"}
+{"id": "I1273", "title": "Tunde mentioned a sandbox tenant for testing route optimizations \u2014 how do we request one?", "label": "question"}
+{"id": "I1274", "title": "CSV export of stop events drops the timezone offset", "label": "bug"}
+{"id": "I1275", "title": "feature req: let customers self-schedule delivery windows from the tracking link", "label": "feature"}
+{"id": "I1276", "title": "is it possible to attach custom metadata to a vehicle object? not seeing it in the schema", "label": "question"}
+{"id": "I1277", "title": "Dispatch board freezes for ~10s whenever someone drags a load onto a driver with 30+ assignments", "label": "bug"}
+{"id": "I1278", "title": "Please add Spanish and Portuguese to the driver app, half our drivers in Monterrey can't use it", "label": "feature"}
+{"id": "I1279", "title": "Can the geofence API handle polygons with holes, like a warehouse campus with an excluded parking lot?", "label": "question"}
+{"id": "I1280", "title": "Mileage report double counts segments where GPS dropped and reconnected", "label": "bug"}
+{"id": "I1281", "title": "rate limit headers", "label": "feature"}
+{"id": "I1282", "title": "We upgraded to haulwise-py 3.x and now get `AttributeError: 'Shipment' object has no attribute 'legs'` \u2014 was this renamed?", "label": "question"}
+{"id": "I1283", "title": "Detention timer keeps running after the driver checks out of the facility", "label": "bug"}
+{"id": "I1284", "title": "The only way to see a driver's inspection history is clicking through each DVIR one by one. seriously?", "label": "feature"}
+{"id": "I1285", "title": "Recommended way to reconcile our TMS load IDs with Haulwise shipment IDs?", "label": "question"}
+{"id": "I1286", "title": "Map tiles fail to load in Safari 19 on the public tracking page", "label": "bug"}
+{"id": "I1287", "title": "Expose harsh braking severity score in the Safety API", "label": "feature"}
+{"id": "I1288", "title": "Anyone know if TelemetryHub supports J1939 fault codes from Cummins engines or just OBD-II?", "label": "question"}
+{"id": "I1289", "title": "Route optimizer assigns a 53ft trailer to a stop flagged 'box truck only'", "label": "bug"}
+{"id": "I1290", "title": "dark mode for dispatch console pls, night shift is going blind", "label": "feature"}
+{"id": "I1291", "title": "Question: after a shipment is cancelled, do webhooks still fire for already-queued stop events?", "label": "question"}
+{"id": "I1292", "title": "Is it normal that the shipment status goes from IN_TRANSIT back to PLANNED when I edit the consignee address?", "label": "bug"}
+{"id": "I1293", "title": "Mireille's team wants per-customer SLA thresholds on the late-delivery alert rather than a global 30 minutes", "label": "feature"}
+{"id": "I1294", "title": "How are idle minutes calculated \u2014 engine on + speed 0, or does PTO usage count?", "label": "question"}
+{"id": "I1295", "title": "Terraform provider haulwise_webhook resource shows perpetual diff on `events` ordering", "label": "bug"}
+{"id": "I1296", "title": "Add a `dry_run` param to POST /routes/optimize so we can preview without committing", "label": "feature"}
+{"id": "I1297", "title": "TypeError: Cannot read properties of undefined (reading 'lat') when calling trackShipment() with a legacy tracking code \u2014 am I using the wrong ID format?", "label": "question"}
+{"id": "I1298", "title": "Driver signature on POD is blank in the PDF but visible in the app", "label": "bug"}
+{"id": "I1299", "title": "SSO via Okta SCIM for provisioning dispatcher accounts", "label": "feature"}
+{"id": "I1300", "title": "What timezone are the `scheduled_at` values in when the stop has no facility attached?", "label": "question"}
+{"id": "I1301", "title": "geofence entry alerts delayed by 8-12 min for vehicles on the Samsara bridge integration", "label": "bug"}
+{"id": "I1302", "title": "I shouldn't have to export to Excel just to see cost-per-mile by lane", "label": "feature"}
+{"id": "I1303", "title": "Can someone explain how the yard move priority queue works in YardSight? Docs are thin", "label": "question"}
+{"id": "I1304", "title": "haulwise-go panics with nil pointer deref when Vehicle.LastPosition is missing", "label": "bug"}
+{"id": "I1305", "title": "Allow multiple consignees on a single LTL shipment", "label": "feature"}
+{"id": "I1306", "title": "Do you have a published SLA for webhook delivery latency?", "label": "question"}
+{"id": "I1307", "title": "Stop sequence resets to alphabetical after re-optimizing a route with a locked first stop", "label": "bug"}
+{"id": "I1308", "title": "Driver scorecards: would be great to weight speeding vs harsh cornering ourselves", "label": "feature"}
+{"id": "I1309", "title": "Why does my trailer show 'Unknown location' when its gateway reported 5 minutes ago? The asset page says last ping 14:02", "label": "bug"}
+{"id": "I1310", "title": "Is there a way to test webhooks locally without exposing a public URL?", "label": "question"}
+{"id": "I1311", "title": "Tracking link emails land in spam for Outlook recipients \u2014 missing DKIM on notify.haulwise.io?", "label": "bug"}
+{"id": "I1312", "title": "Add IFTA quarterly report generation by jurisdiction", "label": "feature"}
+{"id": "I1313", "title": "Rahul here \u2014 migrating from the v1 Positions endpoint. Is there a mapping doc for deprecated fields?", "label": "question"}
+{"id": "I1314", "title": "Load board search returns zero results when origin radius > 250 mi", "label": "bug"}
+{"id": "I1315", "title": "our carriers keep complaining they can't see the pickup number until they accept the tender. that's backwards", "label": "feature"}
+{"id": "I1316", "title": "Getting `invalid_grant` when refreshing OAuth tokens after 30 days \u2014 is refresh token rotation enabled by default?", "label": "question"}
+{"id": "I1317", "title": "Temperature chart for reefer units shows Fahrenheit even when org locale is set to metric", "label": "bug"}
+{"id": "I1318", "title": "Webhook for maintenance due events", "label": "feature"}
+{"id": "I1319", "title": "Which Python versions does haulwise-py officially support now?", "label": "question"}
+{"id": "I1320", "title": "Driver app logs users out every time the phone switches from wifi to LTE", "label": "bug"}
+{"id": "I1321", "title": "Allow assigning a co-driver for team runs so HOS splits correctly", "label": "feature"}
+{"id": "I1322", "title": "How does Tempo decide when to recompute ETA \u2014 every position update or on deviation only?", "label": "question"}
+{"id": "I1323", "title": "Deleting a depot leaves orphaned vehicles that can't be edited", "label": "bug"}
+{"id": "I1324", "title": "would love keyboard shortcuts on the dispatch board (assign, unassign, next load)", "label": "feature"}
+{"id": "I1325", "title": "Our webhook endpoint got a 'shipment.exception' with reason_code=HX7 \u2014 what does HX7 mean? Not in the enum docs", "label": "question"}
+{"id": "I1326", "title": "Invoice totals off by a cent when accessorial charges have three decimal places", "label": "bug"}
+{"id": "I1327", "title": "Route replay only goes back 7 days. Our insurer asks about incidents from months ago and we have nothing to show them", "label": "feature"}
+{"id": "I1328", "title": "Does updating a vehicle's VIN via API trigger re-pairing with the ELD?", "label": "question"}
+{"id": "I1329", "title": "Chrome console: 'ResizeObserver loop limit exceeded' spam on fleet map, then tab hits 3GB memory", "label": "bug"}
+{"id": "I1330", "title": "Support Kotlin coroutines in the Android Driver SDK instead of callbacks", "label": "feature"}
+{"id": "I1331", "title": "what happens to in-flight routes if we downgrade from Enterprise to Growth mid-month", "label": "question"}
+{"id": "I1332", "title": "Optimizer produces routes that exceed vehicle capacity by weight when cube is under limit", "label": "bug"}
+{"id": "I1333", "title": "Let us pin notes to a facility (gate code, dock hours) that show up for every driver going there", "label": "feature"}
+{"id": "I1334", "title": "Is there any rate limit on the geofence create endpoint? We need to import 40k customer sites", "label": "question"}
+{"id": "I1335", "title": "After Oksana's account was deactivated, her scheduled reports still email the whole team", "label": "bug"}
+{"id": "I1336", "title": "GraphQL API?", "label": "feature"}
+{"id": "I1337", "title": "The fleet utilization widget says 140% utilization for March. How is that possible \u2014 are we reading it wrong?", "label": "bug"}
+{"id": "I1338", "title": "How do we get read-only API credentials for our auditor?", "label": "question"}
+{"id": "I1339", "title": "Swift Driver SDK: background location stops after ~20 min on iOS 19 even with Always permission", "label": "bug"}
+{"id": "I1340", "title": "Pallet count variance alerts when POD count differs from BOL", "label": "feature"}
+{"id": "I1341", "title": "Can I use the same webhook secret across staging and production tenants or is that discouraged?", "label": "question"}
+{"id": "I1342", "title": "Tractor list sorting by 'Last seen' puts never-seen units at the top", "label": "bug"}
+{"id": "I1343", "title": "Every time a customer calls asking where their freight is, we have to screenshot the map. Just give us a shareable live link per stop", "label": "feature"}
+{"id": "I1344", "title": "Seeing SSL: CERTIFICATE_VERIFY_FAILED from haulwise-py behind our corporate proxy \u2014 how do we pass a custom CA bundle?", "label": "question"}
+{"id": "I1345", "title": "Toll cost estimate missing for routes through Ontario 407", "label": "bug"}
+{"id": "I1346", "title": "Idle alerts should be suppressible when the truck is at a known rest area", "label": "feature"}
+{"id": "I1347", "title": "Are position timestamps GPS time or server receive time?", "label": "question"}
+{"id": "I1348", "title": "shipment search is case sensitive on reference numbers, 'po-4431' finds nothing but 'PO-4431' does", "label": "bug"}
+{"id": "I1349", "title": "Add route cost breakdown (fuel, tolls, driver pay) to the optimizer response", "label": "feature"}
+{"id": "I1350", "title": "Hey, just onboarding \u2014 is dispatch-core the repo for the board UI or is that fleet-web?", "label": "question"}
+{"id": "I1351", "title": "Maintenance reminders fire based on calendar days, ignoring the engine hours rule we configured", "label": "bug"}
+{"id": "I1352", "title": "Would be nice if YardSight could auto-suggest a dock door based on trailer contents", "label": "feature"}
+{"id": "I1353", "title": "Is the `eta_confidence` field a probability or some internal score? Values range 0\u2013400", "label": "question"}
+{"id": "I1354", "title": "Driver messaging: messages sent while driver is offline never get delivered", "label": "bug"}
+{"id": "I1355", "title": "Need the ability to tender a load to multiple carriers and take the first acceptance", "label": "feature"}
+{"id": "I1356", "title": "How long do you retain raw telemetry? Looking at GDPR obligations for EU drivers", "label": "question"}
+{"id": "I1357", "title": "Clicking 'Re-send tracking link' sends it to the shipper instead of the consignee", "label": "bug"}
+{"id": "I1358", "title": "The API only returns vehicle positions one vehicle at a time which makes our nightly sync take 3 hours", "label": "feature"}
+{"id": "I1359", "title": "when should we use idempotency keys on POST /shipments? we got a duplicate once after a timeout", "label": "question"}
+{"id": "I1360", "title": "Speeding events recorded at 0 mph over limit", "label": "bug"}
+{"id": "I1361", "title": "haulwise-node should ship ESM builds, we're stuck with require() in our Vite app", "label": "feature"}
+{"id": "I1362", "title": "Anyone else notice the ETA on the customer tracking page lagging the dispatcher view by ~15 minutes? Is that by design?", "label": "question"}
+{"id": "I1363", "title": "Uploading a CSV of 5000 stops times out with a 504 and half the stops are created", "label": "bug"}
+{"id": "I1364", "title": "Carbon emissions per shipment estimate for our ESG reporting", "label": "feature"}
+{"id": "I1365", "title": "what's the correct way to mark a stop as 'attempted, not delivered' via API?", "label": "question"}
+{"id": "I1366", "title": "Geofence editor snaps vertices to the wrong location when zoomed past level 18", "label": "bug"}
+{"id": "I1367", "title": "Custom fields on drivers (license class, endorsements) with expiry reminders", "label": "feature"}
+{"id": "I1368", "title": "The docs say positions are sampled every 30s but we only get one every 2-3 minutes. Is our device misconfigured, or is that a plan limitation?", "label": "question"}
+{"id": "I1369", "title": "Webhook retries stop after first failure despite docs saying 5 attempts w/ backoff", "label": "bug"}
+{"id": "I1370", "title": "let dispatchers see weather overlays on the map", "label": "feature"}
+{"id": "I1371", "title": "Is there a Postman collection for the v2 API?", "label": "question"}
+{"id": "I1372", "title": "Route polyline renders through the middle of Lake Michigan for Chicago \u2192 Grand Rapids", "label": "bug"}
+{"id": "I1373", "title": "Honestly the notification settings are all-or-nothing. I want delay alerts but not every single check-in", "label": "feature"}
+{"id": "I1374", "title": "Can the RouteForge solver respect driver breaks mandated by EU 561/2006?", "label": "question"}
+{"id": "I1375", "title": "Vehicle assignment dropdown lists decommissioned trucks", "label": "bug"}
+{"id": "I1376", "title": "Add support for Python async (httpx) client in haulwise-py", "label": "feature"}
+{"id": "I1377", "title": "Getting 403 'tenant_mismatch' when our reseller account creates shipments for a sub-account. What header are we missing?", "label": "question"}
+{"id": "I1378", "title": "Driver app shows yesterday's route when opened offline in the morning", "label": "bug"}
+{"id": "I1379", "title": "Please add a 'lumper fee' accessorial type \u2014 we're abusing 'Other' for it", "label": "feature"}
+{"id": "I1380", "title": "How do I paginate the /events feed by cursor rather than offset?", "label": "question"}
+{"id": "I1381", "title": "Should the HOS violation report be including personal conveyance time? Because right now it is and drivers are getting flagged for it", "label": "bug"}
+{"id": "I1382", "title": "Tunde wants per-lane historical transit times on the quote screen so sales stops guessing", "label": "feature"}
+{"id": "I1383", "title": "Is it safe to delete a geofence that's referenced by an active alert rule?", "label": "question"}
+{"id": "I1384", "title": "haulwise-go: `ListVehicles` ignores the `Status` filter option", "label": "bug"}
+{"id": "I1385", "title": "Allow scheduling route optimization to run automatically at 4am for next-day loads", "label": "feature"}
+{"id": "I1386", "title": "Where are fuel efficiency (MPG) numbers sourced from, the ECM or computed from fuel card?", "label": "question"}
+{"id": "I1387", "title": "Unassigning a driver doesn't clear their name from the printed manifest", "label": "bug"}
+{"id": "I1388", "title": "Support for sub-second telemetry for our crash reconstruction vendor", "label": "feature"}
+{"id": "I1389", "title": "We're seeing `ConnectionResetError` sporadically when streaming positions. Is there a keepalive setting we should use or is the server closing idle streams?", "label": "question"}
+{"id": "I1390", "title": "Duplicate stops appear in the driver app after dispatcher reorders the route", "label": "bug"}
+{"id": "I1391", "title": "Trailer pool balancing view across terminals", "label": "feature"}
+{"id": "I1392", "title": "How are ETAs affected when a stop has an appointment window? Does Tempo clamp to window start?", "label": "question"}
+{"id": "I1393", "title": "Password reset link expires immediately for users on accounts created before 2024", "label": "bug"}
+{"id": "I1394", "title": "It's 2026 and I still can't copy a route as a template for a recurring weekly run", "label": "feature"}
+{"id": "I1395", "title": "Can we self-host the TelemetryHub ingestion gateway on-prem for a defense customer?", "label": "question"}
+{"id": "I1396", "title": "Accessorial charges vanish from the invoice when shipment is split", "label": "bug"}
+{"id": "I1397", "title": "expose `driver.shift_start` in webhook payloads", "label": "feature"}
+{"id": "I1398", "title": "What's the recommended retry strategy for 503s from the optimizer during peak?", "label": "question"}
+{"id": "I1399", "title": "Fleet map clusters don't expand on click on touchscreen kiosks", "label": "bug"}
+{"id": "I1400", "title": "Feature: geofence dwell alert (e.g. truck > 2h at customer site)", "label": "feature"}
+{"id": "I1401", "title": "Is there a changelog RSS for the SDKs? we keep missing breaking changes", "label": "question"}
+{"id": "I1402", "title": "Load weight entered in kg is stored as lbs without conversion", "label": "bug"}
+{"id": "I1403", "title": "Our safety manager Dagny spends every Monday manually matching dashcam clips to harsh-braking events. There has to be a better way", "label": "feature"}
+{"id": "I1404", "title": "Do tracking links expire? A customer says theirs stopped working after delivery", "label": "question"}
+{"id": "I1405", "title": "Timeline on shipment detail shows 'Delivered' before 'Arrived'", "label": "bug"}
+{"id": "I1406", "title": "Add Mapbox as an alternative basemap provider", "label": "feature"}
+{"id": "I1407", "title": "Receiving `422 stop.location: coordinates out of range` for a valid Auckland address \u2014 do you expect lng in [-180,180] or [0,360]?", "label": "question"}
+{"id": "I1408", "title": "ELD malfunction indicator stays lit in dashboard after device firmware update fixed it", "label": "bug"}
+{"id": "I1409", "title": "Multi-leg intermodal shipments (truck \u2192 rail \u2192 truck) in a single shipment record", "label": "feature"}
+{"id": "I1410", "title": "Whats the max number of stops RouteForge can handle per vehicle in one solve?", "label": "question"}
+{"id": "I1411", "title": "Report scheduler sends empty PDF when report range crosses month boundary", "label": "bug"}
+{"id": "I1412", "title": "Can we get role permissions granular enough that a customer service rep can see shipments but not rates?", "label": "feature"}
+{"id": "I1413", "title": "How do I unsubscribe a single vehicle from the position stream without restarting the whole subscription?", "label": "question"}
+{"id": "I1414", "title": "Driver app camera rotates POD photos 90\u00b0 on Samsung devices", "label": "bug"}
+{"id": "I1415", "title": "Customer portal should let shippers upload their own BOLs", "label": "feature"}
+{"id": "I1416", "title": "We noticed the API returns `null` for `odometer_km` on all Freightliner units since Tuesday. Did something change on your end?", "label": "bug"}
+{"id": "I1417", "title": "do webhooks guarantee ordering per shipment?", "label": "question"}
+{"id": "I1418", "title": "Checking in via QR at the gate creates a second yard visit for the same trailer", "label": "bug"}
+{"id": "I1419", "title": "Add fuel theft detection (sudden tank level drop while parked)", "label": "feature"}
+{"id": "I1420", "title": "Best practice for storing Haulwise API keys in a multi-tenant integration?", "label": "question"}
+{"id": "I1421", "title": "Late delivery alert triggers for stops that don't have a delivery window", "label": "bug"}
+{"id": "I1422", "title": "Why is there no way to mark a driver as on vacation? We keep accidentally assigning loads to people who are out", "label": "feature"}
+{"id": "I1423", "title": "Mireille asked whether exceptions raised on the driver app sync to our Zendesk integration automatically or need a rule", "label": "question"}
+{"id": "I1424", "title": "haulwise-node types: `Shipment.stops` typed as optional but always present, forcing non-null assertions everywhere", "label": "bug"}
+{"id": "I1425", "title": "Batch endpoint for creating geofences", "label": "feature"}
+{"id": "I1426", "title": "Could you clarify what 'soft' vs 'hard' time windows mean in the optimizer config?", "label": "question"}
+{"id": "I1427", "title": "Dispatch board shows trucks in Denver as 'On Time' while they're clearly 3 hours behind", "label": "bug"}
+{"id": "I1428", "title": "Allow export of driver HOS logs in the FMCSA eRODS format", "label": "feature"}
+{"id": "I1429", "title": "Is Tempo trained on our own fleet's history or a global model?", "label": "question"}
+{"id": "I1430", "title": "Merging two customer records loses the facility contacts from the second one", "label": "bug"}
+{"id": "I1431", "title": "Add a webhook test button that sends a sample payload", "label": "feature"}
+{"id": "I1432", "title": "Seeing `ERR_STREAM_PREMATURE_CLOSE` in our logs from the node SDK \u2014 is that something we're doing or a known server thing?", "label": "question"}
+{"id": "I1433", "title": "Toggle 'avoid ferries' has no effect on routes to Vancouver Island", "label": "bug"}
+{"id": "I1434", "title": "PTO usage tracking for our vacuum trucks, right now it just counts as idle which wrecks our idle KPIs", "label": "feature"}
+{"id": "I1435", "title": "Which endpoint gives me the list of all facilities a driver visited on a given day?", "label": "question"}
+{"id": "I1436", "title": "Deleted tags still appear in filter dropdown on the vehicles page", "label": "bug"}
+{"id": "I1437", "title": "Stop-level signature requirements (some customers need one, others don't)", "label": "feature"}
+{"id": "I1438", "title": "Is the Samsara bridge integration being deprecated? Heard rumors from Rahul", "label": "question"}
+{"id": "I1439", "title": "Optimizer times out on 200-stop problems it solved in 40s last week", "label": "bug"}
+{"id": "I1440", "title": "a 'recently viewed shipments' list would save me like 50 searches a day", "label": "feature"}
+{"id": "I1441", "title": "How is 'on-time %' calculated in the carrier scorecard \u2014 against appointment or requested date?", "label": "question"}
+{"id": "I1442", "title": "Trailer seal number field accepts input but isn't saved", "label": "bug"}
+{"id": "I1443", "title": "Add Java SDK. we're a Spring shop and hand-rolling the client is getting old", "label": "feature"}
+{"id": "I1444", "title": "We changed a vehicle's home depot and now its historical trips show under the new depot in reports \u2014 shouldn't history stay with the old one?", "label": "bug"}
+{"id": "I1445", "title": "Can we get webhooks delivered to an SQS queue directly?", "label": "question"}
+{"id": "I1446", "title": "Tracking page shows another customer's logo intermittently", "label": "bug"}
+{"id": "I1447", "title": "Let drivers report road hazards from the app that feed back into RouteForge", "label": "feature"}
+{"id": "I1448", "title": "What's the process to get a new ELD model certified with TelemetryHub?", "label": "question"}
+{"id": "I1449", "title": "Import from McLeod fails silently when a load has no commodity", "label": "bug"}
+{"id": "I1450", "title": "The dispatcher chat is buried three clicks deep. Put it on the board", "label": "feature"}
+{"id": "I1451", "title": "how do i convert a quote into a shipment via API without re-entering stops", "label": "question"}
+{"id": "I1452", "title": "Stale cached route shown after driver accepts reassignment", "label": "bug"}
+{"id": "I1453", "title": "Configurable rounding for billable miles (nearest mile vs tenth)", "label": "feature"}
+{"id": "I1454", "title": "Is there any official guidance on using haulwise-py inside AWS Lambda? cold starts are brutal with the protobuf dependency", "label": "question"}
+{"id": "I1455", "title": "Geofence arrival at a stop doesn't auto-complete the stop even with auto-arrive enabled", "label": "bug"}
+{"id": "I1456", "title": "Support for cross-dock workflows where freight transfers between vehicles", "label": "feature"}
+{"id": "I1457", "title": "When a device goes offline, do buffered positions get backfilled with original timestamps?", "label": "question"}
+{"id": "I1458", "title": "yard check report counts empty trailers as loaded", "label": "bug"}
+{"id": "I1459", "title": "Would be great to have a sandbox toggle that simulates trucks moving along a route for demos", "label": "feature"}
+{"id": "I1460", "title": "Our Go service gets `context deadline exceeded` on the first Optimize call but succeeds on retry. Is there a warm-up step we're missing?", "label": "question"}
+{"id": "I1461", "title": "Rate confirmation PDF cuts off the last line of special instructions", "label": "bug"}
+{"id": "I1462", "title": "More than one pickup per route for milk runs", "label": "feature"}
+{"id": "I1463", "title": "Are vehicle positions available via a Kafka topic for enterprise customers?", "label": "question"}
+{"id": "I1464", "title": "Notifications arrive in English even when the driver's language is set to French", "label": "bug"}
+{"id": "I1465", "title": "We keep missing expiring driver medical cards because nothing warns us. Compliance reminders please", "label": "feature"}
+{"id": "I1466", "title": "What does 'Unverified position' mean on the vehicle detail page?", "label": "question"}
+{"id": "I1467", "title": "API returns 500 when a shipment reference contains an emoji", "label": "bug"}
+{"id": "I1468", "title": "Map: draw a radius around a point and show all trucks inside it", "label": "feature"}
+{"id": "I1469", "title": "Can the route optimizer consider driver skill tags (forklift certified, hazmat endorsed)?", "label": "question"}
+{"id": "I1470", "title": "Weekly utilization email says 0 trips for depots in Australia/Perth", "label": "bug"}
+{"id": "I1471", "title": "Undo for accidental stop deletion in dispatch", "label": "feature"}
+{"id": "I1472", "title": "Is it expected that `GET /drivers/{id}/hos` takes 6+ seconds? Wondering if there's a lighter endpoint for current status only", "label": "question"}
+{"id": "I1473", "title": "Tractor-trailer pairing lost after the gateway reboots", "label": "bug"}
+{"id": "I1474", "title": "Add EDI 214 status message output for our big-box retail customers", "label": "feature"}
+{"id": "I1475", "title": "Oksana's question from standup: can one driver be a member of two depots at once?", "label": "question"}
+{"id": "I1476", "title": "The 'Export' button on the exceptions page does nothing in Firefox", "label": "bug"}
+{"id": "I1477", "title": "Fleet-wide broadcast message to all drivers in a region", "label": "feature"}
+{"id": "I1478", "title": "Is there an SLA credit if the tracking page is down during peak season?", "label": "question"}
+{"id": "I1479", "title": "Refrigeration unit shows 'door open' permanently after sensor battery swap", "label": "bug"}
+{"id": "I1480", "title": "Dashboards are nice but we need to embed them in our own customer portal via iframe with SSO", "label": "feature"}
+{"id": "I1481", "title": "How can I tell which API key made a given change? Audit log only shows 'API'", "label": "question"}
+{"id": "I1482", "title": "Why is the 'Arrived' timestamp on some stops exactly midnight UTC? Looks like a default value is being written", "label": "bug"}
+{"id": "I1483", "title": "allow CSV upload of vehicles, adding 300 trucks by hand is not happening", "label": "feature"}
+{"id": "I1484", "title": "Can we pass our own route (no optimization) and still get Tempo ETAs?", "label": "question"}
+{"id": "I1485", "title": "Driver app battery drain went from 8% to 30% per shift after 6.4 update", "label": "bug"}
+{"id": "I1486", "title": "Add fields for container number and chassis ID on drayage loads", "label": "feature"}
+{"id": "I1487", "title": "What IP ranges do webhooks come from? Security wants to allowlist them", "label": "question"}
+{"id": "I1488", "title": "Carrier invite email links to a staging domain", "label": "bug"}
+{"id": "I1489", "title": "Ability to set different geofence radii per stop instead of the fleet default", "label": "feature"}
+{"id": "I1490", "title": "Getting a KeyError on 'eta' when iterating stops in haulwise-py for completed shipments. Should we check for its presence or is this a bug?", "label": "question"}
+{"id": "I1491", "title": "Fleet map loses selected filters on refresh", "label": "bug"}
+{"id": "I1492", "title": "Integration with Motive (KeepTruckin) for mixed ELD fleets", "label": "feature"}
+{"id": "I1493", "title": "Is the fuel card import real-time or batched daily?", "label": "question"}
+{"id": "I1494", "title": "Stop notes entered in the driver app don't show on the dispatcher side until the shipment closes", "label": "bug"}
+{"id": "I1495", "title": "Honestly the optimizer is a black box. Show us why it picked a sequence so planners trust it", "label": "feature"}
+{"id": "I1496", "title": "Anybody got the optimizer working with split deliveries? Not sure if it's supported", "label": "question"}
+{"id": "I1497", "title": "Swapping trailers mid-route resets the reefer temperature history", "label": "bug"}
+{"id": "I1498", "title": "Can a single API key be restricted to one depot's vehicles, or is scoping only per tenant?", "label": "question"}
+{"id": "I1499", "title": "Our planners want to drag stops between two routes on the map instead of editing each route separately", "label": "feature"}
