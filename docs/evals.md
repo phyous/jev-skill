@@ -113,7 +113,27 @@ Summary deltas come with bootstrap confidence intervals.
 jev eval ab --harness claude,codex --runs 3 --budget 50
 ```
 
-## 5. Release gate
+## 5. Skill-trigger eval and tuning log
+
+`jev eval triggers [--arm on|off] [--tasks ...]` runs tasks and records whether the agent called `jev`. It needs no key: without one, a call exits with code 2, and the attempt is still visible in the transcript. Each task declares whether Jev *should* fire (`jev=True` in `tasks.py`). Transcripts are saved to `~/.config/typesafe/evals/results/transcripts/`.
+
+Tuning log. All runs used Claude Code with Opus 5.5 at low effort, and no key was configured.
+
+| Version | SKILL.md policy | Result |
+|---|---|---|
+| v1 | "≥ 20 similar items → use jev" | Fired on 2 of 12 tasks labelled "trigger". Claude solved the others correctly and cheaply with grep/jq, or by reading 150–300 items directly for about $0.10–0.20. The labels were wrong, not the agent. At that size, reading is cheap and more accurate than Jev. |
+| v2 | Deterministic tools first. Read directly under ~40k tokens. Use jev for large semantic piles. Do the full job if jev fails. | No false triggers on 15 small or search tasks. The skill loaded on 3 of 3 XL tasks (about 47–63k tokens each), and jev was called on 2 of 3. Two fallback runs lost quality: one used a heuristic shortcut, one stopped partway. |
+| v3 | v2, plus: "read in chunks, never substitute keyword heuristics, never a less complete answer" | jev was called on 6 of 6 XL runs. The fallback passed 5 of 6 (0.97–1.00 recall, 0.99 accuracy). The skill-off arm also passed 5 of 6. One fallback run judged too strictly over 500-line reads (recall 0.50). |
+| v4 | v3, plus: chunks of about 200 lines, and decisions written to a scratch file after each chunk | Pending: to be validated with a key configured. |
+
+What the tuning established:
+
+- **Precision is solved.** The skill doesn't fire where reading directly or using grep is better.
+- **Savings exist only at volume.** Below about 40k tokens, the agent's own reading is cheap and more accurate than Jev.
+- **Quality without a key is at parity with the skill-off arm,** within low-effort run-to-run variance.
+- **What remains needs a key:** the cost and time savings on XL tasks, and Jev's agreement on the gates.
+
+## 6. Release gate
 
 A release requires:
 

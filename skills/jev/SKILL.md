@@ -19,7 +19,7 @@ description: Fast, cheap semantic triage via the `jev` CLI (TypeSafe Jev, ~100-5
 
 Do the full job yourself, exactly as if this skill didn't exist.
 
-- **Read the items in chunks** (a few hundred lines per read) and judge every one with your own reasoning.
+- **Read the items in chunks of ~200 lines** and judge every one with your own reasoning. Append each chunk's decisions to a scratch file before reading the next chunk, so nothing is lost across long reads.
 - **Do not substitute a keyword, regex, or scripted heuristic** for a semantic judgment. That is what drops quality.
 - **Don't stop at a partial answer.** A jev failure must never make your answer less complete than it would have been without this skill.
 - **Exit code 2 (not configured):** tell the user once per session: "Jev isn't configured. Run `jev auth --web` (or `jev auth`) in your terminal to enable it." Then continue without it.

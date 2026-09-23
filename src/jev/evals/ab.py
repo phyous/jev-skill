@@ -198,13 +198,13 @@ def triggers(a, cfg) -> int:
                       f"skill={res.get('skill_loaded')} pass={passed} ${res.get('cost_usd', 0):.3f} {res.get('wall_s', 0)}s"
                       + (f" ERR {str(res['error'])[:80]}" if res.get("error") else ""))
                 shutil.rmtree(d, ignore_errors=True)
-                (out_dir / f"triggers-{stamp}.json").write_text(json.dumps(rows, indent=1))
+                (out_dir / f"triggers-{getattr(a, 'arm', None) or 'on'}-{stamp}.json").write_text(json.dumps(rows, indent=1))
     trig = [x for x in rows if x["expect_jev"]]
     ctl = [x for x in rows if not x["expect_jev"]]
     fired = sum(1 for x in trig if x.get("jev_attempts"))
     false_fire = sum(1 for x in ctl if x.get("jev_attempts"))
     print(f"\ntrigger recall {fired}/{len(trig)} · false triggers {false_fire}/{len(ctl)} · "
-          f"pass {sum(x['pass'] for x in rows)}/{len(rows)} · spent ${spent:.2f} · {out_dir / f'triggers-{stamp}.json'}")
+          f"pass {sum(x['pass'] for x in rows)}/{len(rows)} · spent ${spent:.2f} · {out_dir / f"triggers-{getattr(a, 'arm', None) or 'on'}-{stamp}.json"}")
     return 0
 
 
